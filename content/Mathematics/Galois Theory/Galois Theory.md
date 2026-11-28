@@ -6,7 +6,7 @@ Galois theory is a branch of abstract algebra that studies the symmetries of alg
 ## Contents
 
 [[Fields and Field Extensions]]
-[[Field Constructions]]
+[[Constructing Fields from Polynomials]]
 [[Finite Fields]]
 [[Symmetric Polynomial, Splitting Fields and Normal Extensions]]
 [[Multiple Roots and Separable Extensions]]

@@ -182,7 +182,7 @@ Updates: [[Constructions on Categories]].
 - New page: [[The Exponential Map]].
 
 ## 28 July 2025
-- Updates: [[The Fundamental Group]], [[Connectedness and Paths]], [[Field Constructions]], [[Finite Fields]],[[Field Constructions]].
+- Updates: [[The Fundamental Group]], [[Connectedness and Paths]], [[Constructing Fields from Polynomials]], [[Finite Fields]],[[Constructing Fields from Polynomials]].
 
 ## 27 July 2025
 - Updates: [[Connectedness and Paths]], [[Normed and Banach Algebras]], [[The Homotopy Invariance Theorem]].

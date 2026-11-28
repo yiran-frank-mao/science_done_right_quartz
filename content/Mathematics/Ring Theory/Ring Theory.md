@@ -15,7 +15,7 @@ Rings are algebraic structures that generalize fields: multiplication need not b
 
 ### Fields
 [[Fields and Field Extensions]]
-[[Field Constructions]]
+[[Constructing Fields from Polynomials]]
 [[Finite Fields]]
 
 ### Noncommutative Rings and Algebras
