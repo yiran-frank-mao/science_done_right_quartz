@@ -34,43 +34,14 @@ We have seen that field extensions can be characterized by the polynomial ring m
 > [!definition] Intermediate Field
 > If $K$ is a field extension of $F$, an *intermediate field* $L$ is a field such that $F\subset L\subset K$. An intermediate field is *proper* if $L\neq F$ and $L\neq K$.
 
-## Normal Extension and Splitting Fields
-
-Now we want to characterize Galois extensions. At the end, we will show that Galois extensions are precisely field extensions that are both *normal* and *separable*, and finally we will prove the main theorem of Galois theory, which gives a one-to-one correspondence between the intermediate fields and the subgroups of the Galois group.
-
-> [!definition] Normal Extension
-> $K/F$ is a *normal extension* if every element of $K$ has its minimal polynomial over $F$ split completely in $K[x]$. Equivalently, $K/F$ is a normal extension if and only if every irreducible $f \in F[x]$ either has no roots in $K$ or splits completely in $K$.
-
-In other words, a normal extension never contains “only some” of the roots. If it contains one root, it contains the entire root set. The two definitions are equal because if $f\in F[x]$ is irreducible and has a root $\alpha\in K$, then $f$ is a scalar multiple of the minimal polynomial of $\alpha$ over $F$ by division with remainder.
-
-<u><b>e.g.</b></u>
-- Every quadratic extension $K/F$ is normal, because the minimal polynomial of any element in $K$ is quadratic, and a quadratic polynomial either has no roots or splits completely.
-
-Though normal extensions can be infinite, we are more interested in the finite extensions, which turn out to be just splitting fields:
-
-> [!proposition]
-> A field extension $K/F$ is finite and normal if and only if $K$ is the splitting field of some polynomial $f\in F[x]$.
-> 
-
-*Proof*  Since $K/F$ is finite, we can write $K=F(\alpha_{1},\dots,\alpha_{n})$ for some $\alpha_{1},\dots,\alpha_{n}\in K$. Let $f_{i}\in F[x]$ be the [[Mathematics/Ring Theory/Fields and Field Extensions#^concept-3d7e2d2c8120|minimal polynomial]] of $\alpha_{i}$ over $F$, and let $f=f_{1}f_{2}\cdots f_{n}$. Then since $K/F$ is normal, $f$ splits completely in $K$; $K$ is also the smallest field that contains all the roots of $f$ so it is the [[Mathematics/Galois Theory/Symmetric Polynomials and Splitting Fields#^concept-12eecb935785|splitting field]] of $f$.
-Conversely, suppose $K$ is the splitting field of some polynomial $f\in F[x]$. It is clear that $K/F$ is finite. Let $\alpha$ be a root of 
-
-> [!definition] Separable Extension
-> $K/F$ is *separable* if the [[Mathematics/Ring Theory/Fields and Field Extensions#^concept-3d7e2d2c8120|minimal polynomial]] of any element has no multiple roots. 
-> 
-
-<u><b>e.g.</b></u>  We will see that most extensions in real life is separable, but here is one that is not: Consider the field $\mathbb{F}_p(t)$ of rational functions over the finite field $\mathbb{F}_p$. The polynomial $f(x)=x^{p}-t\in \mathbb{F}_p(t)[x]$ is irreducible, but $x^{p}-t=(x-t^{1/p})^{p}$ in the splitting field $\mathbb{F}_p(t^{1/p})$, because it is of characteristic $p$. Thus the extension $\mathbb{F}_p(t^{1/p})/\mathbb{F}_p(t)$ is not separable.
-
-> [!lemma]
-> A polynomial $f\in F[x]$ for some field $F$ has no repeated roots if and only if $f$ and its formal derivative $f'$ are coprime in $F[x]$.
-
-<u><b>e.g.</b></u>  Consider the example above,  $f(x)=x^{p}-t\in \mathbb{F}_p(t)[x]$, then $f'(x)=0$, so $f$ and $f'$ are not coprime.
- 
-> [!proposition]
-> Every algebraic extension of a field of characteristic zero is separable, and every algebraic extension of a finite field is separable.
-> 
-
 ## Characterization of Galois Extensions
+
+Now we want to characterize Galois extensions. At the end, we will show that Galois extensions are precisely field extensions that are both [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^edfe0b|normal]] and separable, and finally we will prove the main theorem of Galois theory, which gives a one-to-one correspondence between the intermediate fields and the subgroups of the Galois group.
+
+> [!theorem] Characterization of Galois Extensions
+> A field extension $K/F$ is Galois if and only if it is [[Mathematics/Galois Theory/Symmetric Polynomial, Splitting Fields and Normal Extensions#^edfe0b|normal]] and separable. Note that finite normal extensions are splitting fields, 
+> 
+
 
 > [!theorem] Characterization of Galois Extensions
 > Let $K\supset F$ be a finite extension and let $G$ be its Galois group. The followings are equivalent:
