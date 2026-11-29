@@ -21,10 +21,7 @@ A *manifold* itself is a purely topological object, but it is the most basic obj
 
 >[!definition] Manifold & Manifold with Boundary
 > An *$n$-dimensional topological manifold*, or *$n$-manifold* (without boundary) for short, is a [[Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]] and [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-5144b7350d14|second-countable]] [[Mathematics/Geometry/Differential Geometry/Manifolds, Atlases and Smooth Structures#^concept-ce681672e441|locally Euclidean space]] of dimension $n$.
-> A *manifold with boundary* is a Hausdorff and second-countable topological space $M$ such that each point has a neighbourhood homeomorphic to an open subset of the closed half-space $H^{n}=\{(x_{1},\dots,x_{n})\in \R^{n}: x_{n}\geq 0\}$. The *interior* of $M$, denoted $\operatorname{int}(M)$, is defined as
-> $$ \operatorname{int}(M) := \{p \in M : p \text{ has an open neighbourhood homeomorphic to an open set in } \R^{n}\}. $$
-> 
-> The *boundary* of $M$, denoted $\partial M$, is $\partial M=M\setminus \operatorname{int}(M)$.
+> A *manifold with boundary* is a Hausdorff and second-countable topological space $M$ such that each point has a neighbourhood homeomorphic to an open subset of the closed half-space $H^{n}=\{(x_{1},\dots,x_{n})\in \R^{n}: x_{n}\geq 0\}$. The *interior* of $M$, denoted $\operatorname{int}(M)$, is defined as $$ \operatorname{int}(M) := \{p \in M : p \text{ has an open neighbourhood homeomorphic to an open set in } \R^{n}\}. $$ The *boundary* of $M$, denoted $\partial M$, is $\partial M=M\setminus \operatorname{int}(M)$.
 > A *closed manifold* is a [[Compactness of Topological Space#^da2511|compact]] manifold without boundary. ^3407e4
 
 > [!remark]
