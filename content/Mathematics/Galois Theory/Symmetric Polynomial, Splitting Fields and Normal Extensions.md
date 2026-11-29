@@ -3,7 +3,7 @@
 ## Symmetric Polynomials
 
 > [!definition] Symmetric Polynomials
-> A polynomial $f(x_{1},x_{2},\dots,x_{n})\in R[x_{1},\dots x_{n}]$ for some unital commutative ring $R$ is *symmetric* if it is unchanged when permuting the variables. That is, $f(x_{\sigma(1)},x_{\sigma(2)},\dots,x_{\sigma(n)})=f(x_{1},x_{2},\dots,x_{n})$ for all $\sigma\in S_{n}$. In other words, they are the fixed points of the canonical $S_{n}$-action on $R[x_{1},\cdots, x_{n}]$. The set of all symmetric polynomials in $n$ variables with coefficients in $R$ is denoted by $R[x_{1},\dots,x_{n}]^{S_{n}}$.
+> A [[Polynomial Rings#^94f75e|polynomial]] $f(x_{1},x_{2},\dots,x_{n})\in R[x_{1},\dots x_{n}]$ for some [[Ring, Field and Integral Domain#^concept-b822d04b4a4b|unital commutative ring]] $R$ is *symmetric* if it is unchanged when permuting the variables. That is, $f(x_{\sigma(1)},x_{\sigma(2)},\dots,x_{\sigma(n)})=f(x_{1},x_{2},\dots,x_{n})$ for all $\sigma\in S_{n}$. In other words, they are the fixed points of the canonical $S_{n}$-action on $R[x_{1},\cdots, x_{n}]$. The set of all symmetric polynomials in $n$ variables with coefficients in $R$ is denoted by $R[x_{1},\dots,x_{n}]^{S_{n}}$.
 > The following special symmetric polynomials in $n$ variables are called *elementary*:
 > $$e_{k}(x_{1},\cdots, x_{n}) = \sum_{1\leq a_{1}<a_{2}<\cdots a_{k}\leq n} x_{a_{1}}x_{a_{2}}\cdots x_{a_{k}}, \qquad k=1,\cdots, n.$$
 > 
@@ -17,6 +17,7 @@
 > If a polynomial $f(x_{1},\cdots,x_{n})\in R[x_{1},\dots x_{n}]$ satisfies that every two monomials are in the same [[Group Actions#^705c54|orbit]], then $f$ is symmetric.
 > 
 
+*Proof by Example*  Consider a monomial $x_{1}x_{2}^{3}$. The orbit of this monomial under the action of $S_{n}$ is the set $\{x_{i}x_{j}^{3}\mid i,j=1,2,\dots,n\}$. If a polynomial $f$ has all its monomials in this orbit, then it must be symmetric because permuting the variables will only rearrange the terms in $f$ but not change the overall polynomial. $\square$
 
 > [!theorem] Fundamental Theorem of Symmetric Polynomials
 > Every symmetric polynomial $f(x_{1},x_{2},\dots,x_{n})\in R[x_{1},\dots x_{n}]$ with coefficients in a ring $R$ can be written in a unique way as a polynomial of elementary symmetric polynomials.

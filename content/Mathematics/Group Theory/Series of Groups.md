@@ -17,6 +17,10 @@ Now in this page, we introduce other series of groups, which are also important 
 
 <u><b>e.g.</b></u>  We have the following com
 
+> [!theorem] Jordan-Hölder Theorem
+> Any two composition series of a group $G$ are equivalent. In particular, the length of a composition series, if one exists, is an invariant of $G$.
+
+
 ## Central Series and Nilpotency
 
 > [!definition] Lower Central Series and Nilpotency

@@ -64,7 +64,7 @@ completed: true
 *Proof*  Suppose $f$ has more than $n$ roots $α_1, \dots, α_{m}$ ($m>n$). Then $f$ is divisible by $(x-α_1)(x-α_2) \cdots (x-α_{m})$, which has degree $n+1$. This is impossible since $\deg(f) = n$. $\square$
 
 > [!definition] Multivariable Polynomials
-> For $x_1,\dots,x_n$ and $i = (i_1,\dots,i_n) ∈ \mathbb{N}^n$ we write $x^{i}=x_1^{i_1} \dots x_n^{i_n}$. The degree of $x^i$ is $i_1+ \dots + i_n$. The collection of all these is called *the ring of polynomials in $n$ variables* with coefficients in $R$ and denoted $R[x_1,\dots,x_n]$.
+> For $x_1,\dots,x_n$ and $i = (i_1,\dots,i_n) ∈ \mathbb{N}^n$ we write $x^{i}=x_1^{i_1} \dots x_n^{i_n}$. The degree of $x^i$ is $i_1+ \dots + i_n$. The collection of all these is called *the ring of polynomials in $n$ variables* with coefficients in $R$ and denoted $R[x_1,\dots,x_n]$. ^94f75e
 
 > [!proposition]
 > $$\frac{R[x,y]}{(f(x),g(y))}\cong\frac{(R[x]/(f(x)))[y]}{g(y)}$$
