@@ -25,8 +25,10 @@
 
 *Proof*  For any $g, a,b\in G$, we have $g[a,b]g^{-1}=g aba^{-1}b^{-1}g^{-1}=[gag^{-1}, gbg^{-1}]$, so $[G,G]$ is normal. Moreover, for any $x,y\in G$, we have $$ xy[G,G]=xy (y^{-1}x^{-1}yx)[G,G]=yx[G,G],$$so $G/[G,G]$ is abelian. $\square$
 
-**Prop**  <i><u>Universal Property of Abelianisation</u></i>
-
+> [!remark]- Universal Property of Abelianisation
+> For those who like drawing diagrams, the abelianisation $\operatorname{Ab}(G)$ fits into the following commutative diagram: 
+> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/universal_property_of_abelianisation.svg" style="width:25%;"/>
+> This is in fact just the universal property of the quotient.
 
 > [!definition] Derived Series
 > The *derived series* of a [[Groups, Order and Subgroups#^6e0960|group]] $G$ is a series of normal groups by repeatedly taking commutator subgroup: 
@@ -97,14 +99,3 @@ $\quad$
 > [!definition] Centraliser
 > The *centraliser* of an element $x$ in a [[Groups, Order and Subgroups#^6e0960|group]] $G$, is the set $C_{G}(x)$ of elements that commute with $x$. 
 > Or equivalently, it is the [[Group Actions#^705c54|stabilizer]] of $x \in G$ under conjugation. ^6d802d
-
-> [!definition] Lower Central Series and Nilpotency
-> The *lower central series* of a group $G$ is defined recursively:
-> $$ C^0(G) = G, \quad C^{k+1}(G) = [C^{k}(G),G] $$
-> A [[Groups, Order and Subgroups#^6e0960|group]] $G$ is *nilpotent* if $C^{N}(G) = \{0\}$ for some $N\in\N$. ^f7e0b3
-> 
-
-> [!proposition] 
-> Every nilpotent group is solvable.
-> 
-
