@@ -6,16 +6,17 @@
 
 *Proof*  Suppose that $\newcommand{\Z}{\mathbb{Z}}\phi: F \to K$ is a ring homomorphism between two fields $F$ and $K$ such that $\phi(a) = \phi(b)$ for some $a,b\in F$. Then, we have $\phi(a-b) = 0$, which implies that $a-b = 0$ since $F$ is a field. Thus, $a = b$, and hence $\phi$ is injective. $\square$
 
-> [!lemma]
-> Let $F$ be a field, and let $f$ be an irreducible polynomial in $F[x]$. Then the ring $K = F[x]/(f)$ is an extension field of $F$, and the residue $\bar{x}$ of $x$ is a root of $f(x)$ in $K$. ^f0d7bc
-
-*Proof*  Since, the principle ideal $(f)$ in $F[x]$ is maximal if and only if $f$ is irreducible, we have that $K$ is a field. The residue $\bar{x}$ of $x$ in $K$ is the equivalence class of $x$ modulo $(f)$. By definition, $\bar{x}$ is a root of $f(x)$ in $K$. $\square$
-
 > [!definition] Complete Splitting
 > A polynomial $f(x)\in F[x]$ is said to *completely split* over a field $F$ if it can be factored into linear factors in $F[x]$.
 
-> [!proposition]
-> Let $F$ be a field, and let $f(x)$ be a monic polynomial in $F[x]$ of positive degree. There exists a field extension $K$ of $F$ such that $f(x)$ splits completely in $K$. ^e95416
+> [!theorem] Kronecker Theorem
+>  Let $F$ be a field, given a nonconstant $f \in F[x]$, there exists a field extension $K/F$ such that $K$ contains a root of $f$.
+>  In particular, if $f$ is irreducible in $F[x]$, then the ring $K = F[x]/(f)$ is an extension field of $F$, and the residue $\bar{x}$ of $x$ is a root of $f(x)$ in $K$. ^f0d7bc
+
+*Proof*  First note that we only need to prove the case when $f$ is irreducible. Indeed, if $f$ were not irreducible, we can take an irreducible factor and proceed with the same proof. Since, the principle ideal $(f)$ in $F[x]$ is maximal if and only if $f$ is irreducible, we have that $K$ is a field. The residue $\bar{x}$ of $x$ in $K$ is the equivalence class of $x$ modulo $(f)$. By definition, $\bar{x}$ is a root of $f(x)$ in $K$. $\square$
+
+> [!corollary] 
+> Let $F$ be a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]], and let $f(x)$ be a monic polynomial in $F[x]$ of positive degree. There exists a field extension $K$ of $F$ such that $f(x)$ splits completely in $K$. ^e95416
 
 *Proof*  We use induction on the degree of $f(x)$. If $\deg(f) = 1$, then $f(x)$ is linear and has a root in $F$. Thus, we can take $K = F$. Now, suppose that the statement holds for all polynomials of degree less than $n$, and let $f(x)$ be a monic polynomial of degree $n$. By [[Constructing Fields from Polynomials#^f0d7bc|the lemma]], there exists a field extension $F_{1}$ of $F$ such that $f(x)$ has a root $\alpha$ in $F_{1}$. Suppose that $f(x)$ can be factored as $f(x) = g(x)f_{1}(x)$, where $g(x)$ is a irreducible polynomial with $g(\alpha)=0$. By the induction hypothesis, there exists a field extension $F_{2}$ such that $g(x)$ splits completely in $F_{2}$, and a field extension $F_{3}$ of $F_{1}$ such that $f_{1}(x)$ splits completely in $F_{3}$. Then, the polynomial $f(x)$ splits completely in the field extension $F_{2}\cup F_{3}$. $\square$
 
