@@ -12,4 +12,4 @@
 
 The Temperley–Lieb algebra $\TL_{n}(\tau)$ can be nicely represented graphically using planar diagrams. Each generator can be visualized as a rectangular [[Planar Graphs#^c5b650|planar graph]] of noncrossing pairings of $2n$ points on two opposite sides of a rectangle with $n$ points on each of the two sides. Concretely, The generator $e_{i}$ is the graph in which the $i$-th and $(i+1)$-th point on the left side are connected to each other, similarly the two points opposite to these on the right side, and all other points are connected to the point directly across the rectangle.
 For example, the generators of $\TL_{5}(\tau)$ are
-<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/temperley_lieb_generators_five.svg" style="width:40%;"/>
+<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/temperley_lieb_generators_five.svg" style="width:32%;"/>

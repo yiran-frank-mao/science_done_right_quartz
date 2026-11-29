@@ -4,6 +4,7 @@ updated: 2026-11-25
 tags:
   - differential-geometry
   - differential-topology
+completed: true
 ---
 A *manifold* itself is a purely topological object, but it is the most basic object in differential geometry. To do calculus on a manifold, we need to equip it with a *smooth structure,* which is given by an atlas of compatible charts. So the data of a *smooth manifold* is a manifold together with a smooth structure. We will discuss these concepts in detail in the following sections.
 
