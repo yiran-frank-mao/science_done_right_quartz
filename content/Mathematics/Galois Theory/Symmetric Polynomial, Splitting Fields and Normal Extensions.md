@@ -89,3 +89,7 @@ Though normal extensions can be infinite, we are more interested in the finite e
 
 *Proof*  Since $K/F$ is finite, we can write $K=F(\alpha_{1},\dots,\alpha_{n})$ for some $\alpha_{1},\dots,\alpha_{n}\in K$. Let $f_{i}\in F[x]$ be the [[Mathematics/Ring Theory/Fields and Field Extensions#^concept-3d7e2d2c8120|minimal polynomial]] of $\alpha_{i}$ over $F$, and let $f=f_{1}f_{2}\cdots f_{n}$. Then since $K/F$ is normal, $f$ splits completely in $K$; $K$ is also the smallest field that contains all the roots of $f$ so it is the [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^concept-12eecb935785|splitting field]] of $f$.
 Conversely, suppose $K$ is the splitting field of some polynomial $f\in F[x]$. It is clear that $K/F$ is finite. For any $\alpha\in K$, its minimal polynomial over $F$ is irreducible and has $\alpha$ as a root, so it must split completely by the [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^232359|splitting field theorem]]. $\square$
+
+
+## References
+[Leo Goldmakher, GALOIS THEORY: SPLITTING FIELDS AND NORMAL EXTENSIONS](https://web.williams.edu/Mathematics/lg5/394/NormalExt.pdf)
