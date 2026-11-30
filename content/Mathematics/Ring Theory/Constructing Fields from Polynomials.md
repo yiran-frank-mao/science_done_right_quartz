@@ -40,8 +40,8 @@ $\square$
 
 ## Primitive Elements
 
-> [!definition] Primitive Element
-> Let $K$ be a field extension of $F$. An element that generates $K$, i.e. $K=F[\alpha]$, is called a *primitive element* of $K$ over $F$.
+> [!definition] Primitive Element & Simple Extension
+> Let $K$ be a field extension of $F$. An element that generates $K$, i.e. $K=F(\alpha)$, is called a *primitive element* of $K$ over $F$. In such case, we say that $K$ is a *simple extension* of $F$.
 > 
 
 > [!lemma]

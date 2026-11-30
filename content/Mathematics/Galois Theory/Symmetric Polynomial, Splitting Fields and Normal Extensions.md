@@ -53,7 +53,7 @@ Maybe the proof is not very clear, but the following example shows all the steps
 > A *splitting field* of a polynomial $f\in F[x]$ is a field extension $K$ of $F$ such that no proper subfields of $K$ can make $f$ split completely. ^concept-12eecb935785
 
 > [!proposition]
-> Splitting fields are unique up to isomorphism
+> Splitting fields are unique up to isomorphism.
 > 
 
 <u><b>e.g.</b></u>  $f(x)=x^{p}-1\in F[x]$, 
@@ -65,7 +65,7 @@ Maybe the proof is not very clear, but the following example shows all the steps
 
 Given a field isomorphism $\varphi\colon F\to F'$, we can naturally lift it to an isomorphism $\varphi_{*}\colon F[x] \to F'[x]$ by $$\varphi_{*}(a_{k}x^{k}+a_{k-1}x^{k-1}+\cdots+a_{0}):=\varphi(a_{k})x^{k}+\varphi(a_{k-1})x^{k-1}+\cdots+ \varphi(a_{0}).$$Armed with this new notation, we can now state the result:
 
-> [!lemma] Isomorphism Lifting Lemma
+> [!lemma] Isomorphism Lifting Lemma for Splitting Fields
 > Suppose $f\in F[x]$ and $\varphi\colon F\to F'$ is an isomorphism of fields. Let $K$ and $K'$ be splitting fields of $f$ and $\varphi_{*}(f)$ over $F$ and $F'$ respectively. Then
 > 1. $[K:F]=[K':F']=:n$;
 > 2. there exists one, but at most $n$, isomorphisms $\tilde{\varphi}\colon K\to K'$ such that $\tilde{\varphi}|_{F}=\varphi$.
@@ -90,6 +90,12 @@ Though normal extensions can be infinite, we are more interested in the finite e
 
 *Proof*  Since $K/F$ is finite, we can write $K=F(\alpha_{1},\dots,\alpha_{n})$ for some $\alpha_{1},\dots,\alpha_{n}\in K$. Let $f_{i}\in F[x]$ be the [[Mathematics/Ring Theory/Fields and Field Extensions#^concept-3d7e2d2c8120|minimal polynomial]] of $\alpha_{i}$ over $F$, and let $f=f_{1}f_{2}\cdots f_{n}$. Then since $K/F$ is normal, $f$ splits completely in $K$; $K$ is also the smallest field that contains all the roots of $f$ so it is the [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^concept-12eecb935785|splitting field]] of $f$.
 Conversely, suppose $K$ is the splitting field of some polynomial $f\in F[x]$. It is clear that $K/F$ is finite. For any $\alpha\in K$, its minimal polynomial over $F$ is irreducible and has $\alpha$ as a root, so it must split completely by the [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^232359|splitting field theorem]]. $\square$
+
+> [!corollary] Embedding Characterization of Normal Extensions
+> Suppose $K/F$ is a finite extension. Then $K/F$ is normal if and only if every $F$-morphism $\sigma\colon K\to \overline{F}$ fixes $K$.
+> 
+
+*Proof*  Suppose $K/F$ is normal, then it is a splitting field of some polynomial $f\in F[x]$. Suppose $\alpha_{1},\cdots, \alpha_{m}$ are the roots of $f$, then we can write $K=F(\alpha_{1},\cdots, \alpha_{m})$. Note that $\sigma$ sends roots of $f$ to roots of $f$, and $\sigma$ fixes $F$, so $\sigma$ has to fix $K$. Conversely, if every $F$-morphism $\sigma\colon K\to \overline{F}$ fixes $K$, then for any irreducible polynomial $g\in F[x]$ that has a root $\alpha\in K$, we can extend the identity map on $F$ to an $F$-morphism $\sigma\colon K\to \overline{F}$ such that $\sigma(\alpha)$ is any root of $g$. Since $\sigma$ fixes $K$, we have $\sigma(\alpha)\in K$, so $g$ splits completely in $K$. Therefore, $K/F$ is normal. $\square$
 
 
 ## References

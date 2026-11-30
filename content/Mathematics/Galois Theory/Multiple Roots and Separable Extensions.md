@@ -1,7 +1,14 @@
 ## Multiple Roots of a Polynomial
 
+> [!definition] Multiple Root
+> Let $f$ be a polynomial with coefficients in a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $F$. An element $\alpha$ in an extension field $K$ of $F$ is a *multiple (double) root*, if $(x - \alpha)^{2}$ divides $f$ over $K$. ^concept-a0244cc1debe
+
+> [!remark]
+> Sometimes, for a polynomial $f\in F[x]$, we just say that *$f$ has a multiple root* if it has a multiple root in the splitting field of $f$ over $F$. This is equivalent to saying that $f$ has a multiple root in some extension field of $F$.
+> 
+
 > [!theorem]
-> Let $f$ be a polynomial with coefficients in a field $F$. An element $\alpha$ in an extension field $K$ of $F$ is a *multiple (double) root*, meaning that $(x - \alpha)^2$ divides $f$ over $K$, if and only if it is a root of $f$ and also a root of $f'$.
+> Let $f$ be a polynomial with coefficients in a field $F$, and $K/F$ be a field extension. $\alpha\in K$ is a multiple root if and only if it is a root of $f$ and also a root of $f'$.
 > In other words, $f$ has no multiple roots if and only if $f$ and its (formal) derivative $f'$ are coprime in $F[x]$.
 
 *Proof*  Suppose that $\alpha$ is a root of $f$, say $f(x)=(x-\alpha)g(x)$. Then by the product rule of differentiation, we have $$f'(x)=(x-\alpha)g'(x)+g(x),$$hence $f'(\alpha)=0$ if and only if $g(\alpha)=0$, if and only if $(x-\alpha)^2$ divides $f(x)$. $\square$
@@ -26,12 +33,28 @@
 
 ## Separable Extensions
 
-> [!definition] Separable Extension
-> $K/F$ is *separable* if the [[Mathematics/Ring Theory/Fields and Field Extensions#^concept-3d7e2d2c8120|minimal polynomial]] over $F$ of any element in $K$ has no multiple roots. 
+> [!definition] Separable Polynomial
+> An irreducible polynomial $f\in F[x]$ is *separable* if it has no multiple roots in the splitting field of $f$. An arbitrary polynomial $f(x)$ is *separable* if each of its irreducible factors has no multiple roots in $K$.
 > 
 
-<u><b>e.g.</b></u>  We will see that most extensions in real life is separable, but here is one that is not: Consider the field $\mathbb{F}_p(t)$ of rational functions over the finite field $\mathbb{F}_p$. The polynomial $f(x)=x^{p}-t\in \mathbb{F}_p(t)[x]$ is irreducible, but $x^{p}-t=(x-t^{1/p})^{p}$ in the splitting field $\mathbb{F}_p(t^{1/p})$, because it is of characteristic $p$. Thus the extension $\mathbb{F}_p(t^{1/p})/\mathbb{F}_p(t)$ is not separable.
+<u><b>e.g.</b></u>  It does not necessarily mean that the polynomial itself has no multiple roots. For example, $(x^{2}-2)^{2}$ in $\Q[x]$ is separable because its irreducible factor $x^{2}-2$ has no multiple roots in $\Q(\sqrt{2})$, but $(x^{2}-2)^{2}$ has a multiple root in $\Q(\sqrt{2})$.
+
+> [!definition] Separable Extension
+> Suppose $K/F$ is a field extension. An element $\alpha\in K$ is *separable over $F$* if it is either transcendental or its [[Mathematics/Ring Theory/Fields and Field Extensions#^concept-3d7e2d2c8120|minimal polynomial]] over $F$ is separable. 
+> The extension $K/F$ is *separable* if every element of $K$ is separable over $F$. ^971fa1
+
+<u><b>e.g.</b></u>  We will see that most extensions in real life is separable ([[Multiple Roots and Separable Extensions#^2ab654|see the following proposition]]), but here is one that is not: Consider the field $\mathbb{F}_p(t)$ of rational functions over the finite field $\mathbb{F}_p$. The polynomial $f(x)=x^{p}-t\in \mathbb{F}_p(t)[x]$ is irreducible, but $x^{p}-t=(x-t^{1/p})^{p}$ in the splitting field $\mathbb{F}_p(t^{1/p})$, because it is of characteristic $p$. Thus the extension $\mathbb{F}_p(t^{1/p})/\mathbb{F}_p(t)$ is not separable.
 
 > [!proposition]
-> Every algebraic extension of a field of characteristic zero is separable, and every algebraic extension of a finite field is separable.
+> Every algebraic extension of a field of characteristic zero is separable, and every algebraic extension of a finite field is separable. ^2ab654
+
+
+> [!definition] Separable Degree
+> Suppose $K/F$ is a finite extension. The *separable degree* of $K/F$, denoted by $[K:F]_{\text{s}}$, is the number of $F$-morphisms $\tilde{\varphi}\colon K \hookrightarrow \overline{F}$, where $\overline{F}/F$ is an algebraic closure of $F$.
 > 
+
+Separability of a field extension allows us to find the order of its Galois group. This is the other side of the isomorphism lifting lemma, aside from the version for finite normal extensions that we have seen.
+
+> [!lemma] Isomorphism Lifting Lemma for Separable Extensions
+> Suppose $K/F$ is a finite extension, and $\varphi\colon F \to F'$ is a field isomorphism. Denote $\overline{F'}$ as the algebraic closure of $F'$. Then the number of field embeddings $\tilde{\varphi}\colon K \to \overline{F'}$ that extend $\varphi$ is at most $[K:F]$, with equality holding iff $K/F$ is separable. 
+> In particular, $[K:F]_{\text{s}}\leq [K:F]$ with equality holding iff $K/F$ is separable.
