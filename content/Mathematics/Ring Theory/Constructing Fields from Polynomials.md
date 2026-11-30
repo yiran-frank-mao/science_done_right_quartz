@@ -69,6 +69,13 @@ $\square$
 > There are other proofs as well. See [[The Argument Principle#^89d738|proof using Rouché's theorem]], [[The Fundamental Group#^dfc77e|proof using algebraic topology]].
 
 > [!proposition]
+> Suppose $K/F$ is a finite extension of fields. Then there is an 
+> 
+
+
+
+
+> [!proposition]
 >  Let $X$ be a finite set and $R = \mathrm{Func}(X,\R)$. Then $I \triangleleft R$ is maximal iff $I = I_x =\{ f ∈ R | f (x) = 0\}$ for some $x ∈ X$.
 > 
 
