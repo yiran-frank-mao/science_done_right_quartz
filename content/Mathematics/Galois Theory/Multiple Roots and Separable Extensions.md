@@ -57,4 +57,6 @@ Separability of a field extension allows us to find the order of its Galois grou
 
 > [!lemma] Isomorphism Lifting Lemma for Separable Extensions
 > Suppose $K/F$ is a finite extension, and $\varphi\colon F \to F'$ is a field isomorphism. Denote $\overline{F'}$ as the algebraic closure of $F'$. Then the number of field embeddings $\tilde{\varphi}\colon K \to \overline{F'}$ that extend $\varphi$ is at most $[K:F]$, with equality holding iff $K/F$ is separable. 
-> In particular, $[K:F]_{\text{s}}\leq [K:F]$ with equality holding iff $K/F$ is separable.
+> In particular, $[K:F]_{\text{s}}\leq [K:F]$ with equality holding iff $K/F$ is separable. ^af041b
+
+*Proof*  We first prove the result for [[Mathematics/Ring Theory/Constructing Fields from Polynomials#^concept-c6bdfe922e2e|simple extensions]] and then generalize it using a tower of field extensions. 

@@ -44,6 +44,8 @@ $\square$
 > Let $K$ be a field extension of $F$. An element that generates $K$, i.e. $K=F(\alpha)$, is called a *primitive element* of $K$ over $F$. In such case, we say that $K$ is a *simple extension* of $F$.
 > 
 
+^concept-c6bdfe922e2e
+
 > [!lemma]
 > Let $F$ be a field of characteristic $0$, and let $K$ be an extension field that is generated over $F$ by two elements $\alpha$ and $\beta$. For all but finitely many $c\in F$, the element $\alpha + c\beta$ is a primitive element of $K$ over $F$. ^f0d7bb
 
@@ -58,22 +60,26 @@ $\square$
 ## The Fundamental Theorem of Algebra
 
 > [!definition] Algebraically Closed Field
-> A field $F$ is said to be algebraically closed if every non-constant polynomial with coefficients in $F$ has a root in $F$. ^5b9555
+> A field $F$ is said to be *algebraically closed* if every non-constant polynomial with coefficients in $F$ has a root in $F$. An *algebraic closure* of a field is a field extension that is algebraically closed. ^5b9555
 
 > [!theorem] Fundamental Theorem of Algebra
-> $\newcommand{\C}{\mathbb{C}}\C$ is an algebraically closed field. ^4e12b7
+> $\newcommand{\C}{\mathbb{C}}\C$ is an algebraically closed field, so is an algebraic closure of $\Q$ and $\newcommand{\R}{\mathbb{R}}\R$. ^4e12b7
 
 *Proof*  
 
 > [!remark]
 > There are other proofs as well. See [[The Argument Principle#^89d738|proof using Rouché's theorem]], [[The Fundamental Group#^dfc77e|proof using algebraic topology]].
 
-> [!proposition]
-> Suppose $K/F$ is a finite extension of fields. Then there is an 
+Now, one might wonder if algebraic closures are unique, and, to what extent they are unique. The following proposition answers this question.
+
+> [!proposition] Weak Universal Property of Algebraic Closures
+> Suppose $K/F$ is an algebraic extension of fields. Then there is an (possibly nonunique) embedding $\phi\colon K \hookrightarrow \overline{F}$, where $\overline{F}$ is an algebraic closure of $F$. In particular, any two algebraic closures of a given field are isomorphic.
+
+*Proof*  Let us first see why the embeddings are nonunique. Consider $\C/\R$, then $\R$ can be embedded into $\C$ through either the inclusion map or the complex conjugation map. Now we prove the existence. Suppose $K/F$ is an algebraic extension. Then every element of $K$ is algebraic over $F$. Let $\alpha \in K$, and let $f(x)$ be the minimal polynomial of $\alpha$ over $F$. Since $\overline{F}$ is algebraically closed, there exists a root $\beta$ of $f(x)$ in $\overline{F}$. We can define an embedding $\phi\colon F(\alpha) \hookrightarrow \overline{F}$ by sending $\alpha$ to $\beta$. Finally, we can extend this embedding to the whole $K$ by [[Preorder, Partial Order and Posets#^11e467|Zorn's lemma]]. $\square$
+
+> [!remark]
+> This tells us that algebraic closures are not universal! In fact, there is no universal way to extend fields, and this is exactly where *Galois theory* comes in!
 > 
-
-
-
 
 > [!proposition]
 >  Let $X$ be a finite set and $R = \mathrm{Func}(X,\R)$. Then $I \triangleleft R$ is maximal iff $I = I_x =\{ f ∈ R | f (x) = 0\}$ for some $x ∈ X$.

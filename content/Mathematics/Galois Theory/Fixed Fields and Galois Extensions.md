@@ -43,7 +43,8 @@ Now we want to characterize Galois extensions. We will show that Galois extensio
 > $$ |\Gal(K/F)| \leq [K:F]_{\text{s}}\leq [K:F], $$
 > with the first equality holding iff $K/F$ is normal, the second equality holding iff $K/F$ is separable.
 
-*Proof*  Note that there is a canonical inclusion $\Gal(K/F) \hookrightarrow \operatorname{Hom}(K/F,\overline{F}/F)$ given by composing an automorphism with the inclusion $K\hookrightarrow \overline{F}$. 
+*Proof*  Note that there is a canonical inclusion $\Phi\colon \Gal(K/F) \hookrightarrow \operatorname{Hom}(K/F,\overline{F}/F)$ given by composing an automorphism with the inclusion $\iota\colon K\hookrightarrow \overline{F}$. That is, $\Phi(\varphi)=\iota\circ \varphi$. $\Phi$ is clearly injective, so $|\Gal(K/F)| \leq [K:F]_{\text{s}}$. As both sets are finite, equality holds if and only if this $\Phi$ is surjective, if and only if every $F$-morphism $\sigma \colon K \hookrightarrow \overline{F}$ restricts to an $F$-automorphism of $K$, if and only if every $\sigma \colon K \hookrightarrow \overline{F}$ fixes $K$, if and only if $K/F$ is normal by [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^40da55|the corollary]]. 
+The second inequality is a direct consequence of [[Multiple Roots and Separable Extensions#^af041b|the isomorphism lifting lemma for separable extensions]]. $\square$
 
 Then the characterization of Galois extensions follows immediately:
 

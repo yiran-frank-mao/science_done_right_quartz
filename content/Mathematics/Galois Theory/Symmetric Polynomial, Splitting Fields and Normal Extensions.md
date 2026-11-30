@@ -92,8 +92,7 @@ Though normal extensions can be infinite, we are more interested in the finite e
 Conversely, suppose $K$ is the splitting field of some polynomial $f\in F[x]$. It is clear that $K/F$ is finite. For any $\alpha\in K$, its minimal polynomial over $F$ is irreducible and has $\alpha$ as a root, so it must split completely by the [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^232359|splitting field theorem]]. $\square$
 
 > [!corollary] Embedding Characterization of Normal Extensions
-> Suppose $K/F$ is a finite extension. Then $K/F$ is normal if and only if every $F$-morphism $\sigma\colon K\to \overline{F}$ fixes $K$.
-> 
+> Suppose $K/F$ is a finite extension. Then $K/F$ is normal if and only if every $F$-morphism $\sigma\colon K\to \overline{F}$ fixes $K$, i.e., every $F$-morphism $\sigma\colon K\to \overline{F}$ is a $K$-morphism. ^40da55
 
 *Proof*  Suppose $K/F$ is normal, then it is a splitting field of some polynomial $f\in F[x]$. Suppose $\alpha_{1},\cdots, \alpha_{m}$ are the roots of $f$, then we can write $K=F(\alpha_{1},\cdots, \alpha_{m})$. Note that $\sigma$ sends roots of $f$ to roots of $f$, and $\sigma$ fixes $F$, so $\sigma$ has to fix $K$. Conversely, if every $F$-morphism $\sigma\colon K\to \overline{F}$ fixes $K$, then for any irreducible polynomial $g\in F[x]$ that has a root $\alpha\in K$, we can extend the identity map on $F$ to an $F$-morphism $\sigma\colon K\to \overline{F}$ such that $\sigma(\alpha)$ is any root of $g$. Since $\sigma$ fixes $K$, we have $\sigma(\alpha)\in K$, so $g$ splits completely in $K$. Therefore, $K/F$ is normal. $\square$
 
