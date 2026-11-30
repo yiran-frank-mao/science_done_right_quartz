@@ -48,7 +48,6 @@
 > [!proposition]
 > Every algebraic extension of a field of characteristic zero is separable, and every algebraic extension of a finite field is separable. ^2ab654
 
-
 > [!definition] Separable Degree
 > Suppose $K/F$ is a finite extension. The *separable degree* of $K/F$, denoted by $[K:F]_{\text{s}}$, is the number of $F$-morphisms $\tilde{\varphi}\colon K \hookrightarrow \overline{F}$, where $\overline{F}/F$ is an algebraic closure of $F$.
 > 
