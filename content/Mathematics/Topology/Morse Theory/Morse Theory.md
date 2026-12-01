@@ -9,7 +9,7 @@ Morse theory is a central tool in differential topology that studies the global 
 [[Morse Functions and Critical Points]]
 [[Morse Inequalities and Homology]]
 [[Handle Decompositions and Cobordisms]]
-[[Morse Homology and Floer Theory]]
+[[Morse Homology]]
 
 ## Useful Resources
 - [A visual introduction to Morse theory](https://bastian.rieck.me/blog/2019/morse_theory/)
