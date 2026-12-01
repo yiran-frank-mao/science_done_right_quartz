@@ -1,3 +1,10 @@
+## Finite Rank Operators
+
+> [!definition] Finite Rank Operator
+> A bounded linear operator $T$ on a Hilbert space $\newcommand{\H}{\mathcal{H}}\H$ is called a *finite rank operator* if the dimension of its image is finite.
+> We denote the set of all finite rank operators on $\H$ as $F(\H)$.
+> 
+
 ## Compact Operators
 
 We shall use the notion of [[Compactness of Metric Space#^f1fb8b|sequential compactness]] in a separable Hilbert space. An example would be the closed unit ball $\bar{B}$ in $\H$, which is not compact unless $\H$ is finite-dimensional. If $\H$ is finite-dimensional, then $\bar{B}$ is compact by the [[Continuous Maps on Topological Spaces#^6e5465|Hein-Borel theorem]]. Otherwise, $\H$ is infinite-dimensional. Suppose $\{e_{n}\}_{n=1}^{\infty}$ is an orthonormal basis, then no subsequence of the sequence $\{e_{n}\}_{n=1}^{\infty}$ will converge to any point in $\bar{B}$, because $\|e_{n}-e_{m}\|=\sqrt{2}$ for all $n\neq m$.
@@ -12,6 +19,10 @@ $\quad$
 
 > [!proposition]
 > Composition of a compact operator of [[Orthogonality and Bounded Linear Maps#^f95b62|bounded operator]] is compact.
+
+> [!definition] Calkin Algebra
+> The set of all compact operators $K(\H)$ on a [[Hilbert Spaces#^concept-309eb44da4da|Hilbert space]] $\H$ forms a closed, two-sided $*$-ideal in the [[C*-Algebras#^e4fdc6|C*-algebra]] of bounded operators $B(H)$. The quotient algebra $B(\H) / K(\H)$ is called the *Calkin algebra*.
+
 
 > [!theorem]
 > Suppose $T\colon \H\to\H$ is a bounded linear operator on Hilbert space $\H$, then 

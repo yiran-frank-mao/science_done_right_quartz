@@ -32,7 +32,7 @@ So $\Gal(f)$ can be viewed as a subgroup of the symmetric group $S_{n}$, and we 
 > Let $H$ be a finite group of automorphisms of a field $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its fixed field. Then $K$ is a finite extension of $F$, and its degree $[K:F]=|H|$, which is the [[Groups, Order and Subgroups#^3bce31|order]] of $H$.
 > 
 
-<u><b>e.g.</b></u>
+<u><b>e.g.</b></u>  
 
 > [!theorem] Lüroth's theorem
 > Let $F$ be a subfield of the field $\C(t)$ of rational functions that contains $\C$ and is not $\C$ itself. Then $F$ is isomorphic to a field $\C(u)$ of rational functions.
@@ -57,11 +57,6 @@ Then the characterization of Galois extensions follows immediately:
 > [!theorem] Characterization of Galois Extensions
 > A field extension $K/F$ is [[Fixed Fields and Galois Extensions#^0e5831|Galois]] if and only if it is [[Mathematics/Galois Theory/Symmetric Polynomial, Splitting Fields and Normal Extensions#^edfe0b|normal]] and [[Multiple Roots and Separable Extensions#^971fa1|separable]].
 > 
-
-
-
-
-
 
 
  

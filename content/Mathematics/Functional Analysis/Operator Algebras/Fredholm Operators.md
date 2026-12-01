@@ -16,7 +16,7 @@ completed: true
 > 1.  $\operatorname{im}(T)$ is a closed subspace of $\H$.
 > 2.  $\ker(T) = \{x \in \H : Tx = 0\}$ is finite-dimensional.
 > 3.  $\operatorname{coker}(T) = \H / \operatorname{im}(T)$ is finite-dimensional.
-> $\quad$ ^def-fredholm
+> ^def-fredholm
 
 > [!definition] Index of a Fredholm Operator
 > The *index* of a Fredholm operator $T$ is defined as the integer:
@@ -43,13 +43,8 @@ $\quad$
 Thus, $T$ is Fredholm.
 ($\Rightarrow$) If $T$ is Fredholm, its restriction $T|_{(\ker T)^\perp}: (\ker T)^\perp \to \text{Ran}(T)$ is a continuous bijection , and thus has a continuous inverse $G: \text{Ran}(T) \to (\ker T)^\perp$. Extend $G$ to all of $H$ by defining it to be $0$ on $(\text{Ran} T)^\perp = \ker(T^*)$. One can then verify that $GT = I - P_{\ker T}$ and $TG = I - P_{\ker(T^*)}$. Since $\dim(\ker T) < \infty$ and $\dim(\ker T^*) < \infty$, the projection operators $P_{\ker T}$ and $P_{\ker(T^*)}$ are finite-rank and therefore compact. $\square$
 
-## The Calkin Algebra
-
-> [!definition] Calkin Algebra
-> The set of all compact operators $K(\H)$ on a [[Hilbert Spaces#^concept-309eb44da4da|Hilbert space]] $\H$ forms a closed, two-sided $*$-ideal in the [[C*-Algebras#^e4fdc6|C*-algebra]] of bounded operators $B(H)$. The quotient algebra $B(\H) / K(\H)$ is called the *Calkin algebra*. We denote the canonical quotient map by $\pi\colon B(\H) \to B(\H) / K(\H)$.
-
 > [!corollary]
-> An operator $T \in B(\H)$ is Fredholm if and only if its image $\pi(T)$ is invertible in the Calkin algebra $B(\H)/K(\H)$.
+> An operator $T \in B(\H)$ is Fredholm if and only if its image is invertible in the Calkin algebra $B(\H)/K(\H)$.
 
 ## Properties of the Index
 
@@ -84,7 +79,7 @@ To show continuity of the index, we can show it is locally constant. For any $T 
 
 > [!theorem] Index of a Toeplitz Operator
 > If $\varphi \in C(S^{1})$ is invertible, then the Toeplitz operator $T_\varphi$ is Fredholm and its index is given by the negative of the [[The Argument Principle#^03d006|winding number]] of its symbol:
-> $$ \text{ind}(T_\varphi) = -\operatorname{wn}{wn}(\varphi) $$ ^index-toeplitz
+> $$ \text{ind}(T_\varphi) = -\operatorname{wn}(\varphi) $$ ^index-toeplitz
 
 *Proof*  First, one shows that if $\psi \in C(\mathbb{T})$ and $\varphi = e^\psi$, then $T_\varphi$ is invertible, which implies $\text{ind}(T_\varphi) = 0$.
 Now, let $\varphi$ be any invertible symbol. By the [[#^winding-number-lemma|lemma]], we can write $\varphi = e_n e^\psi$, where $n = \text{wn}(\varphi)$.
