@@ -92,7 +92,7 @@ plugins:
   - source: github:quartz-community/description
     enabled: true
     order: 70
-  - source: github:quartz-community/latex
+  - source: github:yiran-frank-mao/quartz-latex
     enabled: true
     options:
       renderEngine: "mathjax"
@@ -107,12 +107,6 @@ plugins:
           dd: '\,\d',
           pddf: [ '\frac{\partial #1}{\partial #2}', 2 ]
         }
-      # mathJaxOptions:
-      # loader:
-      #   load: ['[tex]/newcommand', '[tex]/dsfont']
-      # tex:
-      #   packages:
-      #     '[+]': ['newcommand', 'dsfont']
     order: 80
   - source: github:quartz-community/citations
     enabled: false

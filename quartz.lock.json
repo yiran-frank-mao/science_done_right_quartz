@@ -139,12 +139,6 @@
       "commit": "fa1e28fbd6e2a88cbe0e49cf1c41ecfa398e3ded",
       "installedAt": "2026-11-28T23:12:54.253Z"
     },
-    "latex": {
-      "source": "github:quartz-community/latex",
-      "resolved": "https://github.com/quartz-community/latex.git",
-      "commit": "9e0dced427dbc8e8779d2697efacee58b864a883",
-      "installedAt": "2026-11-28T23:12:54.340Z"
-    },
     "note-properties": {
       "source": "github:quartz-community/note-properties",
       "resolved": "https://github.com/quartz-community/note-properties.git",
@@ -180,6 +174,12 @@
       "resolved": "https://github.com/quartz-community/page-title.git",
       "commit": "29d14ce736e9ba09a322fc6179cd532d9c14b2ae",
       "installedAt": "2026-11-28T23:12:55.043Z"
+    },
+    "quartz-latex": {
+      "source": "github:yiran-frank-mao/quartz-latex",
+      "resolved": "https://github.com/yiran-frank-mao/quartz-latex.git",
+      "commit": "ad7fa0b7187756de89f65d19c10792152a3d0538",
+      "installedAt": "2026-12-03T23:43:29.375Z"
     },
     "quartz-themes": {
       "source": {
