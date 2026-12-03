@@ -131,6 +131,8 @@ In summary, the above lemmas tell us immediately that
 > [!definition] Local Compactness
 > A topological space $X$ is *locally compact* if every point $x\in X$ has a compact neighbourhood. ^concept-0adb622702af
 
+<u><b>e.g.</b></u>  Any discrete topology is locally compact.
+
 > [!proposition]
 > Every [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact space]] is locally compact.
 > 
