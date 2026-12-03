@@ -5,7 +5,7 @@ Representation theory is a branch of mathematics that studies abstract algebraic
 ## Contents
 
 ### Representation of Groups
-[[Representation of Groups]]
+[[Definitions of Group Representations]]
 [[Unitary Representations]]
 
 
