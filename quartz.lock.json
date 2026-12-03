@@ -4,8 +4,8 @@
     "alias-redirects": {
       "source": "github:quartz-community/alias-redirects",
       "resolved": "https://github.com/quartz-community/alias-redirects.git",
-      "commit": "187bd385a979707bc1d81c706c90bbe7fb4eca1a",
-      "installedAt": "2026-11-28T23:12:51.592Z"
+      "commit": "0ae165613cd4aa0d22d775846ea9369d0385e959",
+      "installedAt": "2026-12-03T23:18:43.765Z"
     },
     "article-title": {
       "source": "github:quartz-community/article-title",
