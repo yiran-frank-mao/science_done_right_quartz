@@ -59,7 +59,9 @@ Maybe the proof is not very clear, but the following example shows all the steps
 <u><b>e.g.</b></u>  $f(x)=x^{p}-1\in F[x]$, 
 
 > [!theorem] Splitting Field Theorem
-> Let $K\supset F$ be a splitting field extension of a polynomial $f \in F[x]$. If an irreducible polynomial $g\in F[x]$ has one root in $K$, then it splits completely in $K$.  ^232359
+> Suppose $K/F$ is a field extension. $K/F$ is a splitting field extension of a polynomial $f \in F[x]$ if and only if any irreducible polynomial $g\in F[x]$ has one root in $K$ implies that it splits completely in $K$.  ^232359
+
+*Proof*  We first show the forward direction, assuming that $K/F$ is a splitting field of $f\in F[x]$. 
 
 ### The Isomorphism Lifting Lemma
 
@@ -98,3 +100,4 @@ Conversely, suppose $K$ is the splitting field of some polynomial $f\in F[x]$. I
 
 ## References
 [Leo Goldmakher, Galois Theory: Splitting Fields and Normal Extensions](https://web.williams.edu/Mathematics/lg5/394/NormalExt.pdf)
+[Chapter 16, Artin, Algebra](https://www.cse.iitb.ac.in/~sohoni/CS782/ArtinAlgebra.pdf)

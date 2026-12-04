@@ -28,6 +28,13 @@ So $\Gal(f)$ can be viewed as a subgroup of the symmetric group $S_{n}$, and we 
 
 ## Intermediate and Fixed Fields
 
+> [!definition] Fixed Field
+> Suppose $F$ is a field and $\newcommand{\Aut}{\operatorname{Aut}}G\leq \Aut(F)$ is a subgroup of the group of automorphisms of $F$. Then the *fixed field* of $G$, denoted $F^{G}$, is the set of elements in $F$ that are fixed by all automorphisms in $G$.
+> 
+
+It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the prime subfield of $F$.
+
+
 > [!theorem] Fixed Field Theorem
 > Let $H$ be a finite group of automorphisms of a field $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its fixed field. Then $K$ is a finite extension of $F$, and its degree $[K:F]=|H|$, which is the [[Groups, Order and Subgroups#^3bce31|order]] of $H$.
 > 
@@ -78,7 +85,7 @@ Then the characterization of Galois extensions follows immediately:
 ## The Main Theorem
 
 > [!theorem] Main Theorem of Galois Theory
-> Let $K\supset F$ be a Galois extension. Let $G$ be its Galois group. There is a one-to-one correspondence between the subgroups of $G$ and the intermediate fields $L$ such that $F\subset L\subset K$. The correspondence is given by $$H\mapsto K^{H},$$where $K^{H}$ is the fixed field of $H$, or conversely $L\mapsto \Gal(K/L)$, sending an intermediate field $L$ to its Galois group.
+> Let $K\supset F$ be a Galois extension. Let $G$ be its Galois group. There is a one-to-one correspondence between the subgroups of $G$ and the intermediate fields $L$ such that $F\subset L\subset K$. The correspondence is given by $H\mapsto K^{H}$, where $K^{H}$ is the fixed field of $H$, or conversely $L\mapsto \Gal(K/L)$, sending an intermediate field $L$ to its Galois group.
 
 > [!theorem] 
 > Let $K\supset F$ be a Galois extension with Galois group $G$, and let $L$ be the fixed field of a subgroup $H\leq G$. The extension $L\supset F$ is a Galois extension if and only if $H$ is a [[Homomorphisms, Normal Subgroup & Conjugation#^normal|normal subgroup]] of $G$. In this case, the Galois group $\Gal(L/F)$ is isomorphic to the quotient group $G/H$.
