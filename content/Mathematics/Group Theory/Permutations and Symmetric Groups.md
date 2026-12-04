@@ -2,9 +2,13 @@
 
 > [!definition] Permutation
 > A *permutation* is a bijective map $\alpha\colon \{1,…,n\} \rightarrow \{1,…,n\}$, denoted by:
-> $$ \alpha=\left(\begin{array}{ccccc}1 & 2 & 3 & \cdots & n \\\alpha(1) & \alpha(2) & \alpha(3) & \cdots & \alpha(n)\end{array}\right) $$
+> $$ 
+> \alpha=\left(\begin{array}{ccccc}1 & 2 & 3 & \cdots & n \\\alpha(1) & \alpha(2) & \alpha(3) & \cdots & \alpha(n)\end{array}\right) 
+> $$
 > or using the cycle notation: if $i_1,i_2,…,i_r$ are distinct elements from $\{1,…,n\}$ and if $\alpha \in S_n$ fixes the other elements (if any) and if
-> $$ \alpha\left(i_1\right)=i_2, \alpha\left(i_2\right)=i_3, \ldots, \alpha\left(i_r\right)=i_1 $$
+> $$ 
+> \alpha\left(i_1\right)=i_2, \alpha\left(i_2\right)=i_3, \ldots, \alpha\left(i_r\right)=i_1 
+> $$
 > then $\alpha$ is called an *$r$-cycle* and denoted $(i_{1},i_{2} \dots i_{r})$. In particular, any cycle of a single element is the identity permutation. Crucially, permutations are composed from right to left. ^caba60
 
 <u><b>e.g.</b></u>  One can check that $(1~2)(2~3)=(1~2~3)$.
@@ -16,13 +20,14 @@
 Every permutation is essentially a bijection on a finite set, so we can compose them and take inverses. For cycles, we simply write $(i_1 i_2 \cdots i_r)(j_1 j_{2} \cdots j_s)$ as the composition $(j_1 j_{2} \cdots j_s) \circ (i_1 i_2 \cdots i_r)$, which means that we apply the rightmost cycle first.
 
 > [!definition] Symmetric Group
-> The *symmetric group* $S_{n}$ consists of permutations of a set with $n$ letters $\{1,\dots,n\}$. In general, given a finite set $X$, we have the group of permutations on set $X$ to be:$$ \text{Sym}(X) = \{ f\colon X \to X \mid f \text{ is bijective} \}.$$ ^5b562f
+> The *symmetric group* $S_{n}$ consists of permutations of a set with $n$ letters $\{1,\dots,n\}$. In general, given a finite set $X$, we have the group of permutations on set $X$ to be: 
+> $$ \text{Sym}(X) = \{ f\colon X \to X \mid f \text{ is bijective} \}.$$ ^5b562f
 
 > [!proposition]
 > The followings hold for cycles:
 > 1. $(i_{1}~i_{2}~\cdots~i_{r})^{-1}=(i_{r}~i_{r-1}~\cdots~i_{1})$;
 > 2. If two cycles are disjoint, then they commute.
-> $\quad$
+> 
 
 *Proof*  (1) is clear by checking that $(i_{1}~i_{2}~\cdots~i_{r})(i_{r}~i_{r-1}~\cdots~i_{1})$ is the identity permutation. For (2), if two cycles are disjoint, then they do not affect each other's elements, hence they commute. $\square$
 
