@@ -1,3 +1,7 @@
+---
+created: 2026-12-02
+updated: 2026-12-04
+---
 > [!definition] Unitary Representation
 > A *unitary representation* of a [[Mathematics/Group Theory/Groups, Order and Subgroups#^6e0960|group]] $G$ on a (complex) Hilbert space $\newcommand{\H}{\mathcal{H}}\H$ is a group homomorphism $\rho\colon G \to U(\H)$, where $U(\H)$ denotes the group of unitary operators on $\H$. ^concept-a4eb5576f3a4
 

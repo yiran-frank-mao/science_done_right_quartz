@@ -19,10 +19,10 @@ completed: true
 1. For $\mathcal{A} = M_n(\mathbb{C})$, the trace map $\mathrm{tr}(A) = \sum_{i=1}^n a_{ii}$ is a positive linear functional.
 2. For $\mathcal{A} = C[0,1]$, the map $\newcommand{\dd}{\,\mathrm{d}}\tau(f) = \int_{0}^{1} f(x) \dd x$ is positive (but it is not a [[Gelfand Representation#^6c5c63|character]]).
 3. If $\mathcal{A}$ is commutative and $\tau$ is a [[Gelfand Representation#^6c5c63|character]], then $\tau$ is positive. For any $a = b^*b$, $\tau(a) = \tau(b^*b) = \tau(b^*) \tau(b) = \overline{\tau(b)}\tau(b) = |\tau(b)|^2 \ge 0$.
-$\quad$
 
 >[!proposition]
 > Let $\tau\colon \mathcal{A} \to \mathbb{C}$ be a positive linear map, then it is order-preserving. That is, if $a, b \in \mathcal{A}_{\text{sa}}$ with $a \le b$, then $\tau(a) \le \tau(b)$.
+> 
 
 > [!lemma] Properties of Positive Maps
 > Let $\tau\colon \mathcal{A} \to \mathbb{C}$ be a positive linear map. Then:
