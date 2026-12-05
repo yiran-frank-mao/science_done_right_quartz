@@ -13,7 +13,9 @@ Galois theory is a branch of abstract algebra that studies the symmetries of alg
 graph TD
 A[Symmetric Polynomial, Splitting Fields and Normal Extensions] --> C[Fixed Fields and Galois Extensions]
 B[Multiple Roots and Separable Extensions] --> C
-class A,B,C internal-link; 
+C --> D[Kummer Extensions and Roots of Unity]
+C --> E[Radical Extensions and Solvability]
+class A,B,C,D,E internal-link; 
 ```
 
 [[Fields and Field Extensions]]
