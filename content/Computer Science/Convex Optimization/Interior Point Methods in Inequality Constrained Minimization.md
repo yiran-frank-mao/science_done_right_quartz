@@ -1,8 +1,13 @@
+---
+created: 2025-04-13
+updated: 2026-12-04
+---
 ## Inequality Constrained Minimization
 
-**Def**  <i><u>Inequality Constrained Minimization</u></i>
-The inequality constrained minimization problem is defined as follows: $$ \begin{aligned} \text{minimize } \quad & f_0(x)\\ \text{subject to }\quad & f_i(x)\leq0 \quad i=1,\dots,m \\ & Ax=b \end{aligned} $$where $f_i$ are [[Convex Functions#^c53709|convex]], twice continuously differentiable. $A\in\R^{p\times n}$ with rank $p$. And the problem is strictly feasible, that is exists $\tilde{x} \in \textbf{dom}f_0$ such that
-$$ f_i({\tilde x}) < 0 \text{ for all $i=1,\dots,m$}, \quad A\tilde x=b $$
+> [!definition] Inequality Constrained Minimization
+> The inequality constrained minimization problem is defined as follows: $$ \begin{aligned} \text{minimize } \quad & f_0(x)\\ \text{subject to }\quad & f_i(x)\leq0 \quad i=1,\dots,m \\ & Ax=b \end{aligned} $$where $f_i$ are [[Convex Functions#^c53709|convex]], twice continuously differentiable. $A\in\R^{p\times n}$ with rank $p$. And the problem is strictly feasible, that is exists $\tilde{x} \in \textbf{dom}f_0$ such that
+> $$ f_i({\tilde x}) < 0 \text{ for all $i=1,\dots,m$}, \quad A\tilde x=b $$
+
 
 **Prop** Strong duality holds and dual optimum is attained for the above problem.
 
@@ -71,7 +76,7 @@ Repeat:
 **Def**  <i><u>Generalized Inequality Problem</u></i>
 The generalized inequality problem is defined as
 $$ \begin{aligned}\text{minimize } \quad & f_0(x)\\\text{subject to }\quad & f_i(x)\leq_{K_i} 0 \quad i=1,\dots,m \\& Ax=b \end{aligned} $$
-with $f_0$ convex, $f_i:\R^{n} \to \R^{k_i}$ convex with respect to [proper cones]() $K_i \subseteq \R^{k_i}$ and twice continuously differentiable. $A∈\R^{p×n}$with $\mathop{\text{rank}}A=p$.
+with $f_0$ convex, $f_i:\R^{n} \to \R^{k_i}$ convex with respect to proper cones $K_i \subseteq \R^{k_i}$ and twice continuously differentiable. $A∈\R^{p×n}$with $\mathop{\text{rank}}A=p$.
 
 **Def**  <i><u>Generalized Logarithm</u></i>
 A function $\psi : \R^q → \R$ is a generalized logarithm for proper cone $K \subseteq \R^q$ if
