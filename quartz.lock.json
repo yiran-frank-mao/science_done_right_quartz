@@ -145,12 +145,6 @@
       "commit": "58c6e7ea83a4491efbfb33670aa6b9954d4430cb",
       "installedAt": "2026-11-28T23:12:54.465Z"
     },
-    "obsidian-flavored-markdown": {
-      "source": "github:quartz-community/obsidian-flavored-markdown",
-      "resolved": "https://github.com/quartz-community/obsidian-flavored-markdown.git",
-      "commit": "44c64367f93bbdfc0dbbba622350903501a99232",
-      "installedAt": "2026-11-28T23:12:54.661Z"
-    },
     "obsidian-plugin-excalidraw": {
       "source": "github:quartz-community/obsidian-plugin-excalidraw",
       "resolved": "https://github.com/quartz-community/obsidian-plugin-excalidraw.git",
@@ -180,6 +174,12 @@
       "resolved": "https://github.com/yiran-frank-mao/quartz-latex.git",
       "commit": "ad7fa0b7187756de89f65d19c10792152a3d0538",
       "installedAt": "2026-12-03T23:43:29.375Z"
+    },
+    "quartz-obsidian-flavored-markdown": {
+      "source": "github:yiran-frank-mao/quartz-obsidian-flavored-markdown",
+      "resolved": "https://github.com/yiran-frank-mao/quartz-obsidian-flavored-markdown.git",
+      "commit": "8a194dd11a7c3b12c1b709d43efe68ab80cb9f54",
+      "installedAt": "2026-12-05T06:30:25.700Z"
     },
     "quartz-themes": {
       "source": {

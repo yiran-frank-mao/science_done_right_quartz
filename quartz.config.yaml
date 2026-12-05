@@ -64,7 +64,7 @@ plugins:
         dark: github-dark
       keepBackground: false
     order: 20
-  - source: github:quartz-community/obsidian-flavored-markdown
+  - source: github:yiran-frank-mao/quartz-obsidian-flavored-markdown
     enabled: true
     options:
       comments: true
