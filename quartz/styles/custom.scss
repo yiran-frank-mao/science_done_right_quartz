@@ -28,6 +28,14 @@ article .table-container {
   }
 }
 
+// Mermaid diagram typography
+.mermaid,
+.mermaid-content {
+  --pele-font: var(--bodyFont);
+  --pele-font-mono: var(--codeFont);
+  --mermaidFontSize: 16px;
+}
+
 // hide footnote heading
 .footnotes > h2 {
   display: none;

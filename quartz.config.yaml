@@ -19,7 +19,7 @@ configuration:
     typography:
       header: Libertinus Sans
       body: Libertinus Serif
-      code: IBM Plex Mono
+      code: Libertinus Mono
     colors:
       lightMode:
         light: "#faf8f8"
