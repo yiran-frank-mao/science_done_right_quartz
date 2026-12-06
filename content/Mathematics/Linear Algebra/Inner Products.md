@@ -1,3 +1,7 @@
+---
+created: 2026-02-05
+updated: 2026-12-06
+---
 Inner products generalize the idea of the dot product in $\R^{n}$ to more general vector spaces. They are useful in defining angles and lengths of vectors. ^ad5686
 
 >[!definition] Inner Product
@@ -45,12 +49,14 @@ We shall verify that the induced norm is indeed a norm. Since $\overline{\langle
 > A bounded linear map $P\colon V\to V$ on the inner product space $V$ is a projection if and only if $P\circ P=P$ (i.e., idempotent) and it is self-adjoint.
 > 
 
-*Proof*  If $P$ is a projection, then clearly $P\circ P=P$, and for all $x,y\in V$, we have $$⟨P(x),y⟩=⟨P(x),P(y)\rangle=⟨x,P(y)\rangle,$$so $P$ is self-adjoint. Conversely, if $P$ is self-adjoint and $P\circ P=P$, then consider $\newcommand{\id}{\mathrm{id}}U:=\ker(\id -P)$, for which any element is preserved by $P$. We claim that $U^{\perp}=\ker P$.
-For all $v\in \ker P$ and $u\in U$, there holds $$\langle v,u\rangle=\langle v,P(u)\rangle=\langle P(v),u\rangle=\langle 0,u\rangle=0,$$thus $v\in U^{\perp}$ and $\ker P\subseteq U^{\perp}$.
-Conversely, for any $v\in U^{\perp}$, we want to show that $P(v)\in U\cap U^{\perp}=\{0\}$. In fact, fix some $u\in U$, we have $$\langle P(v),u\rangle=\langle v,P(u)\rangle=\langle v,u\rangle=0,$$thus $P(v)\in U^{\perp}$. Moreover, since $P\circ P=P$, we have $P(P(v))=P(v)$, thus $P(v)\in U$. So $P(v)$ has to be zero, $v\in \ker P$, and we have $U^{\perp}\subseteq \ker P$.
-Note that $U=\ker(\id-P)$ must be closed, thus $U\oplus U^{\perp}=V$, so we have for all $v\in V$, $$P(v)=P(v|_{U})+P(v|_{U^{\perp}})=v|_{U},$$which means $P$ is a projection onto $U$. $\square$
+> [!proof]
+> If $P$ is a projection, then clearly $P\circ P=P$, and for all $x,y\in V$, we have $$⟨P(x),y⟩=⟨P(x),P(y)\rangle=⟨x,P(y)\rangle,$$so $P$ is self-adjoint. Conversely, if $P$ is self-adjoint and $P\circ P=P$, then consider $\newcommand{\id}{\mathrm{id}}U:=\ker(\id -P)$, for which any element is preserved by $P$. We claim that $U^{\perp}=\ker P$.
+> For all $v\in \ker P$ and $u\in U$, there holds $$\langle v,u\rangle=\langle v,P(u)\rangle=\langle P(v),u\rangle=\langle 0,u\rangle=0,$$thus $v\in U^{\perp}$ and $\ker P\subseteq U^{\perp}$.
+> Conversely, for any $v\in U^{\perp}$, we want to show that $P(v)\in U\cap U^{\perp}=\{0\}$. In fact, fix some $u\in U$, we have $$\langle P(v),u\rangle=\langle v,P(u)\rangle=\langle v,u\rangle=0,$$thus $P(v)\in U^{\perp}$. Moreover, since $P\circ P=P$, we have $P(P(v))=P(v)$, thus $P(v)\in U$. So $P(v)$ has to be zero, $v\in \ker P$, and we have $U^{\perp}\subseteq \ker P$.
+> Note that $U=\ker(\id-P)$ must be closed, thus $U\oplus U^{\perp}=V$, so we have for all $v\in V$, $$P(v)=P(v|_{U})+P(v|_{U^{\perp}})=v|_{U},$$which means $P$ is a projection onto $U$.
 
 > [!corollary]
 > Suppose $P_{1}$ and $P_{2}$ are projections. Then $P_{1}\circ P_{2}$ is a projection if and only if $P_{1}$ and $P_{2}$ commute.
 
-*Proof*  If $P_{1}\circ P_{2}$ is a projection, then $$P_{2}\circ P_{1}=P_{2}^{*}\circ P_{1}^{*}=(P_{1}\circ P_{2})^{*}=P_{1}\circ P_{2}.$$Conversely, suppose $P_{1}$ and $P_{2}$ commutes, then $$(P_{1}\circ P_{2})\circ (P_{1}\circ P_{2})=(P_{1}\circ P_{1})\circ (P_{2}\circ P_{2})=P_{1}\circ P_{2}.$$Moreover, we have $$\langle (P_{1}\circ P_{2})(u),v\rangle = \langle P_{2}(u),P_{1}(v)\rangle=\langle u,(P_{2}\circ P_{1})(v)\rangle=\langle u,(P_{1}\circ P_{2})(v)\rangle.$$$\square$
+>[!proof]
+> If $P_{1}\circ P_{2}$ is a projection, then $$P_{2}\circ P_{1}=P_{2}^{*}\circ P_{1}^{*}=(P_{1}\circ P_{2})^{*}=P_{1}\circ P_{2}.$$Conversely, suppose $P_{1}$ and $P_{2}$ commutes, then $$(P_{1}\circ P_{2})\circ (P_{1}\circ P_{2})=(P_{1}\circ P_{1})\circ (P_{2}\circ P_{2})=P_{1}\circ P_{2}.$$Moreover, we have $$\langle (P_{1}\circ P_{2})(u),v\rangle = \langle P_{2}(u),P_{1}(v)\rangle=\langle u,(P_{2}\circ P_{1})(v)\rangle=\langle u,(P_{1}\circ P_{2})(v)\rangle.$$
