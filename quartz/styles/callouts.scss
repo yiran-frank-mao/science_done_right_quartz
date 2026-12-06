@@ -290,6 +290,77 @@
   font-variant-caps: all-small-caps;
 }
 
+/* Callout for proofs */
+.callout[data-callout="proof"] {
+  --color: var(--text-normal);
+  background: transparent;
+  border: 0;
+  padding: 0em 0em;
+  margin: 0em 0;
+
+  > .callout-title {
+    display: inline;
+    padding: 0;
+    margin-inline-end: 0.5em;
+    font-style: italic;
+
+    > .callout-title-inner {
+      display: inline;
+      font-weight: normal;
+    }
+
+    > .callout-icon {
+      display: none;
+    }
+
+    > .fold-callout-icon {
+      display: inline-block;
+      vertical-align: middle;
+      margin-inline-start: 5px;
+    }
+  }
+
+  &.is-collapsed > .callout-content {
+    display: none;
+  }
+
+  &:not(.is-collapsed) > .callout-content {
+    display: inline;
+
+    // Display math can leave an empty paragraph at the end of the proof.
+    > p:is(:first-child, :last-child:empty) {
+      display: inline;
+    }
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+
+    &:not(:empty)::after {
+      content: "□";
+    }
+
+    &::after,
+    > p:last-child::after {
+      color: var(--text-muted);
+      font-style: normal;
+      float: inline-end;
+      margin-inline-start: 0.75em;
+    }
+
+    @supports selector(:has(*)) {
+      // Keep the square on the last paragraph's line without flattening the paragraph.
+      &:has(> p:last-child)::after {
+        content: none;
+      }
+
+      > p:last-child::after {
+        content: "□";
+      }
+    }
+  }
+}
+
 .callout[data-callout="comment"] .callout-title {
   background-color: var(--background-primary);
   margin-top: -24px;
