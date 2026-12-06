@@ -342,7 +342,8 @@
 
     &::after,
     > p:last-child::after {
-      color: var(--text-muted);
+      color: black;
+      font-size: 1.2em;
       font-style: normal;
       float: inline-end;
       margin-inline-start: 0.75em;
