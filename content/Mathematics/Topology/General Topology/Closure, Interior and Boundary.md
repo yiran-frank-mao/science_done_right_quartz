@@ -1,3 +1,7 @@
+---
+created: 2026-06-15
+updated: 2026-12-06
+---
 ## Closure and Interior
 
 >[!definition] Closure
@@ -41,7 +45,7 @@
 > Let $(X,τ)$ be a topological space and $A ⊂ X$. Then
 >- $A$ is open iff $A \cap \partial A = \emptyset$.
 >- $A$ is closed iff $\partial A \subset A$.
->$\quad$
+> 
 
 *Proof*  If $A$ is open, then every $x ∈ A$ has the neighborhood $A$ that does not intersect $A^{c}$ and thus $x \notin ∂A$. Thus $A∩∂A = \emptyset$. Conversely, if $A∩∂A=\emptyset$, then for any $x ∈A$ we have $x\notin ∂A$. Thus there is an open neighborhood $U_{x}$ of $x$ not intersecting both $A$ and $A^{c}$. Since $x ∈ U_{x} ∩ A$, we have $U_{x} ∩A^{c} =\emptyset$. Thus $U_{x} ⊂A$ and hence $A=\bigcup_{x\in A} U_{x}$ is open. $\square$
 

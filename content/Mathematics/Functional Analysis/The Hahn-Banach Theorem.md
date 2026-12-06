@@ -1,6 +1,6 @@
 ---
 created: 2025-09-15
-updated: 2025-09-15
+updated: 2026-12-06
 tags:
   - functional-analysis
   - banach-spaces
@@ -42,7 +42,7 @@ Since every Cauchy sequence in $X^*$ converges to an element in $X^*$, the space
 > Let $X$ be a vector space over $\R$, $p\colon X \to \R$ is a *sublinear functional* if
 > 1.  Positive homogeneity: $p(\lambda x) = \lambda p(x)$ for all $x \in X$ and $\lambda > 0$.
 > 2.  Subadditivity: $p(x+y) \leq p(x) + p(y)$ for all $x,y \in X$.
-> $\quad$
+>  
 
 > [!theorem] Hahn-Banach Theorem (Real Vector Spaces)
 > Let $X$ be a vector space over $\R$, $Y$ be a subspace of $X$, $p\colon X\to\R$ is a sublinear functional. If $f\colon Y \to \R$ is a linear functional that is dominated by $p$ on $Y$, i.e., $f(y) \le p(y)$ for all $y\in Y$, then there exists a linear extension $g\colon X \to \R$ of $f$ that is also dominated by $p$. That is, $g|_{Y}=f$, and $f(x) \le p(x)$ for all $x\in X$. ^d7e9d9
@@ -52,7 +52,7 @@ Since every Cauchy sequence in $X^*$ converges to an element in $X^*$, the space
 > - $X$ is a vector space, not necessarily normed or complete.
 > - $Y$ is a subspace, not necessarily closed.
 > - A typical example of a sublinear functional is $p(x) = C\|x\|$ for some constant $C$.
-> $\quad$
+>  
 
 *Proof*  The full proof requires [[Preorder, Partial Order and Posets#^11e467|Zorn's Lemma]] to extend the functional from a subspace to the whole space by considering a partially ordered set of all valid extensions. The key step, however, is to show that a functional can be extended by just one dimension.
 Let $f\colon Y \to \R$ be a functional dominated by $p$. Pick an element $x_0 \in X \setminus Y$.  We want to extend $f$ to the subspace $Y_{1} = \text{span}\{Y, x_{0}\}$. Any element in $Y_1$ can be uniquely written as $y + tx_0$ for $y \in Y$ and $t \in \R$. For the extension, which we'll call $g$, to be linear, it must have the form:$$ g(y + tx_0) = f(y) + t \cdot g(x_0) $$We need to define the value $g(x_0)$. Let's call this value $\gamma \in \R$.  Our task is to choose a $\gamma$ such that the extension condition $g(y + tx_0) \le p(y + tx_0)$ holds for all $y \in Y, t \in \R$.

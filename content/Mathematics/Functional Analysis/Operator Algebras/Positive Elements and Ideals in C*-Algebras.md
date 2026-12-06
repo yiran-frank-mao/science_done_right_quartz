@@ -1,3 +1,7 @@
+---
+created: 2025-10-30
+updated: 2026-12-06
+---
 ## Positive Elements
 
 > [!definition] Positive Element
@@ -61,7 +65,7 @@ By the triangle inequality: $$\|(s+t) \cdot 1 - (a+b)\| = \|(s \cdot 1 - a) + (t
 > Let $I$ be a closed two-sided ideal in a C*-algebra $\A$. Then:
 > 1. $I$ is a self-adjoint ideal (i.e., a $\ast$-ideal).
 > 2. The quotient algebra $\A/I$ is a C*-algebra with the quotient norm.
-> $\quad$
+>  
 
 To prove this, we first need a result about approximate identities.
 

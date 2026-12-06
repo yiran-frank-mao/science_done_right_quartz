@@ -1,3 +1,7 @@
+---
+created: 2026-06-22
+updated: 2026-12-06
+---
 ## Cones and Limits
 
 >[!definition] Diagram
@@ -8,7 +12,7 @@
 >- The data of a cone over $D\colon \mathsf{J} → \mathsf{C}$ with summit $C$ is a collection of morphisms $λ_j \colon C \to D_{j}$, indexed by the objects $j \in \mathsf{J}_{0}$.
 >- A family of morphisms $(\lambda_{j} \colon C \to D_{j})_{j\in\mathsf{J}_{0}}$ defines a cone over $D$ if and only if, for each morphism $f_{kj} \colon j \to k$ in $\mathsf{J}$, the following triangle commutes in $\mathsf{C}$:
 >  <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/category_cone.svg" style="width:60%;"/>
->$\quad$
+> 
 
 >[!proposition] 
 > Cones form a category $\mathbf{Cone}(D)$ for $D\in\obj\mathsf{C}$ by its morphisms are defined by morphisms in $\mathsf{C}$: $$\vartheta\colon (C,\lambda)\to(C^\prime,\lambda^\prime)$$such that the following diagram commutes in $\mathsf{C}$ for all $j\in\obj \mathsf{J}$: 

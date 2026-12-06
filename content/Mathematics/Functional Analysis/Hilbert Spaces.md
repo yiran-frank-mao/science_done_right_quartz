@@ -1,3 +1,7 @@
+---
+created: 2026-03-25
+updated: 2026-12-06
+---
 ## Hilbert Spaces and Separability
 
 > [!definition] Hilbert Space
@@ -9,7 +13,7 @@
 - The space of all complex-valued measurable function $f$ on $\R^{d}$ such that $\int_{\R^{d}}|f(x)|^{2}<\infty$, modulo the [[Relations and Functions#^14741d|equivalence relation]] of being equal almost everywhere, denoted as $L^{2}(\R^d)$, is a prime example of a separable Hilbert space. The inner product is defined as $$\langle f,g\rangle=\int_{\R^{d}}f(x)\overline{g(x)}\dd x.$$We shall first check that $L^{2}(\R^{d})$ is a vector space, and $\langle\cdot,\cdot\rangle$ is a well-defined inner product. 
   For any $f,g\in L^{2}(\R^{d})$, we have $$\int_{\R^{d}}|f+cg|^{2} \leq 4 \int_{\R^{d}}|f|^{2}+4|c|^{2}\int_{\R^{d}}|g|^{2} <\infty, $$so $f+cg\in L^{2}(\R^{d})$ for all $c\in\C$, hence $L^{2}(\R^{d})$ is a [[Mathematics/Linear Algebra/Vector Spaces#^f4b63e|vector space]]. Moreover, $$\begin{aligned} \langle f+cg,h\rangle&=\int_{\R^{d}}(f+cg)\overline{h}=\int_{\R^{d}}f\overline{h}+c\int_{\R^{d}}g\overline{h}=\langle f,h\rangle + c\langle g,h \rangle, \\ \langle f,\lambda g\rangle &=\int_{\R^{d}}f\overline{\lambda g}=\overline{\lambda}\int_{\R^{d}}f\overline{g}=\overline{\lambda}\langle f,g\rangle, \\ \langle f,g\rangle &=\int_{\R^{d}}f\overline{g}=\int_{\R^{d}}\overline{\overline{f}g}=\overline{\langle g,f\rangle}.\end{aligned}$$So the inner product is well-defined. Now we verify that $L^{2}(\R^{d})$ is complete. ^ba55f5
 - Indeed, $L^{p}(\R^{d})$ is a Hilbert space if and only if $p=2$. For $p\neq 2$, $L^{p}(\R^{d})$ is only a [[Banach Spaces#^concept-06d04a8caa8e|Banach space]].
-$\quad$
+ 
 
 ## Orthonormal Basis
 
@@ -30,7 +34,7 @@ $\quad$
 > - If $f\in H$, and $S_{n}(f):=\sum_{i=1}^{n}\langle f, e_{i}\rangle e_{i}$, then $S_{n}(f)\to f$ as $n\to\infty$.
 > - For all $f\in H$, $\|f\|^{2}=\sum_{i=1}^{\infty}|\langle f, e_{i}\rangle|^{2}$. This is called the Parseval's identity
 >
-> $\quad$
+>  
 
 *Proof*  The Parseval's identity is a direct result of the [[Inner Products#^3c5c75|Pythagorean theorem]].
 

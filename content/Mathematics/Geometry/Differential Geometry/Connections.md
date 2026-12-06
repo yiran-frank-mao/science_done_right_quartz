@@ -1,13 +1,13 @@
 ---
 created: 2024-07-26
-updated: 2024-10-23
+updated: 2026-12-06
 ---
 > [!definition] Connection
 > A connection on a [[Vector Bundles#^9cb683|vector bundle]] $E$ over smooth manifold $M$ is a map $\nabla\colon \mathfrak{X}(M) \times \Gamma(E) \to \Gamma(E)$, such that the following hold:
 >- $C^{\infty}(M)$-linearity in the first argument: $\nabla_{fX}s=f\nabla_{X}s$ for any $f\in C^{\infty}(M)$;
 >- $\R$-linearity in the second argument: $\nabla_X(as+bt)=a\nabla_Xs+b\nabla_Xt$;
 >- Leibniz rule: $\nabla_X(fs)=f\nabla_Xs+(Xf)s$ for any $f\in C^{\infty}(M)$.
->$\quad$
+> 
 > 
 
 An important special case of a connection is the affine connection or covariant derivative:

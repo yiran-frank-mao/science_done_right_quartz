@@ -1,3 +1,7 @@
+---
+created: 2026-02-26
+updated: 2026-12-06
+---
 ## Finite Rank Operators
 
 > [!definition] Finite Rank Operator
@@ -15,7 +19,7 @@ We shall use the notion of [[Compactness of Metric Space#^f1fb8b|sequential comp
 <u><b>e.g.</b></u>  
 - $T$ is compact if $\newcommand{\rank}{\operatorname{rank}}\rank T$ (i.e. dimension of the image) is finite.
 - Hilbert-Schmidt operators are compact. (See [[Compact Operators#^70449e|the corollary]])
-$\quad$
+ 
 
 > [!proposition]
 > Composition of a compact operator of [[Orthogonality and Bounded Linear Maps#^f95b62|bounded operator]] is compact.
@@ -30,7 +34,7 @@ $\quad$
 > - If $\{T_{n}\}_{n=1}^{\infty}$ is a family of compact linear operators with $\|T_{n}-T\|\to 0$ as $n$ tends to infinity, then $T$ is compact.
 > - Conversely, if $T$ is compact, there is a sequence $\{T_{n}\}$ of operators of finite rank such that $\|T_{n}-T\|\to 0$.
 > - $T$ is compact if and only if $T^{*}$ is compact.
-> $\quad$
+>  
 > 
 
 > [!corollary]

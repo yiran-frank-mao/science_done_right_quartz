@@ -1,3 +1,7 @@
+---
+created: 2025-08-06
+updated: 2026-12-06
+---
 ## Countability Axioms
 
 > [!definition] Local Basis
@@ -10,7 +14,7 @@
 <u><b>e.g.</b></u>  
 - Any metric space is first countable. To see this, note that the set of open balls centered at $x$ with radius $2^{-n}$ for all natural numbers $n$ form a countable local basis at $x$;
 - Cofinite topology on uncountable sets is not first countable;
-$\quad$
+ 
 
 > [!proposition]
 > If a topological space $X$ is first countable, then it has a countable nested local basis $$N_{1}\supset N_{2} \supset N_{3} \supset\cdots $$
@@ -29,7 +33,7 @@ $\quad$
 > 1. $X$ is [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-b7c77a3b39fa|first countable]];
 > 2. $X$ is [[Mathematics/Topology/General Topology/Closure, Interior and Boundary#^acb78f|separable]];
 > 3. $X$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-871f5f6137af|Lindelöf]].
-> $\quad$
+>  
 > 
 
 *Proof*  Suppose $X$ is second countable with basis $\mathcal{B}=\{B_{1},B_{2},\cdots\}$ and $x\in X$. Pick all sets in $\mathcal{B}$ containing $x$, then this is a local basis at $x$, and is countable; To show separability, we define a countable subset by choosing a point from each basis set, say $Y:=\{x_{i} \mid x_{i}\in B_{i}\}$. Then $\overline{Y}=X$ because for any $x\notin Y$, a neighbourhood $U$ of $x$ contains some $B_{i}$, thus contains some $x_{i}\in Y$, so $x\in Y'$; The proof of Lindelöf is provided [[Compactness of Topological Space#^40d004|here]].  $\square$

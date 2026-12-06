@@ -1,3 +1,7 @@
+---
+created: 2025-09-03
+updated: 2026-12-06
+---
 >[!definition] Banach Space
 > A [[Normed Spaces#^concept-d7c3bfd21209|normed space]] $(X,\|\cdot\|)$ is a *Banach space* if it is [[Complete Metric Space#^concept-08babb55cabd|complete]] as a [[Metric Spaces#^concept-e26011bc6f0a|metric space]]. ^concept-06d04a8caa8e
 
@@ -7,7 +11,7 @@
 	- The second term $\sup_{x \neq y} \frac{|f(x) - f(y)|}{|x-y|^\alpha}$ measures the *$\alpha$-Hölder continuity* of $f$.
   Equipped with this norm, $C^{0,\alpha}(\Omega)$ is a Banach space.
 - Suppose $(X,\mathcal{S},\mu)$ is a [[Measurable Spaces and Functions#^c2e020|measure space]], then $L^{p}(X,\mathcal{S},\mu)$ is a Banach space with norm $\|f\|_{p}:=\left(\int_{X}|f|^{p}\dd\mu\right)^{1/p}$. The proof of completeness will be provided later [[Banach Spaces#^63386a|here]] after we have established a tool for proving completeness of normed spaces.
-$\quad$
+ 
 
 > [!definition] Absolutely Convergent Series
 > A series $\sum_{n=1}^{\infty}x_{n}$ in a [[Normed Spaces#^concept-d7c3bfd21209|normed space]] $(X,\|\cdot\|)$ is said to be *absolutely convergent* if the series $\sum_{n=1}^{\infty}\|x_{n}\|$ converges in $\R$.

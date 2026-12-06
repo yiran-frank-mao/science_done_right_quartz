@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 >[!definition] 
 >**Def**  <i><u>Optical Flow</u></i>
 >Optical flow is the pattern of apparent motion of image objects between two consecutive frames caused by the movement of object or camera. It is 2D vector field where each vector is a displacement vector showing the projection of velocity of points in the real world to the image plane.
@@ -25,4 +29,4 @@
 >4. Refine the optical flow estimate at the finer level.
 >5. Repeat until the original image level is reached.
 >6. The final optical flow is the refined estimate at the original image level.
->$\quad$
+> 

@@ -1,6 +1,6 @@
 ---
 created: 2024-02-21
-updated: 2024-09-17
+updated: 2026-12-06
 ---
 ## Monic and Epic
 
@@ -15,7 +15,7 @@ updated: 2024-09-17
 <u><b>e.g.</b></u>  
 - A [[Relations and Functions#^862dba|function]] $f\colon A\to B$ is epic if and only if it is [[Relations and Functions#^042daf|surjective]].
 - In a fixed poset category $\mathsf{P}$, every morphism $p ≤ q$ is both monic and epic. Because for any $f\colon p\to q\in \mor\mathsf{P}$, we have unique $g\colon r\to p$ and $h\colon q\to s$. Thus monic and epic.
-$\quad$
+ 
 
 >[!proposition] 
 >The composition of monomorphisms is a monomorphism.
@@ -42,7 +42,7 @@ $\quad$
 <u><b>e.g.</b></u>  
 - In $\mathsf{Set}$, every monomorphism splits except those with domain $\emptyset$.
 - In $\mathsf{Top}$, a continuous map is a split monomorphism if and only if it is a topological embedding whose image is a retract of the codomain.
-$\quad$
+ 
 
 Functors not necessarily preserve monomorphisms and epimorphisms. For example, the forgetful functor $U\colon \mathsf{Group}\to\mathsf{Set}$ preserves monomorphisms but not epimorphisms. Consider the inclusion $\{*\} \to \mathbb{Z}$ of groups, which is an epimorphism in $\mathsf{Group}$ but not in $\mathsf{Set}$. However, functors do preserve split monomorphisms and split epimorphisms.
 

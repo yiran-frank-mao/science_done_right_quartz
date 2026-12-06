@@ -1,3 +1,7 @@
+---
+created: 2026-07-21
+updated: 2026-12-06
+---
 ## Subspaces
 
 >[!definition] Subspace Topology
@@ -6,7 +10,7 @@
 <b><u>e.g.</u></b>  
 - If we consider $[0,1]$ as a subspace of $\R$ then the open sets in $[0,1]$ consist of all sets $U\cap [0,1]$ where $U$ is an open subset of $\R$. In particular, $[0, a)$ is open in the subspace for every $a\in(0, 1)$;
 - Suppose that $(X, d)$ is a [[Mathematics/Topology/General Topology/Metric Spaces#^concept-e26011bc6f0a|metric space]] with corresponding topology $\mathcal{T}$. If $S\subset X$ then subspace topology $\mathcal{T}_{S}$ on $S$ corresponds to the topology on $S$ that arises from the metric space $(S,d\big|_{S})$.
-$\quad$
+ 
 
 >[!proposition] 
 > Closed subset in closed subspace is closed in the original topological space.
@@ -29,7 +33,7 @@ $\quad$
 > - The restriction $f\big|_{S}\colon S\to Y$ is continuous for any subspace $S\subset X$;
 > - If $W$ is a subspace of $Y$ that contains the image $f (X)$, then $f \colon X \to W$ is continuous;
 > - If $Y$ is a subspace of $Z$, then $f \colon X \to Z$ is continuous.
-> $\quad$
+>  
 
 *Proof*  This is obvious from the above theorem. $\square$
 
@@ -88,7 +92,7 @@ $\quad$
 - For topological space $X$ and $A ⊂X$, we can collapse $A$ to a point to build space $X/A$. i.e., introduce an equivalence relation $x\sim y$ iff $x=y$ or $x,y\in A$.
 - The *cone* of a topological space $X$ is the quotient space $CX:=(X\times I)/(X\times\{0\})$, where $I=[0,1]$ is the unit interval. The cone of $S^{n}$ is homeomorphic to $D^{n+1}$.
   <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/cone_of_a_topological_space.svg" style="width:40%;"/>
-$\quad$
+ 
 
 > [!proposition]
 > The composition of two quotient maps is a quotient map; If $f\circ g$ is a quotient map, then $f$ is a quotient map.

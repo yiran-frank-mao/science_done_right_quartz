@@ -1,6 +1,7 @@
 ---
 completed: true
-updated: 2024-10-29
+updated: 2026-12-06
+created: 2025-04-13
 ---
 In fact there exists a biholomorphic map between the unit disk $\Delta=\{|z|<1\}$ and the upper half plane $\newcommand{\im}{\operatorname{im}}\newcommand{\C}{\mathbb{C}}\mathbb{H}=\{z\in\C:\im(z)>0\}$. To see why this should be the case, we will turn to a new perspective on the complex plane.
 
@@ -24,6 +25,6 @@ An obvious map to think about is the map $z \mapsto 1/z$, which is a $180$ degre
 > - $z_{0}\in\C$ but $f(z_{0})=\infty$, and $1/f$ is continuous/$\C$-differentiable/conformal at $z_{0}$.
 > - $z_{0}=\infty$ but $f(z_{0})\in\C$, and $f(1/z)$ is continuous/$\C$-differentiable/conformal at $0$.
 > - $z_{0}=\infty$ and $f(z_{0})=\infty$, and $1/f(1/z)$ is continuous/$\C$-differentiable/conformal at $0$.
-> $\quad$
+>  
 
 <u><b>e.g.</b></u>  Consider $z\mapsto\begin{cases}z^{2}-1 &\quad z\in\C \\ \infty &\quad z=\infty \end{cases}$. Case $z\in\C$, $f(z)\in\C$, so it is $\C$-differentiable at all points in $\C$, in addition, the derivative $2z$ is non-zero everywhere except at $z=0$, hence it is conformal on $\C\setminus\{0\}$. Case $z=\infty$, $f(z)=\infty$, so we consider $$1/f(1/z)=1/((1/z)^{2}-1)=z^{2}/(1-z^{2})$$which maps $0$ to $0$, and is $\C$-differentiable at $0$ with derivative $0$, hence it is $\C$-differentiable at $\infty$ but not conformal.

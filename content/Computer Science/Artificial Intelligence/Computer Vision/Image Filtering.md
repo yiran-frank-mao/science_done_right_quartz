@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 ## Correlation and Convolution
 
 >[!definition] 
@@ -58,7 +62,7 @@
 >- Gaussian filter is isotropic, i.e. it smooths the image in all directions equally.
 >- A Gaussian filter convolves with itself gives another Gaussian. Concretely, convolving two times with Gaussian kernel of width $σ$ is equivalent to convolving once with a Gaussian kernel of width $σ\sqrt{2}$.
 >- Gaussian filter is [[Image Filtering#^05577c|separable]], i.e. it can be decomposed into two 1D filters.
->$\quad$
+> 
 
 >[!definition] 
 >**Def**  <i><u>Median Filter</u></i>
@@ -94,7 +98,7 @@
 >2. Find magnitude and orientation of gradient.
 >3. Non-maximum suppression: thin wide “ridges” down to single pixel width.
 >4. Apply double threshold to determine potential edges.
->$\quad$
+> 
 
 ## Corner Detection
 

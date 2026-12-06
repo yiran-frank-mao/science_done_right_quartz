@@ -1,6 +1,6 @@
 ---
 created: 2025-09-22
-updated: 2025-09-22
+updated: 2026-12-06
 tags:
   - algebraic-topology
   - homology
@@ -40,7 +40,7 @@ From the above diagram, we know that the reduced homology $\tilde{H}_0(X)$ is th
 > The following properties hold:
 > - $C_{*}(X \sqcup Y)\cong C_{*}(X) \oplus C_{*}(Y)$,
 > - $H_n(C \oplus D) \cong H_n(C) \oplus H_n(D)$, moreover, $H_{n}(X\sqcup Y)\cong H_{n}(X)\oplus H_{n}(Y)$.
-> $\quad$
+>  
 
 > [!corollary]
 > If a space $X$ is a disjoint union of its path components $X_\alpha$, then the homology groups are direct sums:

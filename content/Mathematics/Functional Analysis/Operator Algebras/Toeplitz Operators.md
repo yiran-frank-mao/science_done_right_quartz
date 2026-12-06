@@ -1,6 +1,6 @@
 ---
 created: 2025-09-27
-updated: 2025-09-27
+updated: 2026-12-06
 tags:
   - toeplitz-operators
   - functional-analysis
@@ -13,7 +13,7 @@ Let's establish the setting for our discussion.
 - We use the *normalized arc length measure* $\newcommand{\d}{\mathrm{d}}\d\mu(\theta) = \frac{\d\theta}{2\pi}$ for $z = e^{i\theta}$.
 - We denote the Lebesgue spaces as $L^p := L^p(S^{1}, \mu)$.
 - The functions $e_n(z) = z^n$ for $\newcommand{\Z}{\mathbb{Z}}n \in \Z$ form an orthonormal basis for the [[Hilbert Spaces#^concept-309eb44da4da|Hilbert space]] $L^2(S^{1})$.
-$\quad$
+ 
 
 > [!definition] Hardy Space
 > The *Hardy space* $H^2$ is the subspace of $L^2(S^{1},\mu)$ consisting of functions whose negative Fourier coefficients vanish:
@@ -34,7 +34,7 @@ We can define operators on $L^2(S^{1},\mu)$ using functions from $L^\infty(S^{1}
 > - $\|{M_{\varphi}}\| = \|{\varphi}\|_\infty$.
 > - The map $\varphi \mapsto M_\varphi$ is a $*$-homomorphism onto its image. Specifically, $M_{\varphi}^{*} = M_{\overline{\varphi}}$, $M_{\varphi+\psi} = M_\varphi + M_\psi$, and $M_{\varphi\psi} = M_\varphi M_\psi$.
 > - $M_\varphi$ is invertible if and only if $\varphi$ is invertible in $L^\infty(S^{1},\mu)$.
-> $\quad$
+>  
 > 
 
 Using the multiplication operator and the projection onto the Hardy space, we can define the Toeplitz operator.
@@ -51,7 +51,7 @@ Using the multiplication operator and the projection onto the Hardy space, we ca
 > - **Non-multiplicativity**: In general, $T_\varphi T_\psi \neq T_{\varphi\psi}$.
 > - If $T_{\varphi}$ is invertible, then $\varphi$ is invertible, but $T_{\varphi}^{-1}\neq T_{\varphi^{-1}}$ in general.
 > - The spectrum satisfies $\sigma(\varphi) \subseteq \sigma(T_{\varphi})$.
-> $\quad$
+>  
 
 The structure of Toeplitz operators becomes clear when we examine their matrix representation with respect to the orthonormal basis $\{e_n\}_{n \ge 0}$ of $H^2$.
 

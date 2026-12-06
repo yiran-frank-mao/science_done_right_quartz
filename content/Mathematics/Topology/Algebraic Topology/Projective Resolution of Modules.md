@@ -1,6 +1,6 @@
 ---
 completed: true
-updated: 2025-10-23
+updated: 2026-12-06
 created: 2025-10-22
 tags:
   - algebraic-topology
@@ -28,7 +28,7 @@ The issue here is that given a [[Chain Complexes and Abelian Categories#^0c5eb9|
 > 1. Let $0 \to A \xrightarrow{i} B \xrightarrow{j} C \to 0$ be a short exact sequence of $R$-modules. Then for any $R$-module $G$, the induced sequence $$0 \to \Hom(C, G) \xrightarrow{j^{*}} \Hom(B, G) \xrightarrow{i^{*}} \Hom(A, G)\to 0$$ is exact at $\Hom(C, G)$ and $\Hom(B, G)$.
 > 2.  A short exact sequence $0 \to A \to B \to C \to 0$ splits if $C$ is projective.
 > 3.  If $0 \to A \to B \to C \to 0$ is a split short exact sequence, then applying the $\Hom(-,G)$ functor results in another split short exact sequence.
-> $\quad$
+>  
 
 *Proof*  The proof of (1) requires showing exactness at each position.
 - **Exactness at $\Hom(C, G)$ (i.e., $j^*$ is injective):** Suppose $j^*(\varphi) = 0$ for some $\varphi \in \Hom(C, G)$. By definition, $j^*(\varphi) = \varphi \circ j$. So, $\varphi \circ j = 0$. Since the original sequence is exact, $j$ is surjective, so $\varphi$ must be the zero map.
@@ -54,7 +54,7 @@ However, this is not well-defined so far. We need to check that different projec
 > Let $f\colon M \to N$ be a homomorphism of $R$-modules. Let $(P_\bullet, d)$ and $(Q_\bullet, e)$ be [[Projective Resolution of Modules#^4c2101|projective resolutions]] of $M$ and $N$ respectively. Then:
 > 1.  There exists a chain map $f_{\bullet}\colon P_{\bullet} \to Q_{\bullet}$ that extends $f$, meaning $f_{n} \circ d = e \circ f_{n+1}$.
 > 2.  Any two such chain maps $f_{\bullet}$ and $f_{\bullet}'$ that extend $f$ are chain homotopic.
-> $\quad$
+>  
 
 *Proof*  The proof is constructive and proceeds by induction on the degree $n$.
 * **Base Case**: By projectivity of $P_0$, we can lift the map $f \circ d_{0}\colon P_0 \to N$ to a map $f_{0}\colon P_0 \to Q_0$ such that $e \circ \alpha_0 = f \circ d_{0}$:
@@ -82,7 +82,7 @@ The previous result shows that the cohomology groups $H^n(\Hom(P_\bullet, G))$ d
 > We have the following properties of the Ext functor:
 > 1. $\Ext^{0}_{R}(M, G) \cong \Hom_{R}(M, G)$.
 > 2. $\Ext^{n}_{\Z}(M, G) \cong 0$ for $n>1$.
-> $\quad$
+>  
 
 > [!remark]+ Classification of Extensions
 > The Ext functor gets its name from its connection to extensions of modules. For $n=1$, the group $\Ext^1_R(M, G)$ provides a classification of the collection of all short exact sequences of the form

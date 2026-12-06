@@ -1,3 +1,7 @@
+---
+created: 2026-03-25
+updated: 2026-12-06
+---
 ## Products
 
 >[!definition] Product of Objects
@@ -11,7 +15,7 @@
 - Products in $\mathsf{Set}$ is [[Construction of Sets#^bd02ce|Cartesian products]].
 - Products in $\mathsf{Pos}$ is the meet (i.e., greatest lower bound) as we require that $p\times p\leq p$, $p\times q\leq q$ and $x\leq p,x\leq q\implies x\leq p\times q$.
 - Products in $\mathsf{Top}$ is the [[Constructions on Topological Spaces#^fbf303|product topology]].
-$\quad$
+ 
 
 >[!proposition] 
 > Products are unique up to [[Morphisms#^8927b3|isomorphism]].
@@ -53,7 +57,7 @@ A category $\mathbf{C}$ is said to have all finite products if it has a terminal
 - In $\mathsf{Group}$, given groups $A$ and $B$, the [[Free Groups and Relations#^f3b924|free group]] of [[Free Groups and Relations#^dc7a31|words]] $G(|A|+|B|)/{\sim}$ is usually called the free product of  $A$ and $B$, written $A \oplus B$ or $A \ast B$. The free product is actually a coproduct.
 - In the category $\mathsf{Ab}$ of [[Groups, Order and Subgroups#^6d511a|abelian groups]], the coproduct of $A$ and $B$ is the Cartesian product of the underlying sets $A$ and $B$.
 - The tensor product of [[Associative Algebras#^2c3d07|algebras]] is the coproduct in the category of commutative algebras $\mathsf{CAlg}$.
-$\quad$
+ 
 
 > [!proposition]
 > In the category $\mathsf{Ab}$ of abelian groups, there is a canonical isomorphism between the binary coproduct and product, $$A+B\cong A\times B.$$
@@ -64,7 +68,7 @@ $\quad$
 > The following properties hold for coproducts:
 > - Coproducts are unique up to isomorphism.
 > - Coproducts are associative. That is $(A+B)+C\cong A+(B+C)$.
-> $\quad$
+>  
 
  *Proof*  By duality, and the fact that the dual of an isomorphism is an isomorphism. $\square$
 

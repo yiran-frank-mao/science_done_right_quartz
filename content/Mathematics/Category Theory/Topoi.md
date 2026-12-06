@@ -1,6 +1,6 @@
 ---
 created: 2024-04-23
-updated: 2024-10-07
+updated: 2026-12-06
 ---
 ## Subobject Classifier
 
@@ -25,7 +25,7 @@ updated: 2024-10-07
 >- $\mathsf{E}$ has all [[Limits and Colimits#^d7e9c8|finite limits]];
 >- $\mathsf{E}$ has a subobject classifier;
 >- $\mathsf{E}$ has all [[Exponential#^8657d1|exponentials]].
->$\quad$
+> 
 
 >[!proposition] 
 > For any [[Structure of Categories#^20e64e|small category]] $\mathsf{C}$, the category of diagrams $\mathsf{Set}^{\mathsf{C}^{\mathrm{op}}}$ is a topos.

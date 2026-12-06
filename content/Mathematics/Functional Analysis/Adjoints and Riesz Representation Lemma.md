@@ -1,3 +1,7 @@
+---
+created: 2025-09-28
+updated: 2026-12-06
+---
 ## Riesz Representation Lemma
 
 > [!theorem] Riesz (Representation) Lemma
@@ -37,4 +41,4 @@ Through Riesz lemma, we can identify $\H^{*}$ as $\overline{\H}$! Moreover, this
 > - $T^{*}$ is also diagonalised with $\bar{\lambda}_{k}$ as the diagonal entries. Hence, $T=T^{*}$ if and only if $\lambda_{k}\in\R$ for all $k$.
 > - $T$ is unitary if and only if $|\lambda_{k}|=1$ for all $k$.
 > - $T$ is an orthogonal projection if and only if $\lambda_{k}\in\{0,1\}$ for all $k$.
-> $\quad$
+>  

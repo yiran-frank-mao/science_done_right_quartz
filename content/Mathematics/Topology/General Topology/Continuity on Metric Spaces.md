@@ -1,8 +1,9 @@
 ---
-updated: 2025-09-07
+updated: 2026-12-06
 tags:
   - equivalent-metrics
   - continuity
+created: 2025-09-07
 ---
 ## Limit and Continuity
 
@@ -13,7 +14,7 @@ tags:
 >Let $(X,d_X)$ and $(Y,d_Y)$ be [[Metric Spaces#^concept-e26011bc6f0a|metric spaces]] and let $f : X \to Y$ be a function. Then $f$ is
 >- continuous at $p \in X$ if $\lim_{x\to p}f(x)=f(p)$.
 >- continuous on $X$ if it is continuous at every point of $X$.
->$\quad$ ^d3351a
+>  ^d3351a
 
 >[!definition] Neighbourhood
 >Let $(X,d)$ be a metric space and $a ∈ X$. A set $U ⊂ X$ is called a neighborhood of $a$ if there is an open ball $B_{r}(a)$ with $B_{r}(a)⊂U$.
@@ -30,13 +31,13 @@ tags:
 >- $f$ is continuous on $X$.
 >- For every open set $O$ in $Y$, $f^{−1}(O)$ is open in $X$.
 >- For every closed set $C$ in $Y$, $f^{−1}(C)$ is closed in $X$.
->$\quad$
+> 
 
 >[!theorem] 
 >**Thrm**  Let $(X,d)$ be a metric space.
 >1. If $f,g:X\to\R$ are continuous then $f+g$ and $fg$ are continuous and $f/g$ is continuous at all points $x$ where $g(x) \neq 0$.
 >2. If $(Y,\|\cdot\|$) is a [[Normed Spaces#^concept-d7c3bfd21209|normed vector space]] and $f,g : X \to Y$ are continuous then $f +g$ is continuous.
->$\quad$
+> 
 
 >[!theorem] 
 >**Thrm**  Let $X,Y,Z$ be metric spaces. If $f \colon X →Y$ is continuous at $a$ and $g \colon Y →Z$ is continuous at $f (a)$, then $g \circ f$ is continuous at $a$.
@@ -65,7 +66,7 @@ tags:
 - Let $(X,d)$ be a metric space. Suppose $A\subset X$ is non-empty. Then we can define the distance of $x$ from $A$ by setting $d(x,A)=\inf_{z\in A}d(x,z)$. Then the function $x \mapsto d(x,A)$ is Lipschitz with Lipschitz constant $1$. For all $x,y\in X$ we have $$d(x,A)\leq d(x,z)\leq d(x,y)+d(y,z)\leq d(x,y)+d(y,A)$$ Hence $d(x,A)-d(y,A)\leq d(x,y)$. Similarly, $d(y,A)-d(x,A)\leq d(x,y)$. Thus $$d_{\R}(d(x,A),d(y,A))=|d(x,A)-d(y,A)|\leq d(x,y).$$
 - Lipschitz continuity is strictly stronger than the other two, even if the domain is compact. Consider $f(x)=\sqrt{x}$ on $[0,1]$. Then $f$ is continuous and uniformly continuous on $[0,1]$, but it is not Lipschitz. One way to see that is to consider $$\frac{|f(1/n^{2})-f(0)|}{|1/n^{2}-0|}=\frac{1/n}{1/n^{2}}=n$$for some positive integer $n$. It can be arbitrarily large, so $f$ cannot be Lipschitz.
 - In one-dimensional real analysis, a classical result is that if $f\colon [a,b]\to \R$ is differentiable with bounded derivative, then $f$ is continuous. This is easy to see by the [[Differentiation of Real Functions#^1a7318|mean value theorem]].
-$\quad$
+ 
 
 >[!proposition] 
 > A Lipschitz continuous function is continuous.
@@ -79,14 +80,14 @@ $\quad$
 >- Every set that is open in $(X, d_{2})$ is open in $(X, d_{1})$
 >- For any metric space $(Y, d_{Y})$, if $g : X \to Y$ is continuous from $(X, d_{2})$ to $(Y, d_{Y})$ then $g$ is continuous from $(X, d_1)$ to $(Y, d_Y)$
 >- For any metric space $(Y, d_{Y})$, if $f : Y \to X$ is continuous from $(Y, d_{Y})$ to $(X, d_1)$ then $f$ is continuous from $(Y, d_Y)$ into $(X, d_2)$.
->$\quad$
+> 
 
 >[!theorem] 
 > Suppose that $d_{1}$ and $d_2$ are two metrics on $X$. Then the following statements are equivalent:
 >- The open sets in $(X, d_{1})$ and $(X, d_{2})$ coincide
 >- For any metric space $(Y, d_Y)$, a function $g \colon X \to Y$ is continuous from $(X, d_1)$ into $(Y, d_Y)$ if and only if $g$ is continuous from $(X, d_2)$ into $(Y, d_Y)$
 >- For any metric space $(Y, d_{Y})$, a function $f : Y \to X$ is continuous from $(Y, d_Y)$ into $(X, d_1)$ if and only if $f$ is continuous from $(Y, d_Y)$ into $(X, d_2)$.
->$\quad$
+> 
 
 >[!definition] Topologically Equivalence
 >Two metrics $d_{1}$ and $d_{2}$ on $X$ are called *topologically equivalent*, or just *equivalent*, if the open sets in $(X, d_1)$ and $(X, d_2)$ coincide. i.e., they yield the same [[Topological Spaces#^concept-39ce12df888c|topology]].

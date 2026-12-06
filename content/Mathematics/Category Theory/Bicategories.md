@@ -1,3 +1,7 @@
+---
+created: 2026-06-24
+updated: 2026-12-06
+---
 The idea of a bicategory comes from natural transformations being the morphisms between functors, 
 
 ## Definition of Bicategory
@@ -34,4 +38,4 @@ The idea of a bicategory comes from natural transformations being the morphisms 
 >- locally small if each hom category is a small category.
 >- locally discrete if each hom category is discrete.
 >- locally partially ordered if each hom category is a partially ordered set regarded as a small category.
->$\quad$
+> 

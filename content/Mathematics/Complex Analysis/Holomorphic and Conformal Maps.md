@@ -1,6 +1,6 @@
 ---
 created: 2024-07-28
-updated: 2025-12-11
+updated: 2026-12-06
 completed: true
 ---
 ## Holomorphic Functions
@@ -43,7 +43,7 @@ In fact $\ln_{\alpha,\beta}$ are holomorphic branches of the logarithm on $A_{\a
 > - $M=\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$ for some not both zero $a,b\in \R$.
 > - $M$ is the product of a rotation $R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$ and a scaling $\begin{pmatrix}\lambda&0\\0&\lambda\end{pmatrix}$ for $\lambda>0$.
 > - For any non-zero $u,v ∈ \R^{2}$, the angle from $u$ to $v$ is the same as the angle from $Mu$ to $Mv$.
-> $\quad$
+>  
 
 *Proof*  We first show 1 implies 2. If $M$ is of the given form, then $$ M=\sqrt{a^2+b^2}\begin{pmatrix}\frac a{\sqrt{a^2+b^2}}&\frac{-b}{\sqrt{a^2+b^2}}\\\frac b{\sqrt{a^2+b^2}}&\frac a{\sqrt{a^2+b^2}}\end{pmatrix}=\begin{pmatrix}\sqrt{a^2+b^2}&0\\0&\sqrt{a^2+b^2}\end{pmatrix}R_\theta $$with $\theta=\arccos\frac a{\sqrt{a^2+b^2}}$. 
 To see 2 implies 1, we have $$\begin{pmatrix}\lambda&0\\0&\lambda\end{pmatrix}R_\theta=\begin{pmatrix}\lambda\cos\theta&-\lambda\sin\theta\\\lambda\sin\theta&\lambda\cos\theta\end{pmatrix}$$

@@ -1,3 +1,7 @@
+---
+created: 2026-04-13
+updated: 2026-12-06
+---
 In this section, we will see various kinds of ideals and their correspondence to the quotient ring. We spoil the upshot here:
 
 | Ideal $I$                                                       | $\iff$ | Quotient Ring $R/I$                                                                  |
@@ -19,7 +23,7 @@ Before we proceed, we introduce the notion of *principal ideal domain*.
 - $F[x]$ is a PID for any field $F$; ^1848b4
 - $F[x,y]$ for some field $F$ is not a principal ideal domain. The ideal $I=(x,y)$ is not principle;
 - In $\Z[x]$, $(2,x)$ is not principle.
-$\quad$
+ 
 
 > [!proposition]
 > $\Z$ is a [[Principle Ideal Domains and Various Ideals#^74559c|principal ideal domain]]. ^a3b745

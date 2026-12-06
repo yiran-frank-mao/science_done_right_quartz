@@ -1,6 +1,6 @@
 ---
 created: 2024-01-06
-updated: 2025-05-19
+updated: 2026-12-06
 ---
 >[!definition] Cover and Subcover
 >A *cover* of a set $A$ is collection $\mathcal{U}$ of sets whose union contains $A$: $$A\subset\bigcup_{U\in\mathcal{U}}U$$ A *subcover* of a cover $\mathcal{U}$ is a subset of $\mathcal{U}$ whose elements still cover $A$. A cover is *open* if all its elements are open. ^eb1952
@@ -15,7 +15,7 @@ updated: 2025-05-19
 - $\R$ is not compact, $\{(−\infty, a) : a ∈ \Z\}$ has no finite subcover;
 - $[0,1]^\mathbb{N}$ with the box topology is not compact. In fact, any discrete infinite space is not compact, since the cover of singletons has no finite subcover;
 - In any topological space $X$, a convergent sequence together with its limit is always compact.
-$\quad$
+ 
 
 > [!lemma]
 > If $T$ is a topological space and $S \subset T$ then $S$ is compact in the $T$ if and only if $S$ is compact in the [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|subspace topology]] on $S$.
@@ -144,7 +144,7 @@ In summary, the above lemmas tell us immediately that
 > 1. $X$ is locally compact;
 > 2. Every point $x\in X$ has a precompact neighbourhood;
 > 3. $X$ has a basis of precompact open sets.
-> $\quad$ ^99bdc9
+>   ^99bdc9
 
 *Proof*  3 $\Rightarrow$ 2 $\Rightarrow$ 1 is obvious. It remains to show 1 $\Rightarrow$ 3. Suppose $X$ is locally compact and Hausdorff, then for any $x\in X$ and an open neighborhood $U$ of $x$, note that $x$ has a compact neighborhood $K$, let $V:=U\cap K^{\circ}$. Then $V$ is an open neighborhood of $x$, and $\overline{V}=\overline{U\cap K^{\circ}}\subset \overline{U}\cap \overline{K^{\circ}}=\overline{U}\cap K$ is compact (ref. [[Compactness of Topological Space#^f5bb06|theorem]] and [[Compactness of Topological Space#^20b0cb|corollary]]), where the last equality holds because Hausdorffness implies that $K$ is closed. $\square$
 
@@ -162,13 +162,16 @@ So every locally compact Hausdorff space has a basis of precompact open sets. It
 > $$A\subset X \text{ is closed} \iff A\cap K \text{ is closed in } K \text{ for all compact } K\subset X. $$ ^concept-f338be9bfa88
 
 <u><b>e.g.</b></u>  [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-b7c77a3b39fa|First countable]] spaces and [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0adb622702af|locally compact]] spaces are compactly generated. Note that $\Rightarrow$ is straightforward by definition of the [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|subspace topology]]. For each of the cases, we only need to show the converse. Suppose $X$ is first countable, and $A\cap K$ is closed in $K$ for every compact $K$. As $X$ is first countable, to show $A$ is closed in $X$, we show that any convergent sequence in $A$ has its limit in $A$. Note that any convergent sequence in $A$ together its limit $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is a compact set in $X$, so its intersection with $A$ is closed in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$. But the only nonempty closed subset in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is the whole $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$, it follows that $x\in A$, so $A$ is closed.
-Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every compact $K$. For the sake of contradiction, assume $A$ is not closed in $X$ and $x$ is a limit point of $A$ that is not in $A$. Consider a compact neighbourhood $K$ of $x$, then $K\cap A$ is closed in $K$, say $K\cap A=C\cap K$ for some closed set $C\subset X$. Then $K^{\circ}\setminus C=K^{\circ} \setminus (K\cap A)$ is some open neighborhood containing $x$, but not any point in $a$, contradicting the fact that $x$ is a limit point.
+Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every compact $K$. For the sake of contradiction, assume $A$ is not closed in $X$ and $x$ is a limit point of $A$ that is not in $A$. Consider a compact neighbourhood $K$ of $x$, then $K\cap A$ is closed in $K$, say $K\cap A=C\cap K$ for some closed set $C\subset X$. Then $K^{\circ}\setminus C=K^{\circ} \setminus (K\cap A)$ is some open neighborhood containing $x$, but not any point in $a$, contradicting the fact that $x$ is a limit point. ^4e7720
 
 > [!lemma] Proper Closed Map Lemma
-> If $f \colon X \to Y$ is a proper map and $Y$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|compactly generated]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]], then $f$ is a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^cd295d|closed map]].
+> If $f \colon X \to Y$ is a [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|proper map]] and $Y$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|compactly generated]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]], then $f$ is a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^cd295d|closed map]].
 > 
 
-*Proof*  For any closed set $C\subset X$, if $K ⊂Y$ is compact, then $C\cap f^{-1}(K)$ is compact, so $f (C \cap f^{−1}(K)) = f (C) \cap K$ is compact and therefore closed in $K$ (because $Y$ is Hausdorff). Since this holds for every compact $K$, we conclude $f(C)$ is closed by compact generation of $Y$. $\square$
+^concept-72a02e644c4a
+
+> [!proof]
+> For any closed set $C\subset X$, if $K ⊂Y$ is compact, then $C\cap f^{-1}(K)$ is compact, so $f (C \cap f^{−1}(K)) = f (C) \cap K$ is compact and therefore closed in $K$ (because $Y$ is Hausdorff). Since this holds for every compact $K$, we conclude $f(C)$ is closed by compact generation of $Y$.
 
 ## Paracompactness
 

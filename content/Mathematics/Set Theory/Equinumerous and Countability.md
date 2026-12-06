@@ -1,6 +1,6 @@
 ---
 created: 2024-02-23
-updated: 2025-02-09
+updated: 2026-12-06
 ---
 ## Equinumerous Sets
 
@@ -10,7 +10,7 @@ updated: 2025-02-09
 <u><b>e.g.</b></u> 
 - We have $\newcommand{\N}{\mathbb{N}}\newcommand{\Z}{\mathbb{Z}}\N\sim\Z$ because the function $f \colon \N\to\Z$ defined by $$f(n)=\begin{cases}k \quad &\text{if } n=2k \\-k \quad &\text{if } n=2k+1\end{cases}$$is a bijection.
 - $[0,1)\sim(0,1)$ because we can take a sequence $\{a_{n}\}$ with distinct elements in $(0,1)$, say $a_{n} = \frac{1}{3^{n}}$ for $n = 1,2,\cdots$. Define $f \colon [0,1) → (0,1)$ as follows: $$f(x)=\left\{\begin{array}{ll}1/3&\quad\text{if $x=0$,}\\1/3^{n+1}&\quad\text{if $x=1/3^n$ for }n\geq1,\\x&\quad\text{otherwise}\end{array}\right.$$Then $f$ is a bijection and thus $[0, 1) ∼ (0, 1)$.
-$\quad$
+ 
 
 > [!proposition]
 > The equinumerous relation is an [[Relations and Functions#^14741d|equivalence relation]].

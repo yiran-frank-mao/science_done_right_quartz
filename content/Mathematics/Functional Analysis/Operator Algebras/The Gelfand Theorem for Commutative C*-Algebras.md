@@ -1,3 +1,7 @@
+---
+created: 2025-10-30
+updated: 2026-12-06
+---
 To state the main theorem, we first need the (complex version) Stone-Weierstrass theorem:
 ## The Stone-Weierstrass Theorem
 
@@ -94,7 +98,7 @@ We now prove the uniqueness. Suppose $\theta_1$ and $\theta_2$ are two such unit
 <u><b>e.g.</b></u>  If $f$ is a polynomial, $f(a)$ is defined algebraically. For a general continuous function $f$, we can find a sequence of polynomials $\{p_n\}$ that converges uniformly to $f$ on $\sigma(a)$, and we define $f(a) := \lim_{n\to\infty} p_n(a)$.
 1. If $A = C(X)$ for a compact Hausdorff space $X$, then for any $a \in A$ and $f \in C(\sigma(a))$, the element $f(a)$ is the composition of functions: $f(a)(x) = f(a(x))$.
 2. If $A = M_n(\mathbb{C})$ and $a$ is a self-adjoint matrix, we can diagonalize it with a unitary matrix $U$ such that $a = UDU^*$, where $D$ is a diagonal matrix of eigenvalues. Then for any $f \in C(\sigma(a))$, $f(a) = Uf(D)U^*$, where $f(D)$ is the diagonal matrix obtained by applying $f$ to each diagonal entry of $D$.
-$\quad$
+ 
 
 > [!theorem] Spectral Mapping Theorem
 > Let $a$ be a [[C*-Algebras#^1e36a9|normal element]] in a unital C\*-algebra $\mathcal{A}$. For any $f \in C(\sigma(a))$, we have:

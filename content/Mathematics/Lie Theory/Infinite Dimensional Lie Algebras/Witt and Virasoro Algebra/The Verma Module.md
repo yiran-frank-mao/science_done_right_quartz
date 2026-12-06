@@ -2,6 +2,8 @@
 tags:
   - conformal-field-theory
   - virasoro-algebra
+created: 2026-01-27
+updated: 2026-12-06
 ---
 ## Construction of the Verma Module
 
@@ -17,7 +19,7 @@ Recall that the [[Witt Algebra and Virasoro Algebra#^61c2ec|Virasoro algebra]] c
 Suppose $V$ is a complex vector space. We call $(\pi, V)$ a *highest (lowest) weight representation* for $\vir$ of weight $(h,c)$ for complex numbers $h,c$ if the following conditions are satisfied:
 - $\pi(L_{0})$ diagonalizes on $V$ with eigenvalues contained in $h+\Z_{\geq 0}$;
 - Eigenspaces of $\pi(L_{0})$ are finite-dimensional, in particular, the $h$-eigenspace is one-dimensional;
-$\quad$
+ 
 
 > [!lemma]
 > For any representation $V$ of a complex [[Lie Algebra#^5007ba|Lie algebra]] $\newcommand{\g}{\mathfrak{g}}\g$, with elements $\{d_{i}\}_{i\in\Z}$ satisfying $[d_{0},d_{n}]=\lambda(n)d_{n}$.  Let $V_{k}:=\ker(d_{0}-k)$. Then  $d_{n} V_{k} \subseteq V_{k+\lambda(n)}$ for all $n,k\in \C$.

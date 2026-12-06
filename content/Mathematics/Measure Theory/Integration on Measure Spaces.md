@@ -1,3 +1,7 @@
+---
+created: 2025-09-28
+updated: 2026-12-06
+---
 ## Real-valued Measurable Functions
 
 To discuss integration, we have to focus on functions with values in the extended real numbers.
@@ -19,7 +23,7 @@ The elementary properties of integral continue to hold:
 > - **Additivity**: If $E$ and $F$ are disjoint subsets of $X$, then $\int_{E \cup F} f = \int_E f + \int_F f.$
 > - **Monotonicity**: If $f \leq g$, then $\int f \leq \int g.$
 > - **Triangle inequality**: $\left| \int f \right| \leq \int |f|.$
-> $\quad$
+>  
 
 The basic limit theorems also hold:
 

@@ -1,6 +1,6 @@
 ---
 created: 2024-03-11
-updated: 2024-09-17
+updated: 2026-12-06
 ---
 ## Groups in a Category
 
@@ -16,7 +16,7 @@ updated: 2024-09-17
 > - $i$ is an inverse with respect to $m$, that is both sides of this commute:
 >   <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/group_object_inverse.svg" style="width:50%;"/>
 > 
-> $\quad$^6ff745
+>  ^6ff745
 
 > [!definition] Homomorphism
 > A morphism $h \colon G → H$ of groups in $\mathsf{C}$ is called a *homomorphism* if
@@ -28,7 +28,7 @@ updated: 2024-09-17
  - A [[Groups, Order and Subgroups#^6e0960|group]] in the usual sense is a group object in the category $\mathsf{Set}$.
  - A [[Topological Groups#^a4f93a|topological group]] is a group in $\mathsf{Top}$, the category of topological spaces.
  - A group object in $\mathsf{Group}$ is an [[Groups, Order and Subgroups#^6d511a|abelian group]], because the multiplication map $m \colon G \times G \to G$ is a homomorphism of groups if and only if $G$ is abelian.
-$\quad$
+ 
 
 ## Category of Groups
 

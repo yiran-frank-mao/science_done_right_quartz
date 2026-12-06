@@ -1,6 +1,6 @@
 ---
 created: 2024-09-23
-updated: 2025-05-15
+updated: 2026-12-06
 tags:
   - convergence
   - limit
@@ -28,7 +28,7 @@ Now for the general case $\newcommand{\C}{\mathbb{C}}a\in \C$, we can consider t
 - What is the radius of convergence of the Taylor series of $z\mapsto \frac{1}{1+z^{2}}$ centered at $z = 0$?
   The disk of convergence is the largest disk centered at $0$ such that $z\mapsto \frac{1}{1+z^{2}}$ defined on some $\Delta(0,\varepsilon)$ has a holomorphic extension to. As the function blows up at $\pm i$, the radius of convergence is $1$. Now consider the real function $x\mapsto \frac{1}{1+x^{2}}$, which is smooth and at every point $\newcommand{\R}{\mathbb{R}}a ∈ \R$ its Taylor series converges to $\frac{1}{1+x^{2}}$. However, it has a radius of convergence of $1$. From the real number perspective, there do not appear to be any “problems” with the functions, but the radius of convergence knows about the distance to the nearest “problem point” for the function in the complex plane.
 - Extend the above function to a more general case $z\mapsto \frac{1}{p(z)}$, where $p\in \R[z]$ is a polynomial with real coefficients, such that all roots $\lambda_{1}, \lambda_{2},\dots, \lambda_{n}$ lie in $\C\setminus\R$. Then the function $z\mapsto \frac{1}{p(z)}$ is smooth on $\R$, and at every point $a\in\R$ its Taylor series converges to $\frac{1}{p(z)}$. However, the radius of convergence of the Taylor series is the distance to the nearest root of $p$ in the complex plane, i.e. $\min_{1\leq i\leq n}|a-\lambda_{i}|$.
-$\quad$
+ 
 
 ##  The Uniqueness Theorem
 
@@ -45,7 +45,7 @@ We conclude that $S=D$, so $f=g$. $\square$
 <u><b>e.g.</b></u>
 - In fact, the complex exponential and trigonometric functions are the unique holomorphic extension of the corresponding real functions.
 - If $f\in H(\overline{D})$, then by definition there exists an open set $U$ containing $\overline{D}$ and a holomorphic function $g\in H(U)$ such that $g|_{D}=f$. By the uniqueness theorem, one can pick a convergent sequence in $D$, therefore $g$ is unique for a given $U$.
-$\quad$
+ 
 
 > [!theorem] Liouville’s Theorem
 > If $f ∈H(\C)$ is bounded, then it is constant. In general, if there exists positive $a,b\in\R$ such that $|f(z)|\leq a|z|^{n}+b$ for all $z\in\C$, then $f$ is a polynomial of degree at most $n$. ^a2323b

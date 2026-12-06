@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 >[!definition] Metric & Metric Space
 > A *metric* $d$ on a set $X$ is a map $\newcommand{\R}{\mathbb{R}}d\colon X\times X\to\R$ such that 
 > 1. Positivity: $d(x,y)\geq 0$ with equality if and only if $x=y$;
@@ -16,7 +20,7 @@
 $$ defines a metric on $X_{1} \times X_2$.
 - Let $X$ be the set of all words (finite sequences of 26 symbols). Then the *Levenshtein (spelling) distance* between word $x$ and $y$ is the minimum number of ‘edits’ required to change from $x$ to $y$, where an ‘edit’ is any one of (i) insertion of a symbol (ii) deletion of a symbol (iii) change of a letter.
 - Let $G$ be a [[Basics of Graphs#^9c650d|graph]]. The *combinatorial metric* defined on the vertices of $G$ is the minimal number of edges required to join the two vertices. (For this definition, we need to assume that each pair of vertices can be joined by a path in the graph).
-$\quad$
+ 
 
 ## Metric Subspace
 

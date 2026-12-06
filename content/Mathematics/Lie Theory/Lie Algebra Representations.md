@@ -1,3 +1,7 @@
+---
+created: 2025-10-21
+updated: 2026-12-06
+---
 > [!definition] Representation of Lie Algebras
 > Let $\newcommand{\g}{\mathfrak{g}}\g$ be a Lie algebra over a field $F$. A representation of $\g$ on a [[Mathematics/Linear Algebra/Vector Spaces#^f4b63e|vector space]] $V$ is a Lie algebra homomorphism $\newcommand{\gl}{\mathfrak{gl}}\rho\colon \g\to \gl(V)$ where $\gl(V)$ is the [Lie algebra of all linear endomorphisms on $V$](Lie%20Algebra#^d72504). ^df3ff7
 
@@ -22,7 +26,7 @@ Now let $m$ be the smallest integer such that $v_{m}\neq 0$ but $v_{m+1}=0$. Con
 - $\dim V=1$. The trivial representation with $\rho$ being the zero map.
 - $\dim V=2$. The standard representation on $V=\C^{2}$ given by inclusion $\rho\colon\sl_{2}(\C)\hookrightarrow \gl_{2}(\C)$.
 - $\dim V=3$. This is isomorphic to the adjoint representation $\ad\colon \sl_{2}(\C)\to \gl(\sl_{2}(\C))$.
-$\quad$
+ 
 
 > [!theorem] Weyl's Theorem
 > Let $\g$ be a [[Ideals, Simple and Semisimple Lie Algebras#^476cc0|semisimple]] Lie algebra over $\mathbb{C}$, with a finite dimensional representation $(\rho, V)$. Then $V$ is expressable as a direct sum of irreducible representations $V=V_{1} \oplus \cdots \oplus V_{k}$. 

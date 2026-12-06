@@ -1,3 +1,7 @@
+---
+created: 2026-05-26
+updated: 2026-12-06
+---
 ## Orientability
 
 > [!definition] 
@@ -8,7 +12,7 @@
 > - If $M$ is $R$-orientable then $H_{n}(M;R)\cong R$ and $H_{n}(M;R) \to H_{n}(M|_{x};R)$ is an isomorphism for all $x \in M$.
 > - If $M$ is not $R$-orientable then $H_{n}(M;R) \cong R[2]=\{r\in R: 2r=0\}$.
 > - $H_{k}(M;R)\cong 0$ for all $k>n$.
-> $\quad$
+>  
 
 > [!definition] Fundamental Class
 > Let $M$ be an $n$-dimensional oriented [[Connectedness and Paths#^946cc4|connected]] [[Compactness of Topological Space#^da2511|compact]] [[Manifolds, Atlases and Smooth Structures#^3407e4|manifold]]. The *fundamental class* of $M$, denoted $[M]$, is the unique generator of the top-dimensional homology group $H_n(M;R)$ that corresponds to the given orientation of $M$. 

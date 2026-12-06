@@ -1,3 +1,7 @@
+---
+created: 2026-09-29
+updated: 2026-12-06
+---
 Roughly speaking, Minkowski functionals are like seminorms, but more general and sis defined associated to some subsets of a topological vector space. Under some conditions, it can even be norms, making the topological vector space a normed space. To extend this idea, we will also discuss locally convex topological vector spaces, which are better than general topological vector spaces, and can be described by a separating family of seminorms.
 
 | Spaces                    | Structures that Determine the Topology |
@@ -14,7 +18,7 @@ Roughly speaking, Minkowski functionals are like seminorms, but more general and
 
 <u><b>e.g.</b></u>
 - Consider a [[Mathematics/Linear Algebra/Normed Spaces#^concept-d7c3bfd21209|normed vector space]] $(X,\|\cdot\|)$ and let $U:=\{x\in X\mid \|x\|\leq 1\}$ be the unit ball in $X$. Then the Minkowski functional $p_{U}$ is just the norm on $X$.
-$\quad$
+ 
 
 > [!proposition]
 > If $A$ is convex, then $p_{A}$ is bounded;
@@ -27,7 +31,7 @@ $\quad$
 > - nonnegativity: $p(x)\geq 0$ for all $x \in X$,
 > - absolute homogeneity: $p(\lambda x) = |\lambda| p(x)$ for all $\lambda \in \C$ and $x \in X$,
 > - triangle inequality: $p(x+y) \leq p(x) + p(y)$ for all $x,y \in X$.
->$\quad$ ^concept-6d942c823ab3
+>  ^concept-6d942c823ab3
 
 > [!proposition]
 > Suppose $p$ is a seminorm on a real or complex vector space $X$. Then the $\varepsilon$-ball w.r.t $p$, $\{x\in X \mid p(x)<\varepsilon\}$ is convex, balanced, and absorbing.

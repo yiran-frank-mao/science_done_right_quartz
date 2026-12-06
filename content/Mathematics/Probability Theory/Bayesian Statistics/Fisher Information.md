@@ -1,6 +1,6 @@
 ---
 created: 2024-02-05
-updated: 2024-10-13
+updated: 2026-12-06
 ---
 > [!definition] Score
 > The score or informant is defined as the gradient of the log-likelihood with respect to the parameter:$$\nabla_{\theta} \log p(x\mid \theta)$$ ^c3026b
@@ -22,7 +22,7 @@ updated: 2024-10-13
 > 2. The [[Integral#^e15bc4|integral]] of $P(X\mid\theta)$ can be differentiated under the integral sign with respect to $\theta$.
 > 3. The [[Lebesgue Integration#^7e0caa|support]] of $P(X\mid\theta)$ does not depend on $\theta$.
 > 
-> $\quad$
+>  
 
 > [!theorem] Cramér–Rao Lower Bound
 > The inverse of the Fisher information matrix is a lower bound on the variance of any [[Bayesian Framework#^08fb7d|unbiased estimator]] $t$ of $\theta$:$$\mathrm{Var}(t)\succeq I(\theta)^{-1}$$More generally, for any biased estimator $t$ with [[Bayesian Framework#^08fb7d|bias]] $b(\theta)=\mathbb{E}_{x\mid\theta}[t]-\theta$, we have:$$\mathbb{E}_{x\mid\theta}\left(t-\mathbb{E}_p(t)\right)^2\geq\frac{\left(1+b^{\prime}(\theta)\right)^2}{n\mathbb{E}_{x\mid\theta}\left[\frac\partial{\partial\theta}\log p(x\mid\theta)\right]^2}$$ ^cccdf2

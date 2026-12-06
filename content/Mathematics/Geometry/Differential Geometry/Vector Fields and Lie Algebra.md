@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 > [!definition] Vector Fields on Manifolds
 > Given a differentiable manifold $M$, a vector field $X$ on $M$ is a [[Vector Bundles#^947478|section]] of the [[Tangent Vectors and Spaces#^e3492e|tangent bundle]]. Explicitly, $X\colon M \to T(M)$ is an assignment that sends each point $p\in M$ to a tangent vector $X(p)\in T_{p}(M)$. The space of all vector fields is denoted by $\mathfrak{X}(M)$. or $\mathcal{X}(M)$. ^a87ff1
 
@@ -25,7 +29,7 @@ The space of vector fields has a rich structure:
 
 *Proof*  
 
-$\quad$
+ 
 
 ## Lie Bracket of Vector Fields
 

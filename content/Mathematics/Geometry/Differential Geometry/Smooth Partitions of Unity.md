@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 In this section, we develop bump functions and partitions of unity, which are tools for patching together local smooth objects into global ones.
 
 > [!definition] Partition of Unity
@@ -7,7 +11,7 @@ In this section, we develop bump functions and partitions of unity, which are to
 > 2. The support $\operatorname{supp}(\rho_{\alpha}) = \{x \in M : \rho_{\alpha}(x) \neq 0\}$ is contained in $U_{\alpha}$ for each $\alpha \in A$.
 > 3. The set of supports $\{\operatorname{supp}(\rho_{\alpha}) : \alpha \in A\}$ is locally finite. That is, for every point $x \in M$, there exists an open neighborhood $U$ of $x$ in $M$ such that $\{\alpha : \operatorname{supp}(\rho_{\alpha}) \cap U \neq \emptyset\}$ is finite.
 > 4. For each $x \in M$, $\sum_{\alpha \in A} \rho_{\alpha}(x) = 1$.
->$\quad$
+> 
 
 > [!theorem]  
 > Let $M$ be a manifold and $\mathcal{A}$ an open cover. Then there exists a smooth partition of unity subordinate to $\mathcal{A}$.
@@ -18,7 +22,7 @@ In this section, we develop bump functions and partitions of unity, which are to
 > - $H(x) = 1$ for $x \in \overline{B_{r_1}(0)}$,  
 > - $0 < H(x) < 1$ for $x \in B_{r_2}(0) \setminus B_{r_1}(0)$, and  
 > - $H(x) = 0$ for $x \notin B_{r_2}(0)$.
-> $\quad$
+>  
 
 *Proof*  Let $f\colon \R\to \R$ satisfy $$f(t)=\begin{cases}e^{-1/t}, \quad & t>0, \\ 0, \quad & t\leq 0.\end{cases}$$Then the function $H\colon \R^{n} \to \R$ such that $$H(x):=\frac{f(r_{2}-|x|)}{f(r_{2}-|x|)+f(|x|-r_{1})}$$will do the job. $\square$
 

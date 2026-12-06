@@ -1,6 +1,7 @@
 ---
-updated: 2025-02-12
+updated: 2026-12-06
 completed:
+created: 2026-03-05
 ---
 ## Asymptotic Notations Table
 
@@ -20,21 +21,21 @@ completed:
 > - $f(n)=\Omega\bigl((g(n)\bigr) \text{ and } g(n)=\Omega\bigl(h(n)\bigr) \implies f(n) = \Omega\bigl(h(n)\bigr)$
 > - $f(n)=o\bigl((g(n)\bigr) \text{ and } g(n)=o\bigl(h(n)\bigr) \implies f(n) = o\bigl(h(n)\bigr)$
 > - $f(n)=\omega\bigl((g(n)\bigr) \text{ and } g(n)=\omega\bigl(h(n)\bigr) \implies f(n) = \omega\bigl(h(n)\bigr)$
-> $\quad$
+>  
 
 > [!proposition] Reflexivity
 > The following properties hold:
 > - $f(n)=\Theta(f(n))$
 > - $f(n) = O(f(n))$
 > - $f(n) = \Omega(f(n))$
-> $\quad$
+>  
 
 >[!proposition] Symmetry & Transpose Symmetry
 >The following properties hold:
 >- $f(n)=\Theta\bigl((g(n)\bigr) \iff g(n)=\Theta\bigl((f(n)\bigr)$.
 >- $f(n)=O\bigl((g(n)\bigr) \iff g(n)=\Omega\bigl((f(n)\bigr)$.
 >- $f(n)=o\bigl((g(n)\bigr) \iff g(n)=\omega\bigl((f(n)\bigr)$.
->$\quad$
+> 
 
 > [!proposition]
 > Asymptotic notations are not [[Preorder, Partial Order and Posets#^a8688d|linear ordering]].

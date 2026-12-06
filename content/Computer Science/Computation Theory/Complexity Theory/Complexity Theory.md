@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 ## Complexity Classes
 
 >[!definition] 
@@ -72,4 +76,4 @@
 >- Independent Set and Vertex Cover
 >- Hamiltonian path
 >- Traveling Salesman Salesman Problem
->$\quad$
+> 

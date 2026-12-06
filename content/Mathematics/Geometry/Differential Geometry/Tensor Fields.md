@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 Tensors are mathematical objects that generalize the familiar concepts of scalars, vectors, and exterior forms to higher dimensions. Their crucial feature lies in their ability to represent physical laws in a form that remains valid regardless of the coordinate system used by an observer.
 
 ## Covectors and The Cotangent Bundle
@@ -25,7 +29,7 @@ Similar to the tangent space, the set of all covectors on $M$ forms a [[Vector B
 - A covector is just a tensor of type $(0,1)$, and a vector is a tensor of type $(1,0)$.
 - Real-valued functions are covariant, vector fields are contravariant.
 - One-forms or covectors are also covariant. This is nice, because the prefix "co-" means not only duality, but also covariance.
-$\quad$
+ 
 
 ## Tensors in Local Coordinates
 

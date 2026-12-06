@@ -1,6 +1,6 @@
 ---
 created: 2025-09-15
-updated: 2025-10-29
+updated: 2026-12-06
 tags:
   - c-star-algebra
   - functional-analysis
@@ -29,7 +29,7 @@ completed: true
 > 1. $\tau(a^*) = \overline{\tau(a)}$ for all $a \in \mathcal{A}$. In particular, $\tau(h) \in \mathbb{R}$ if $h$ is self-adjoint.
 > 2. (Cauchy-Schwarz Inequality) $|\tau(b^*a)|^2 \le \tau(a^*a)\tau(b^*b)$ for all $a, b \in \mathcal{A}$.
 > 3. $\tau$ is a bounded linear functional, and $\|\tau\| = \tau(1_{\A})$.  
-> $\quad$^8a4f1e
+>  ^8a4f1e
 
 *Proof*
 1. For a self-adjoint element $h \in \mathcal{A}_{\text{sa}}$, we have $h \pm \|h\| \cdot 1 \ge 0$. Since $\tau$ is positive, $\tau(h \pm \|h\| \cdot 1) = \tau(h) \pm \|h\|\tau(1) \ge 0$. This implies $\tau(h)$ is real. For any $a \in \mathcal{A}$, we can write $a = \text{Re}(a) + i\text{Im}(a)$. Then $\tau(a^*) = \tau(\text{Re}(a) - i\text{Im}(a)) = \tau(\text{Re}(a)) - i\tau(\text{Im}(a)) = \overline{\tau(\text{Re}(a)) + i\tau(\text{Im}(a))} = \overline{\tau(a)}$.

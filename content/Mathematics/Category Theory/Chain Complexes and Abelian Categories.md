@@ -1,3 +1,7 @@
+---
+created: 2025-10-23
+updated: 2026-12-06
+---
 The notion of abelian category is a generalization of $\mathsf{Ab}$, the category of abelian groups.
 
 ## Preadditive and Abelian Categories
@@ -12,7 +16,7 @@ The notion of abelian category is a generalization of $\mathsf{Ab}$, the categor
 > - it has all [[Objects and Elements#^74fe30|kernels]] and [[Objects and Elements#^74fe30|cokernels]];
 > - all monomorphisms are *normal*, i.e., it is the kernel of some morphism;
 > - all epimorphism is *conormal*, i.e., it is the cokernel of some morphism;
-> $\quad$ ^3c8ffc
+>   ^3c8ffc
 
 
 > [!definition] Exact Sequence

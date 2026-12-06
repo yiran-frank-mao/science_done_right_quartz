@@ -1,3 +1,7 @@
+---
+created: 2025-11-04
+updated: 2026-12-06
+---
 ## Euler Characteristic Revisited
 
 Recall the rank of an abelian group:
@@ -24,7 +28,7 @@ Now, we compute $\chi(X)$: $$\begin{aligned}\chi(X) &= \sum_{n} (-1)^n \text{ran
 - Klein Bottle: $\chi(K) = 0$.
 - Genus $g$ Surface: $\chi(M_g) = 2 - 2g$.
 - Complex Projective Space: $\newcommand{\CP}{\mathbb{C}\mathrm{P}}\chi(\CP^n) = n+1$.
-$\quad$
+ 
 
 ## Mayer-Vietoris Sequence
 

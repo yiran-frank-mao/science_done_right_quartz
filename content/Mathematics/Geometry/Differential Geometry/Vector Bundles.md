@@ -1,6 +1,6 @@
 ---
 created: 2024-08-01
-updated: 2024-09-26
+updated: 2026-12-06
 ---
 >[!definition] Vector Bundle
 >A *(real) vector bundle of rank $k$* over a base [[Topological Spaces#^concept-39ce12df888c|topological space]] $X$ (usually a [[Manifolds, Atlases and Smooth Structures#^6ef2ef|smooth manifold]]) consists of the following information: 
@@ -19,7 +19,7 @@ updated: 2024-09-26
 <u><b>e.g.</b></u>
 - The *trivial bundl*e is a projection $\pi\colon B × \R^{n} \to B$;
 - If we let $E$ be the quotient space of $I × \R$ under the identifications $(0, t) ∼ (1, −t)$ , then the projection $I × \R\to I$ induces a map $\pi\colon E\to S^{1}$ which is a one dimensional vector bundle, or line bundle. Since $E$ is homeomorphic to a Möbius band with its boundary circle deleted, we call this bundle the *Möbius bundle*.
-$\quad$
+ 
 
 >[!definition] Section
 >A section $s\colon X\to E$ of a vector bundle $E$ over $X$ through $\pi$ is essentially an assignment to choose one vector from each fiber of the bundle in a smooth manner, such that $\pi\circ s=\id$. ^947478

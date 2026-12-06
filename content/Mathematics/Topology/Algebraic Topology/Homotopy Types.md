@@ -1,9 +1,10 @@
 ---
-updated: 2025-08-23
+updated: 2026-12-06
 completed: true
 tags:
   - homotopy
   - algebraic-topology
+created: 2026-05-26
 ---
 ## Homotopy
 
@@ -26,7 +27,7 @@ tags:
 <u><b>e.g.</b></u>
 - A line segment $[0,1]$ deformation retracts to any line segment $[a,b]\subset [0,1]$.
 - The unit disk $D^{2}$ deformation retracts to its centre point.
-$\quad$
+ 
 
 > [!definition] Relative Homotopy
 > Let $A\subset X$ be a subspace. $f,g\colon X\to Y$ be continuous maps with $f|_{A}=g|_{A}$. Then we say $f\simeq g$ relative to $A$ if there exists a homotopy $H\colon X\times [0,1]\to Y$ such that $H(a,t)=f(a)=g(a)$ for all $a\in A$ and $t\in [0,1]$.

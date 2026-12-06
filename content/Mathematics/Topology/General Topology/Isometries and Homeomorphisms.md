@@ -1,6 +1,6 @@
 ---
 created: 2023-12-11
-updated: 2024-10-17
+updated: 2026-12-06
 ---
 >[!definition] Isometry
 > Suppose $X$ and $Y$ are metric spaces. Suppose that $f \colon X \to Y$ is a [[Relations and Functions#^042daf|bijection]] such that $$ d_Y(f(x),f(y))=d_X(x,y)\quad\text{ for all }x,y\in X$$Then $f$ is called an isometry between $X$ and $Y$. It preserves the distance between points. And we say that $X$ and $Y$ are isometric.
@@ -12,7 +12,7 @@ updated: 2024-10-17
 <u><b>e.g.</b></u>
 - $[0,1]$ and $(0,1)$ are not homeomorphic because $[0,1]$ is compact but $(0,1)$ is not.
 - $\R$ and $\R^{2}$ are not homeomorphic. Otherwise, if $f \colon \R → \R^{2}$ is a homeomorphism, then it also gives a homeomorphism from $R \setminus \{0\} → \R^{2} \setminus \{f (0)\}$. This is impossible, because $\R \setminus \{0\}$ is not connected while $\R^{2} \setminus \{f (0)\}$ is connected.
-$\quad$
+ 
 
 >[!proposition]
 >If $f$ is a homeomorphism then $U$ is open in $X$ if and only if $f(U)$ is open in $Y$.
@@ -30,7 +30,7 @@ $\quad$
 
 Properties that are not topological:
 - $X$ is bounded.
-$\quad$
+ 
 
 > [!proposition]
 > If $f\colon X\to Y$ is a continuous bijection, and $X$ is compact, $Y$ is Hausdorff, then $f$ is a homeomorphism. 

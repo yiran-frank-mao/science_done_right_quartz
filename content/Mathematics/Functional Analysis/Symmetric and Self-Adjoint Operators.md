@@ -1,3 +1,7 @@
+---
+created: 2025-08-03
+updated: 2026-12-06
+---
 
 > [!definition] Symmetric Operator
 > A densely defined operator on a [[Hilbert Spaces#^concept-309eb44da4da|Hilbert space]] $\H$ is *symmetric* if for all $f,g\in D(T)$, we have $\langle Tf,g\rangle=\langle f,Tg\rangle$. That is, $D(T)\subset D(T^{*})$, and $T|_{D(T)}=T^{*}|_{D(T)}$.
@@ -34,6 +38,6 @@
 > - $T$ is self-adjoint;
 > - $T$ is closed and $\ker (T^{*}\pm \hat{i})=\{0\}$;
 > - $\im (T\pm \hat{i})=\H$.
->$\quad$
+> 
 
 *Proof*  

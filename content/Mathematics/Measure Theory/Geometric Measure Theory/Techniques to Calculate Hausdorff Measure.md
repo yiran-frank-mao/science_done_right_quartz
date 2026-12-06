@@ -1,3 +1,7 @@
+---
+created: 2025-05-01
+updated: 2026-12-06
+---
 
 > [!definition] Mass Distribution
 > A [[Measurable Spaces and Functions#^c2e020|measure]] on a bounded subset of $\R^{n}$ for which $0 < μ(\R^{n}) < \infty$ will be called a mass distribution.
@@ -22,6 +26,6 @@
 > Let $F$ be a subset of $\R^n$.
 > - If there is a mass distribution $\mu$ on $F$ with $I_s(\mu) < \infty$, then $\H^{s}(F) = \infty$ and $\dim_H F \ge s$.
 > - If $F$ is a Borel set with $0 < \H^{s}(F) < \infty$, then for all $0 < t < s$, there exists a mass distribution $\mu$ on $F$ with $I_t(\mu) < \infty$.
->$\quad$
+> 
 
 *Proof*  

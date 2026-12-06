@@ -1,3 +1,7 @@
+---
+created: 2026-06-24
+updated: 2026-12-06
+---
 >[!definition] Category
 > A *category* is an algebraic structure consisting of 
 >- *Objects*: $A,B,C\dots$
@@ -19,7 +23,7 @@
 - [[Manifolds, Atlases and Smooth Structures#^6ef2ef|Smooth manifolds]] and [[Smooth Maps#^4fb5f6|smooth mappings]] form a category $\mathsf{Man}$.
 - [[Groups, Order and Subgroups#^6e0960|Groups]] and [[Homomorphisms, Normal Subgroup & Conjugation#^concept-99cd09958525|group homomorphisms]] form a category $\mathsf{Group}$.
 - Any set $S$ can be regarded as a category with objects being the elements of $S$ and only identity morphisms. This is usually called a *discrete category*. In particular, the empty set $\emptyset$ gives the empty category, and any singleton set $\{*\}$ gives a category $\mathsf{1}$ with one object and one morphism.
-$\quad$ ^008eea
+  ^008eea
 
 > [!remark]- Why $\mathsf{C}_{0}$ and $\mathsf{C}_{1}$?
 > There is a reason why objects are denoted $\mathsf{C}_{0}$ and morphisms are denoted $\mathsf{C}_{1}$. We will have a unified way to treat objects and morphisms where they are called *cells*. Specifically, objects are $0$-cells, and morphisms are $1$-cells, and "potential" morphisms between morphisms will be called  as $2$-cells. This will be discussed in detail in [[Category Theory#^f2a96d|higher categories]].
@@ -30,7 +34,7 @@ $\quad$ ^008eea
 >- objects (also known as vertices)
 >- morphisms (also known as arrows or edges)
 >- paths or composites
->$\quad$
+> 
 
 >[!definition] Subcategory
 >A subcategory $\mathsf{D}$ of a category $\mathsf{C}$ is defined by restricting to a subcollection of objects and subcollection of morphisms subject to the requirements that the subcategory $\mathsf{D}$ contains the domain and codomain of any morphism in $\mathsf{D}$, the identity morphism of any object in $\mathsf{D}$, and the composite of any composable pair of morphisms in $\mathsf{D}$.

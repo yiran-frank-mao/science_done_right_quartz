@@ -1,5 +1,5 @@
 ---
-updated: 2024-10-14
+updated: 2026-12-06
 created: 2024-01-30
 completed: true
 ---
@@ -27,7 +27,7 @@ completed: true
 > - $H\left( x\right) \leq \log(N)$ with equality if and only if $x \sim u(N)$.
 > - Entropy is the lower bound on the average number of  bits to transmit the state of a random variable.
 > - The number of binary questions lies between $H(x)$ and $H(x)+1$.
-> $\quad$
+>  
 
 >[!theorem]
 >Consider a discrete variable $X$ taking on values from the finite set $\chi$ . Let $p_{i}$ be the probability of each state, with $i=1,\dots,N$. Denote the vector of probabilities with $\vec{p}$. Then the entropy is maximized if $\vec{p}$ is uniform. That is $$H(X)\leq \log N$$with equality iff $p_{i}=\frac{1}{N}$ for all $i$.
@@ -57,7 +57,7 @@ The joint uncertainty of $X$ and $Y$ is the uncertainty of $X$ plus the uncertai
 > - $D_{\mathrm{KL}}(p \| q) \geq 0$ with equality if and only if $p=q$.
 > - Not symmetric: $D_{\mathrm{KL}}(p \| q) \neq D_{\mathrm{KL}}(q \| p)$.
 > - Not satisfy triangular inequality.
-> $\quad$
+>  
 
 >[!proposition]
 > Relative entropy is jointly convex. That is for any $\lambda \in[0,1]$, we have:$$D_{\mathrm{KL}}\left(\lambda p_{1}+(1-\lambda)p_{2} \| \lambda q_{1}+(1-\lambda)q_{2}\right)\leq \lambda D_{\mathrm{KL}}(p_{1} \| q_{1})+(1-\lambda)D_{\mathrm{KL}}(p_{2} \| q_{2})$$^00c508

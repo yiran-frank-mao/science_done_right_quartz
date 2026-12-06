@@ -1,8 +1,9 @@
 ---
-updated: 2025-02-09
+updated: 2026-12-06
 tags:
   - algebra
 completed: true
+created: 2026-06-22
 ---
 ## Graded Algebra and Filtered Algebra
 
@@ -32,7 +33,7 @@ completed: true
 > - degree is a notion of complexity (of computation).
 > - easy to deal with computation (degree by degree or up to degree $n$)
 > - can apply induction on degree
->$\quad$
+> 
 
 > [!definition] Filtered Algebra
 > A *filtered algebra* is an [[Associative Algebras#^2c3d07|algebra]] $A$ with a sequence of nested [[Ring Homomorphisms and Ideals#^395472|ideals]]: $$A=F_{0} \supseteq F_{1} \supseteq F_{2} \supseteq F_{3} \supseteq \dots$$such that $a\in F_{i}$, $b\in F_{j}$ implies $ab\in F_{i+j}$.

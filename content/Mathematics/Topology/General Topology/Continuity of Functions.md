@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 ## Limit and Continuity
 
 >[!definition] Limit on Metric Spaces
@@ -7,7 +11,7 @@
 >Let $(X,d_X)$ and $(Y,d_Y)$ be [[Metric Spaces#^concept-e26011bc6f0a|metric spaces]] and let $f : X \to Y$ be a function. Then $f$ is
 >- *continuous* at $p \in X$ if $\lim_{x\to p}f(x)=f(p)$.
 >- *continuous on $X$* if it is continuous at every point of $X$.
->$\quad$^f56121
+> ^f56121
 
 >[!definition] Neighbourhood
 >Let $(X,d)$ be a [[Metric Spaces#^concept-e26011bc6f0a|metric space]] and $a ∈ X$. A set $U ⊂ X$ is called a *neighborhood* of $a$ if there is an open ball $B_{r}(a)$ with $B_{r}(a)⊂U$.
@@ -26,13 +30,13 @@
 >- $f$ is continuous on $X$.
 >- For every open set $O$ in $Y$, $f^{−1}(O)$ is open in $X$.
 >- For every closed set $C$ in $Y$, $f^{−1}(C)$ is closed in $X$.
->$\quad$
+> 
 
 >[!theorem] 
 > Let $(X,d)$ be a [[Metric Spaces#^concept-e26011bc6f0a|metric space]].
 >1. If $f,g\colon X\to\R$ are continuous then $f+g$ and $fg$ are continuous and $f/g$ is continuous at all points $x$ where $g(x) \neq 0$.
 >2. If $(Y,\|\cdot\|$) is a [[Normed Spaces#^concept-d7c3bfd21209|normed vector space]] and $f,g : X \to Y$ are continuous then $f +g$ is continuous.
->$\quad$
+> 
 
 >[!theorem] 
 > Let $X,Y,Z$ be [[Metric Spaces#^concept-e26011bc6f0a|metric spaces]]. If $f \colon X →Y$ is continuous at $a$ and $g \colon Y →Z$ is continuous at $f (a)$, then $g \circ f$ is continuous at $a$.
@@ -68,7 +72,7 @@
 >- For any metric space $(Y, d_{Y})$, if $g : X \to Y$ is continuous from $(X, d_{2})$ to $(Y, d_{Y})$ then $g$ is continuous from $(X, d_1)$ to $(Y, d_Y)$
 >- For any metric space $(Y, d_{Y})$, if $f : Y \to X$ is continuous from $(Y, d_{Y})$ to $(X, d_1)$ then $f$ is continuous from $(Y, d_Y)$ into $(X, d_2)$.
 >
->$\quad$
+> 
 
 >[!theorem] 
 > Suppose that $d_{1}$ and $d_2$ are two metrics on $X$. Then the following statements are equivalent:
@@ -76,7 +80,7 @@
 >- For any metric space $(Y, d_Y)$, a function $g : X \to Y$ is continuous from $(X, d_1)$ into $(Y, d_Y)$ if and only if $g$ is continuous from $(X, d_2)$ into $(Y, d_Y)$
 >- For any metric space $(Y, d_{Y})$, a function $f : Y \to X$ is continuous from $(Y, d_Y)$ into $(X, d_1)$ if and only if $f$ is continuous from $(Y, d_Y)$ into $(X, d_2)$.
 >
->$\quad$
+> 
 
 >[!definition] Topologically Equivalence
 >Two metrics $d_{1}$ and $d_{2}$ on $X$ are called topologically equivalent, or just equivalent, if the open sets in $(X, d_1)$ and $(X, d_2)$ coincide.

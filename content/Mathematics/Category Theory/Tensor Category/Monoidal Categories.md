@@ -1,3 +1,7 @@
+---
+created: 2026-06-24
+updated: 2026-12-06
+---
 ## Monoidal Categories
 
 > [!definition] Monoidal Category
@@ -35,7 +39,7 @@
 - The category $\mathsf{Set}$ can carry another monoidal structure $(\mathsf{Set}, \times, \{*\})$, where the monoidal product is the [[Construction of Sets#^bd02ce|Cartesian product of sets]], and the monoidal unit is the singleton set $\{*\}$. [[Free Groups and Relations#^587eee|Monoids]] are monoid objects; Every set $X$ has a unique comonoid structure given by the diagonal map $X \to X\times X$ and the unique map $X \to \{*\}$.
 - The category of [[Mathematics/Linear Algebra/Vector Spaces#^f4b63e|vector spaces]] over a [[Ring, Field and Integral Domain#^575174|field]] $\newcommand{\K}{\mathbb{K}}\K$ $(\mathsf{Vect}_{\K}, \otimes_{\K}, \K)$ is a monoidal category with the usual [[Tensors and Tensor Products#^732917|tensor product of vector spaces]] and the field $\K$ as the monoidal unit. [[Associative Algebras#^2c3d07|Algebras]] are monoid objects; coalgebras are comonoid objects.
 - The category of categories $\mathsf{Cat}$ with the [[Constructions on Categories#^8f900b|Cartesian product of categories]] as the monoidal product and the singleton category $\mathbf{1}$ as the monoidal unit is a monoidal category. Monoid objects in $\mathsf{Cat}$ are precisely strict monoidal categories. (The structure on a monoid object forces it to be strict)
-$\quad$
+ 
 
 > [!definition] Monoidal Functor
 > A *(lax) monoidal functor* between monoidal categories $(\mathsf{C},\otimes,\mathbb{1},\alpha,\lambda,\rho)$ and $(\mathsf{D},\otimes',\mathbb{1}',\alpha',\lambda',\rho')$ is a tuple $F=(F_{0}, F_{1}, F_{2})$, where functor $F_{1} \colon \mathsf{C} \to \mathsf{D}$ is a functor, $F_{0}\colon \mathbb{1}' \to F(\mathbb{1})$ is a morphism  in $\mathsf{D}$ and $F_{2}\colon F(-)\otimes' F(-) \Rightarrow F(-\otimes -)$ is a natural transformation such that the following diagrams commute for all objects $X,Y,Z$ in $\mathsf{C}$:

@@ -3,6 +3,8 @@ completed: true
 tags:
   - covering-spaces
   - algebraic-topology
+created: 2026-06-14
+updated: 2026-12-06
 ---
 ## Deck Transformations
 
@@ -18,7 +20,7 @@ tags:
 - For the covering $p\colon \mathbb{R} \to S^1$ given by $p(t) = e^{2 \pi i t}$, the deck transformations are homeomorphisms $f\colon \mathbb{R} \to \mathbb{R}$ such that $p(f(t)) = p(t)$. This implies $e^{2 \pi i f(t)} = e^{2 \pi i t}$, which holds if and only if $f(t) = t + n$ for some integer $n \in \mathbb{Z}$. The group of deck transformations is therefore isomorphic to the integers under addition: $\Aut_{S^1}(\mathbb{R}) \cong \mathbb{Z}$.
 - Consider $\newcommand{\RP}{\mathbb{R}\mathrm{P}}p\colon S^{n} \to \RP^{n}$. Then $\newcommand{\Z}{\mathbb{Z}}\Aut_{\RP^{n}}(S^{n})=\{\mathrm{id}, f\}\cong\Z/(2)$, where $f(x)=-x$. ^80fb30
 - Take any $X\neq \emptyset$, and let $\widetilde{X}=\sqcup_{n=1}^{N} X$. i.e., $\widetilde{X}$ is just $N$ copies of $X$. The deck transformations are simply permutations of the $N$ copies, so $\Aut_{X}(\widetilde{X})\cong S_{N}$, the [[Permutations and Symmetric Groups#^5b562f|symmetric group]] on $N$ letters.
-$\quad$
+ 
 
 > [!proposition]
 > If $X$ is [[Connectedness and Paths#^630354|PC]], [[Connectedness and Paths#^ba4f32|LPC]], and [[Fundamental Theorem of Covering Spaces#^a1129b|SLSC]]. Fix some $x_{0}\in X$ and $\tilde{x}_{0}\in \widetilde{X}_{\text{univ}}$, then $\Aut_{X}(\widetilde{X}_{\text{univ}})\cong \pi_{1}(X,x_{0})$.
@@ -42,7 +44,7 @@ A key question is when the deck transformation group is "large enough" to connec
 > Suppose $X$ is [[Connectedness and Paths#^630354|PC]] and [[Connectedness and Paths#^ba4f32|LPC]]. Let $p\colon \widetilde{X} \to X$ be a PC [[Covering Spaces#^b33205|covering space]] (automatically LPC) with basepoint $\tilde{x}_0 \in p^{-1}(x_0)$. Let $G:=\pi_{1}(X,x_{0})$ and $H:=p_{*}(\pi_{1}(\widetilde{X},\tilde{x}_{0}))$. Then the following holds:
 > - $p\colon \widetilde{X}\to X$ is normal iff $H \triangleleft G$ is a [[Homomorphisms, Normal Subgroup & Conjugation#^normal|normal subgroup]].
 > - $\Aut_{X}(\widetilde{X})\cong N(H)/H$, where $N(H)$ is the [[Homomorphisms, Normal Subgroup & Conjugation#^d4bf2b|normaliser]] of $H$ in $G$. In particular, if $p\colon \widetilde{X}\to X$ is normal, then $\Aut_{X}(\widetilde{X})\cong G/H$.
->$\quad$
+> 
 > 
 
 > [!remark]

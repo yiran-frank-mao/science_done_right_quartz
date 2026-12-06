@@ -1,5 +1,5 @@
 ---
-updated: 2025-10-29
+updated: 2026-12-06
 created: 2025-08-21
 tags:
   - c-star-algebra
@@ -22,7 +22,7 @@ tags:
 1. The [complex numbers $\mathbb{C}$](Complex%20Numbers#^a81924) with the involution being [[Complex Numbers#^50b19e|conjugation]] is a C\*-algebra.
 2. For a locally compact Hausdorff space $X$, the algebra $C_0(X)$ of continuous complex-valued functions vanishing at infinity is a C\*-algebra with pointwise operations and the involution $f^*(x) = \overline{f(x)}$. The norm is the supremum norm.
 3. For a Hilbert space $\H$, the algebra $B(\H)$ of bounded linear operators on $\H$ is a unital C\*-algebra, where the involution is the [[Adjoints and Riesz Representation Lemma#^671f74|operator adjoint]].
-$\quad$
+ 
  
 > [!definition] $\ast$-Subalgebra & C*-Subalgebra
 > Let $\mathcal{A}$ be a $\ast$-algebra. A $*$-subalgebra $\mathcal{B}$ of $\mathcal{A}$ is a *$\ast$-subalgebra* if it is closed under the involution, i.e., $b^* \in \mathcal{B}$ whenever $b \in \mathcal{B}$.
@@ -37,7 +37,7 @@ $\quad$
 > If $\mathcal{A}$ is also unital, an element $u \in \mathcal{A}$ is called:
 > - *Unitary* if $u^*u = uu^* = 1_{\A}$
 > - An *isometry* if $u^*u = 1_{\A}$ 
->  $\quad$ ^1e36a9
+>    ^1e36a9
 
 ## Fundamental Properties
 
@@ -48,7 +48,7 @@ $\quad$
 > 3. Any $a \in \mathcal{A}$ can be uniquely written as $a = \text{Re}(a) + i\,\text{Im}(a)$, where $\text{Re}(a) = \frac{a+a^*}{2}$ and $\text{Im}(a) = \frac{a-a^*}{2i}$ are self-adjoint.
 > 4. If $a$ is self-adjoint ($a=a^{*}$), then its spectrum $\sigma(a)$ is a subset of the real numbers $\mathbb{R}$, and $r(a) = \|a\|$.
 > 5. If $u$ is unitary, then $\|u\|=1$ and its spectrum $\sigma(u)$ is a subset of the unit circle $\{z \in \mathbb{C} \mid |z|=1\}$.
-> $\quad$
+>  
 
 > [!corollary] Uniqueness of the C*-Norm
 > There is at most one norm on a $\ast$-algebra that makes it a C\*-algebra.

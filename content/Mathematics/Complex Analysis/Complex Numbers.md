@@ -1,6 +1,6 @@
 ---
 created: 2024-07-22
-updated: 2024-10-29
+updated: 2026-12-06
 completed: true
 ---
 ## The Complex Plane
@@ -94,7 +94,7 @@ completed: true
 > The following hold for complex powers:
 > - $z^{w_1}z^{w_2}=z^{w_{1}+w_{2}}$.
 > - If $n$ is a positive integer, then $z^{nw} = (z^w)^{n}$.
->$\quad$
+> 
 
 *Proof*  $$z^{w_1}z^{w_2}=e^{w_1\ln(z)}e^{w_2\ln(z)}=e^{(w_1+w_2)\ln(z)}=z^{w_{1}+w_{2}}$$
 

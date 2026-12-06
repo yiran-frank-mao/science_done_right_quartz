@@ -1,10 +1,11 @@
 ---
-updated: 2026-10-28
+updated: 2026-12-06
 tags:
   - algebra
   - ring
   - field
   - integral-domain
+created: 2025-10-27
 ---
 ## Rings
 
@@ -21,7 +22,7 @@ tags:
 - $\{0\}$ is the trivial ring with $0=1$, it is sometimes called the *zero ring*;
 - The integers $\mathbb{Z}$ is a commutative unital ring, any $\newcommand{\Z}{\mathbb{Z}}\Z/n\Z$ is a commutative unital ring;
 - The set of 2×2 matrices with real entries $M_{2}(\R)$ is a non-commutative unital ring.
-$\quad$
+ 
 
 >[!definition] Subring
 > A subset $S$ in a ring $R$ is called a *subring* if $S$ is closed under addition, subtraction, multiplication and contains $1$ (if $R$ is unital).
@@ -30,7 +31,7 @@ $\quad$
 <u><b>e.g.</b></u>
 - $\Z$ is a subring of $\Q$. However, $\Z$ has only itself as subring;
 - The trivial ring is **not** a subring of any other nontrivial rings, even though itself is a ring. A subring has to inherit the ring structure from the original ring, and the multiplicative identity $1$ must be preserved.
-$\quad$
+ 
 
 >[!definition] Unit
 >An element of a ring $R$ is called a *unit* if it is invertible with respect to multiplication. The set of invertible elements is a [[Groups, Order and Subgroups#^6e0960|group]] called the *the group of units in $R$* and denotes $R^{\times}$. ^c4d0ce
@@ -63,7 +64,7 @@ From the above proposition, we can see that any ring can be enlarged into a unit
 <u><b>e.g.</b></u>  
 - The rational numbers $\mathbb{Q}$ is a field;
 - $\mathbb{Z}/n$ is a field if and only if $n$ is a prime. To see this, suppose $n$ is prime, then every non-zero element $[a] \in \mathbb{Z}/n$ satisfies $a^{n-1}\equiv 1 \mod n$ by [[Division and Prime#^5214dc|Fermat's Little Theorem]]. Therefore $[a]^{-1} = [a]^{n-2}$. Conversely, if $n$ is not prime, then there exists $[a],[b] \in \mathbb{Z}_n$ such that $[a][b] = [n]=0$ but $a,b \neq 0$, so $\Z_{n}$ is not even an integral domain. ^9aa68f
-$\quad$
+ 
 
 > [!proposition]
 > Any field is an integral domain.
@@ -85,7 +86,7 @@ Given any integral domain, we can construct the smallest field containing it, ca
 <u><b>e.g.</b></u> 
 - If $R=\Z$ then $\Frac(R)=\mathbb{Q}$;
 - If $R=E[x]$, for a field $E$, then the field of fraction of $E[x]$, denoted $E(x)$, is called the *field of rational functions over $E$*: $$ E(x):= \{ f/g=[(f,g)] \mid f,g \in E[x], g\neq 0 \}. $$
-$\quad$
+ 
 
 > [!proposition] Universal Property of the Field of Fractions
 > $\Frac(R)$ is the smallest field containing $R$. More precisely, for any field $F$ and any injective [[Ring Homomorphisms and Ideals#^16be07|ring homomorphism]] $\phi\colon R \to F$, there exists a unique field homomorphism $\bar{\phi}\colon \frac(R) \to F$ such that the following diagram commute:
@@ -110,7 +111,7 @@ In general, if a ring $R$ is not an integral domain, we can still attempt to con
 > Equivalently, a field $F$ together with a [[Preorder, Partial Order and Posets#^a8688d|total order]] $\leq$ on $F$ is an ordered field if the order satisfies the following properties for all $a,b,c\in F$:
 >- $a\leq b \implies a+c \leq b+c$.
 >- $0\leq a,0\leq b \implies 0\leq ab$.
->$\quad$ ^43843e
+>  ^43843e
 
 > [!proposition]
 > The positive subset $P$ is closed under multiplicative inverse. i.e. Suppose $F$ is an ordered field with positive subset $P$. Then $1∈P$ and $a^{-1}\in P$ for all $a\in F$.

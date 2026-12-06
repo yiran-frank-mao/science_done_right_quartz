@@ -1,3 +1,7 @@
+---
+created: 2026-05-26
+updated: 2026-12-06
+---
 ## The Cup Product
 
 > [!definition] Cup Product
@@ -65,4 +69,4 @@ The cohomology ring is not strictly commutative in general, but it satisfies a p
 > - $\Lambda_R(x, y)$ is additively $R\{1, x, y, xy\}$ with $x^2=0$, $y^2=0$, and $yx=-xy$.
 
 
-$\quad$
+ 

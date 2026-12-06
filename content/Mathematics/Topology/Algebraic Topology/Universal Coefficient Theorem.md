@@ -1,6 +1,6 @@
 ---
 completed: true
-updated: 2025-10-23
+updated: 2026-12-06
 created: 2025-10-23
 ---
 In [[Projective Resolution of Modules]], we've introduced enough homological algebras. Now we can state and prove the Universal Coefficient Theorem, which relates homology and cohomology via the $\operatorname{Ext}$ and $\operatorname{Hom}$ functors.
@@ -37,7 +37,7 @@ $\square$
 > 3. $\Ext(\mathbb{Z}, N) = 0$ for any [[Groups, Order and Subgroups#^6d511a|abelian group]] $N$.
 > 4. $\Ext(\mathbb{Z}/n\mathbb{Z}, N) \cong N/nN$.
 > 5. $\Ext(\Z/n, \Z/m)\cong \Z/\gcd(m,n)$
-> $\quad$
+>  
 
 <u><b>e.g.</b></u>  We compute the cohomology groups $\newcommand{\RP}{\mathbb{R}\mathrm{P}}H^{n}(\RP^5; \Z/2)$ using the Universal Coefficient Theorem. Since the sequence splits, $H^n(\RP^5; \mathbb{Z}_2) \cong \Ext(H_{n-1}(\RP^5), \mathbb{Z}_2) \oplus \Hom(H_n(\RP^5), \mathbb{Z}_2)$. We compute the two terms for each $n$. The calculation is summarized in the following table:
 

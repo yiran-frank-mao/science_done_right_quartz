@@ -1,3 +1,7 @@
+---
+created: 2026-05-26
+updated: 2026-12-06
+---
 ## Supremum and Infimum
 
 >[!definition]
@@ -12,7 +16,7 @@ $b$ is called supremum of a set $S$ if $b$ is an upper bound and for all upper b
 > **Lemma**
 > - $b=\sup(S)$ iff for all $\varepsilon>0$ there exists $x\in S$ such that $b-x<\varepsilon$.
 > - $b=\inf(S)$ iff for all $\varepsilon>0$ there exists $x\in S$ such that $x-b<\varepsilon$.
-> $\quad$
+>  
 
 >[!definition]
 >**Def**  <i><u>Maximum</u></i> and <i><u>Minimum</u></i>

@@ -1,3 +1,7 @@
+---
+created: 2026-06-24
+updated: 2026-12-06
+---
 >[!definition] Product Category
 >The *product* of two categories $\mathsf{C}$ and $\mathsf{D}$, written $\mathsf{C}\times \mathsf{D}$, has objects of the form $(C,D)$ for $C\in\obj \mathsf{C}$ and $D\in\obj\mathsf{D}$, and morphisms of the form $(f,g)\colon(C,D)\to(C^{\prime}, D^{\prime})$ for $f\colon C\to C^{\prime}$ and $g\colon D\to D^{\prime}$. Composition and units are defined componentwise. That is
 >$$(f^{\prime},g^{\prime})\circ(f,g)=(f^\prime\circ f,g^\prime\circ g),\quad1_{(C,D)}=(1_C,1_D)$$
@@ -21,7 +25,7 @@
 - Consider a simple $\mathsf{Cat3}$: 
   <img src="https://i.imgur.com/NoPVoa8.png" style="width:55%;">
 - Let $K$ be a [[Ring, Field and Integral Domain#^575174|field]]. The dual space functor $D\colon \operatorname{Vec}_k^{\text{op}} \to \operatorname{Vec}_k$ maps a vector space $V$ to its dual $DV = \operatorname{Hom}(V,k)$. A linear map $f\colon V \to W$ induces a map $f^{*}\colon DW \to DV$ in the opposite direction.
-$\quad$
+ 
 
 >[!definition] Arrow Category
 >The *arrow category* $\mathsf{C}^{\rightarrow}$ of a category $\mathsf{C}$ has the arrows of $\mathsf{C}$ as objects, and an arrow $g$ from $f\colon A\to B$ to $f^{\prime}\colon A^{\prime} \to B^{\prime}$ in $\mathsf{C}^{\rightarrow}$ is a commutative square:

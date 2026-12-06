@@ -1,3 +1,7 @@
+---
+created: 2026-06-14
+updated: 2026-12-06
+---
 > [!definition] Normed Algebra & Banach Algebra
 > Let $\newcommand{\A}{A}\A$ be an [[Associative Algebras#^2c3d07|algebra]] (over $\newcommand{\C}{\mathbb{C}}\C$) equipped with a submultiplicative norm, that is, $\|ab\|\leq \|a\| \|b\|$ for all $a,b\in A$, then $\A$ is called a *normed algebra*. 
 > If $\A$ admits a unit $1_{\A}$ such that $\|1_{\A}\|=1$, then it is called a *unital normed algebra*.
@@ -30,7 +34,7 @@ Here, for any unital algebra $A$, we denote the set of invertible elements in $\
 - Suppose $\A=M_{n}(\C)$, the algebra of $n\times n$ complex matrices, then the spectrum of a matrix $B$ is the set of all eigenvalues of $B$.
 - $\Omega$ is a compact [[Hilbert Spaces#^concept-309eb44da4da|Hilbert space]], then the spectrum of $f\in C(\Omega)$, for which $C(\Omega)$ is the algebra of all continuous maps $\Omega\to \C$, is the range of $f$. 
 - Consider the algebra of polynomials $\C[z]$. The spectrum of $z$ is the whole $\C$.
-$\quad$
+ 
 
 > [!proposition]
 > The [[Normed and Banach Algebras#^5f41ec|spectrum]] is a closed subset of $\C$.

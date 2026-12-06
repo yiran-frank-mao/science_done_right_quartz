@@ -1,3 +1,7 @@
+---
+created: 2025-09-08
+updated: 2026-12-06
+---
 >[!definition] Intersection
 > Let $A$ and $B$ be two given sets. The *intersection* is the set:$$A\cap B=\{x:x\in A \wedge x\in B \}.$$ 
 > More generally, we can intersect a collection of sets: $\bigcap_{i\in I} A_{i}$, where $I$ is some index set, and $A_{i}$ are sets. ^408460
@@ -19,7 +23,7 @@
 > - Associativity: $(A\cap B)\cap C=A\cap(B\cap C)$, $(A\cap B)\cap C=A\cap(B\cap C)$.
 > - Distributivity: $A\cap\left(\bigcup_{i\in I}B_i\right)=\bigcup_{i\in I}(A\cap B_i)$, $A\cup\left(\bigcap_{i\in I}B_i\right)=\bigcap_{i\in I}(A\cup B_i)$.
 > - de Morgan’s laws: $\left(\bigcap_{i\in I}B_i\right)^c=\bigcup_{i\in I}B_i^c$, $\left(\bigcup_{i\in I}B_i\right)^c=\bigcap_{i\in I}B_i^c$.
-> $\quad$
+>  
 
 *Proof*  These are direct consequences of the arithmetic of logical connectives. $\square$
 

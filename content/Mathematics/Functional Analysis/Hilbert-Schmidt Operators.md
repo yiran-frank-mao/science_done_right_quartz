@@ -1,3 +1,7 @@
+---
+created: 2026-04-19
+updated: 2026-12-06
+---
 ## Abstract Hilbert-Schmidt Operators
 
 Hilbert-Schmidt operators are a special class of compact operators that play an important role in functional analysis and quantum mechanics. They can be thought of as infinite-dimensional analogues of matrices with finite Frobenius norm. ^2facfd
@@ -34,4 +38,4 @@ e.g.
 > - for every $f\in L^{2}(\R^{d})$, and almost every $x\in \R^{d}$, the function $y\mapsto K(x,y)f(y)$ is integrable.
 > - $T$ is bounded, and $\|T\|\leq\|K\|_{L^{2}(\R^{d}\times \R^{d})}$.
 > - the adjoint of $T$ is also a Hilbert-Schmidt operator with kernel $\overline{K(y,x)}$.
-> $\quad$
+>  

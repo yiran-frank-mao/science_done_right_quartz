@@ -1,6 +1,6 @@
 ---
 created: 2025-05-31
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 We have seen that field extensions can be characterized by the polynomial ring modulo the minimal polynomial of an element. In this section, we will study intermediate fields, that is, a consecutive field extension $L\supset K \supset F$. The main result of this section is the main theorem of Galois theory, which gives a one-to-one correspondence between the intermediate fields and the subgroups of the *Galois group*.
 
@@ -75,13 +75,13 @@ Then the characterization of Galois extensions follows immediately:
 > - $K\supset F$ is a Galois extension;
 > - The fixed field $K^{G}$ is equal to $F$;
 > - $K$ is the splitting field over $F$.
->$\quad$
+> 
 
 > [!corollary]
 > One can deduce the following properties from the above theorem:
 > - Every finite extension $K\supset F$ is contained in a Galois extension.
 > - If $K\supset F$ is a Galois extension with Galois group $G$, and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $H$ of $K$ over $L$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $G$.
->$\quad$
+> 
 
 *Proof*  The first statement holds because every finite field extension is contained in a splitting field, which is a Galois extension. For the second statement, if $K\supset F$ is a Galois extension with Galois group $G$, then $K$ is a splitting field over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field over $L$, thus $K\supset L$ is also Galois. Let its Galois group be $H$, then $L=K^{H}$. So $K^{G}\subset K^{H}$, which means every automorphism in $H$ must fix every element in $K^{G}$, thus $H\subset G$, and furthermore, $H\leq G$. $\square$
 

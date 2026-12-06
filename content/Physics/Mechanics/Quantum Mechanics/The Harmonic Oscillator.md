@@ -1,3 +1,7 @@
+---
+created: 2026-02-26
+updated: 2026-12-06
+---
 The harmonic oscillator model is so important in physics. Consider the Taylor series expansion of an arbitrary potential $V(x)$ with a minimum at $x=x_{0}$:$$\newcommand{\d}{\mathrm{d}}V(x)=V(x_{0})+\frac{\d V}{\d x}\Bigg|_{x=x_{0}}(x-x_{0})+\frac{1}{2}\frac{\d^{2}V}{\d x^{2}}\Bigg|_{x=x_{0}}(x-x_{0})^{2}+\cdots $$We can ignore higher order terms for small amplitude oscillations. We can also subtract the constant $V (x_{0})$ from the potential without changing the force experienced by the particle, leaving $$V(x)=\frac{1}{2}\frac{\d^{2}V}{\d x^{2}}\Bigg|_{x=x_{0}}(x-x_{0})^{2}\equiv\frac{1}{2}qx^{2}$$This is why harmonic oscillator is so important!
 
 ## The Analytical Method
@@ -29,7 +33,7 @@ The harmonic oscillator model is so important in physics. Consider the Taylor se
 >- $[\hat{H},\hat{a}_{-}]=-\hbar\omega\hat{a}_{-}$.
 >- $\hat{V}=\frac14\hbar\omega(\hat{a}_{-}+\hat{a}_{+})^{2}$.
 >- $\hat{x}=\sqrt{\frac{\hbar}{2m\omega}}(\hat{a}_{+}+\hat{a}_{-})$ and $\hat{p}=i\sqrt{\frac{m\hbar\omega}{2}}(\hat{a}_{+}-\hat{a}_{-})$.
->$\quad$
+> 
 
 >[!theorem] 
 > The creation and annihilation operators act on quantum states as follows: $$\hat{a}_-|n\rangle=\sqrt{n}|n-1\rangle,\quad\hat{a}_+|n\rangle=\sqrt{n+1}|n+1\rangle$$

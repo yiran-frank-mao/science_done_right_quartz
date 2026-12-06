@@ -1,3 +1,7 @@
+---
+created: 2025-05-20
+updated: 2026-12-06
+---
 > <p style="text-align: left;"><em>Space acts on matter, telling it how to move. In turn, matter reacts back on space, telling it how to curve.</em></p><div align="right">---- John Wheeler</div>
 
 > [!definition] Einstein Tensor
@@ -17,7 +21,7 @@ In general relativity, continuous matter distributions and fields are described 
 > - It is symmetric: $T_{ij}=T_{ji}$;
 > - It vanishes on an open set $U\subseteq M$ if and only if all the matter fields vanish on $U$;
 > - Obeys the equation $\nabla_{a}T^{ij}=0$.
-> $\quad$ ^57fd07
+>   ^57fd07
 
 > [!definition] Einstein Field Equation
 > The Einstein field equation is $$G = 8\pi T,$$where $G$ is the Einstein tensor, and $T$ is the energy-momentum tensor. ^915413

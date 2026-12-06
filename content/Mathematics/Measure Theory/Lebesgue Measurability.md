@@ -1,3 +1,7 @@
+---
+created: 2026-05-26
+updated: 2026-12-06
+---
 ## Measurable Sets
 
 > [!definition] Lebesgue Measurable Set
@@ -101,7 +105,7 @@ Here is a summary of the equivalence of the definitions of a Lebesgue measurable
 > 6. There exist open sets $G_1, G_2, \dots$ containing $A$ such that  
 >    $$m_{*}\left( \bigcap_{k=1}^{\infty} G_k \setminus A \right) = 0.$$
 > 7. There exists a Borel set $B \supseteq A$ such that $m_{*}(B \setminus A) = 0$.
->$\quad$
+> 
 
 ## Non Measurable Sets
 

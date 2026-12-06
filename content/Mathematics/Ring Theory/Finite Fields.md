@@ -1,6 +1,7 @@
 ---
 completed: true
-updated: 2026-10-27
+updated: 2026-12-06
+created: 2025-07-27
 ---
 ## Size of Finite Fields
 
@@ -37,7 +38,7 @@ First, we show that $\phi$ is a homomorphism. Let $x,y\in F$, then we have $$\ph
 > 3. Let $K$ be a field of order $q$. The multiplicative group $K^\times$ of nonzero elements of $K$ is a cyclic group of order $q - 1$.
 > 4. There exists a field of order $q$, and all fields of order $q$ are isomorphic.
 > 5. If $F$ is a field of order $p^{r}$ and $K$ is a field of order $p^{s}$, then there is a homomorphism $F \to K$ if and only if $r\mid s$. In this case, it is an isomorphism if and only if $r = s$.
->$\quad$
+> 
 
 *Proof*  We shall prove each statement one by one:
 1. Let $K$ be a field of order $q$. Note that the group $K^{\times}$ has order $q-1$. Therefore the order of any element $x\in K^{\times}$ divides $q-1$ by [[Cosets and Lagrange’s Theorem#^coro|the Lagrange's Theorem]], so $x^{q-1}=1$, which means $x^{q}=x$. Observe that $0$ is also a fixed point of $\phi^{r}$, so we have $\phi^{r}(x)=x$ for all $x\in K$. We shall show the "in other words" part in (3).

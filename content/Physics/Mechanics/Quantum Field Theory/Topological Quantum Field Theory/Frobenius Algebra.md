@@ -1,6 +1,8 @@
 ---
 tags:
   - algebra
+created: 2026-06-06
+updated: 2026-12-06
 ---
 
 > [!definition] Frobenius Algebra
@@ -17,7 +19,7 @@ tags:
 > 2. The Frobenius pairing $\beta$ is symmetric;
 > 3. The left $A$-isomorphism is also right $A$-linear;
 > 4. The right $A$-isomorphism is also left $A$-linear.
-> $\quad$
+>  
 
 <u><b>e.g.</b></u>  
 - The trivial Frobenius algebra $\K$ with Frobenius form being the identity map. Clearly, there is no nontrivial ideals in the kernel.

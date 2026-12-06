@@ -1,3 +1,7 @@
+---
+created: 2026-06-10
+updated: 2026-12-06
+---
 ## Cardinality and Properties
 
 >[!definition] Cardinality
@@ -8,7 +12,7 @@
 >- We set $\car{\N} = d$ and $\car{\R} = c$.
 >- For two sets $A$ and $B$, if $A$ is equinumerous to a subset of $B$, then $\car{A}\leq\car{B}$.
 >- If $\car{A}\leq\car{B}$ and $\car{A}\neq\car{B}$, we write $\car{A}<\car{B}$.
-> $\quad$^1fd903
+>  ^1fd903
 
 > [!proposition]
 > $\car{A}\leq\car{B}$ if and only if there exists injection $f\colon A\to B$.
@@ -24,7 +28,7 @@
 > 1.  $0<1<2<\dots<d <c$.
 > 2. For any infinite set $A$ there holds $\car{A}\geq d$.
 > 3. $\car{A} \leq \car{B}$ and $\car{B} \leq \car{C}$ implies $\car{A} \leq \car{C}$.
-> $\quad$
+>  
 
 *Proof*  $n<n+1$ is obvious. We have $n<d$ as [[Equinumerous and Countability#^39892f|any denumerable set is infinite]]. And since [[Equinumerous and Countability#^818a9f|the set of real numbers is denumerable]] we have $d < c$. The second statement is a direct result of [[Equinumerous and Countability#^5d2bac|any infinite set has a denumerable subset]]. Since $\car{A}≤\car{B}$ and $\car{B} ≤\car{C}$, there exist injections $f \colon A\to B$ and $g\colon B \to C$. Thus $g\circ f \colon A→C$ is an injection. This means $\car{A}≤\car{C}$. $\square$
 

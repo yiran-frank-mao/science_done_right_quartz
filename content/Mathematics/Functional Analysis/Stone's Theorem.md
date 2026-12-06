@@ -1,3 +1,7 @@
+---
+created: 2025-10-21
+updated: 2026-12-06
+---
 ## Exponential of Operators
 
 > [!definition] Exponential of a Self-adjoint Operator
@@ -11,7 +15,7 @@
 > - If $\varphi\in \H$, then $U(t)\varphi \to U(t_{0})\varphi$ as $t\to t_{0}$, i.e. $U(t)$ is strongly continuous;
 > - For $\psi\in D(T)$, $\frac{U(t)\psi-\psi}{t}\to iT\psi$ as $t\to 0$;
 > - If $\lim_{t\to 0} \frac{U(t)\psi-\psi}{t}$ exists, then $\psi\in D(T)$.
-> $\quad$
+>  
 
 *Proof*  
 1. Consider the functional calculus $\Phi\colon B_{b}(\R)\to B(\H)$ of $T$. Let $f_{r}\in B_{b}(\R)$ be the map $x\mapsto e^{ir x}$. Then since $\Phi_{T}$ is a [$\ast$-homomorphism](C*-Algebras.md#^1a6445), we have $$U(t+s)=\Phi(f_{t+s})=\Phi(f_{t}\cdot f_{s})=\Phi(f_{t})\cdot \Phi(f_{s})=U(s)U(t).$$Moreover, $$U(t)^{*}U(t)=\Phi(f_{t}^{*})U(t)=\Phi(f_{-t})U(t)=U(-t)U(t)=U(0)=I.$$

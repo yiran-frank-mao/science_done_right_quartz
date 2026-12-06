@@ -2,8 +2,9 @@
 tags:
   - covering-spaces
   - algebraic-topology
-updated: 2025-08-21
+updated: 2026-12-06
 completed: true
+created: 2025-11-02
 ---
 ## Covering Spaces
 
@@ -25,7 +26,7 @@ completed: true
 - **The Real Line over the Circle**: The exponential map $\newcommand{\R}{\mathbb{R}}p\colon \R\to S^{1}$ defined by $p(t)=e^{2\pi it}$ is a covering map, wrapping the real line around the circle infinitely many times. Locally, it looks like $\R\to S^{1}$ is a bunch of evenly spaced intervals mapping homeomorphically onto an arc of the circle. A concrete application of this can be seen in [[The Fundamental Group#^6ff1bb|the proof]] of the fundamental group of $S^1$.
 - **The Complex Plane without the Origin**: The map $p\colon (0, \infty) \times \mathbb{R} \to \mathbb{C} \setminus \{0\}$ given by $(r, x) \mapsto re^{2\pi i x}$ is a covering map. This is essentially the exponential map viewed through polar coordinates.
 - **The n-fold Cover of the Circle**: For a fixed integer $n \ge 1$, the map $p_{n}\colon S^{1} \to S^{1}$ defined by $z \mapsto z^n$ is a covering space. This map wraps the circle around itself $n$ times. In general, one can think of this as "the sphere over real projective space", that is, $\newcommand{\RP}{\mathbb{R}\mathrm{P}}p\colon S^{n} \to \RP^{n}$ which identifies antipodal points is a covering space.
-$\quad$
+ 
 
 > [!definition] Universal Cover
 > A *universal cover* of a topological space $X$ is a covering space $\widetilde{X}$ with a covering map $p\colon \widetilde{X}\to X$ such that $\widetilde{X}$ is [[The Fundamental Group#^3b18ee|simply connected]]. ^06336e
@@ -34,7 +35,7 @@ $\quad$
 * The map $p\colon \mathbb{R} \to S^1$ is a universal cover, since $\mathbb{R}$ is simply-connected.
 * For $n \ge 2$, the map $p\colon S^n \to \RP^n$ is a universal cover because $S^n$ is simply-connected.
 * The universal cover of $X = S^1 \lor S^1$ is an infinite 4-valent tree, which is the Cayley graph of the free group on two generators.
-$\quad$
+ 
 
 > [!proposition]
 > Suppose $\widetilde{X}$ is the universal cover of $X$, $\widetilde{Y}$ is the universal cover of $Y$, then $\widetilde{X\times Y}$ is $\widetilde{X}\times \widetilde{Y}$ up to homeomorphism.
@@ -78,7 +79,7 @@ The geometric picture of a covering space having multiple "sheets" over the base
 <u><b>e.g.</b></u> 
 - The map $p(z) = z^n$ from $S^1$ to $S^1$ is an $n$-sheeted cover.
 - The standard covering map $p\colon S^n \to \RP^{n}$ is a 2-sheeted cover.
-$\quad$
+ 
 
 The main theorem of this section provides a beautiful correspondence between the geometry of the sheets and the algebra of group theory.
 

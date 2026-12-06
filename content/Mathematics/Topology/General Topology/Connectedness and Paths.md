@@ -1,6 +1,6 @@
 ---
 created: 2024-05-25
-updated: 2024-09-26
+updated: 2026-12-06
 tags:
   - simply-connectedness
   - path-connectedness
@@ -16,7 +16,7 @@ completed: true
 <u><b>e.g.</b></u>  
 - The set $\newcommand{\Q}{\mathbb{Q}}\newcommand{\R}{\mathbb{R}}\Q$ of [[Number Systems#^e8a24a|rational numbers]] in the standard Euclidean topology is not connected because $\Q = U \sqcup V$ with $U=\mathbb{Q}\cap(-\infty,\pi)$ and $V=\mathbb{Q}\cap(\pi,\infty)$. Note that this also means that a subspace of a connected space need not be connected.
 - Let $\R$ be endowed with the standard Euclidean topology. A set $I ⊂ \R$ is connected if and only if $I$ is an [[Number Systems#^fd03c6|interval]].
-$\quad$
+ 
 
 > [!remark]+
 > Note that $A\subset X$ cannot be separated by open sets in $X$ does not imply that $A$ is connected as a subspace. For example, consider $\R$ endowed with the cofinite topology. Then $\{0,1\}$ can be separated by $\{0\}$ and $\{1\}$ in the subspace topology, but they cannot be separated by open sets in $\R$, because any nonempty open set in $\R$ has infinitely many elements.
@@ -71,7 +71,7 @@ $\quad$
 - $\R^{n}\setminus\{0\}$ is path connected for $n\geq 2$; 
 - The topologist's sine curve $\{(0,y)\mid y\in[-1,1]\}\cup\{(x, \sin(1/x))\mid x\in(0,\infty)\}\subset \R^{2}$ is connected but not path connected:
   <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/topologists_sine_curve.svg" style="width:55%;"/>
-$\quad$ ^65c383
+  ^65c383
 
 > [!theorem]
 > Continuous image of a path-connected space is also path-connected.
@@ -93,7 +93,7 @@ Now we show that $V$ is closed in $U$. Let $\{y_{n}\}\subset V$ be a sequence co
 > 1. Every quotient of a (path) connected space is (path) connected;
 > 2. The union of a family of (path) connected subspaces of $X$ that have a point in common is (path) connected;
 > 3. Any product of (path) connected spaces is (path) connected.
-> $\quad$ ^a6707d
+>   ^a6707d
 
 *Proof*  (1) is immediate from [[Connectedness and Paths#^affaf2|the theorem]]; For (2), path connectedness is clear, and we will only prove that it is connectedness here. Suppose $\{A_{i}\}_{i\in I}$ is a family of connected subspaces of $X$ with a point $a\in \cap_{i\in I} A_{i}$. Suppose $U\sqcup V$ separates $\cup_{i\in I}A_{i}$, without loss of generality, we assume that $a\in U$, then $A_{i}\subset U$ for all $i\in I$, which implies that $\cup_{i\in I}A_{i}\subset U$, and $V=\emptyset$. 
 For (3), path connectedness is clear by [[Constructions on Topological Spaces#^f133c4|the universal property]], and we will only prove connectedness. We will first show that the product of two thus any finite connected spaces is connected, and then extend the result to the infinite case. In fact, fix some $x_{0}\in X$, we have $$X\times Y=\bigcup_{y\in Y} (X\times \{y\} \cup \{x_{0}\}\times Y ),$$so by (2), $X\times Y$ is connected if both $X$ and $Y$ are connected. 
@@ -108,7 +108,7 @@ For (3), path connectedness is clear by [[Constructions on Topological Spaces#^f
 > 1. The (path) components form a partition of $X$;
 > 2. Any (path) connected subset is contained in a unique (path) component;
 > 3. Each path component is contained in a single component and each component is a disjoint union of path components.
-> $\quad$
+>  
 
 *Proof*  By [[Connectedness and Paths#^a6707d|(2) of the proposition]], we know that whenever (path) components $U$ and $V$ share a point, then $U ∪V$ is also (path) connected, so by maximality, the components must be disjoint; Additionally, the components cover $X$ because every singleton is connected. (2) is obvious. (3) is because each component is a topological space and hence partitioned into path components.  $\square$
 
@@ -136,7 +136,7 @@ In general, there are no implications between the local and global versions. Her
 - Consider $I\times \Q\subset \R^{2}$. Clearly it is path [[Mathematics/Topology/General Topology/Connectedness and Paths#^946cc4|connected]] but not locally path-connected because for any point $(x,q)\in I\times \Q$, any open neighborhood $U$ of $(x,q)$ contains points of the form $(x,r)$ for $r\in I\setminus \Q$, which cannot be connected by a path in $I\times \Q$;
 - $[-1,0)\cup (0,1]$ is locally connected but not connected;
 - The [[Connectedness and Paths#^65c383|topologist’s sine curve]] is connected but not locally connected.
-$\quad$
+ 
 
 Similar to the global version, local path-connectedness is also stronger than local connectedness:
 

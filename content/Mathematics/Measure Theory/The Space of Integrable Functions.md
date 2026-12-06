@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 > [!definition] $L^{p}$ Norm of an Integrable Function
 > For any integrable function $f\colon \R^d \to \R$, we define the *$L^{p}$ norm* of $f$ as $$\|f\|_{p} = \left( \int_{\R^{d}} |f|^p \right)^{1/p}$$for $1\leq p\leq \infty$. In particular, the $L^{1}$ norm is the integral of the absolute value of $f$.
 
@@ -9,7 +13,7 @@
 > 1. For all $a \in \C$,  $\|a f\|_{1} = |a| \|f\|_{1}$.
 > 2. $\|f + g\|_{1} \leq \|f\|_{1} + \|g\|_{1}$.
 > 3. $\|f\|_{1} = 0$ if and only if $f = 0$ a.e.
-> $\quad$
+>  
 
 > [!theorem] Riesz-Fischer Theorem
 > The space $L^{1}(E)$ is [[Complete Metric Space#^concept-08babb55cabd|complete]] with respect to the $L^{1}$ norm.
@@ -27,7 +31,7 @@
 - The [[Lebesgue Measurable Functions#^ad60a2|simple functions]].
 - The [[Lebesgue Measurable Functions#^ad60a2|step functions]].
 - The continuous functions with compact support.
-$\quad$
+ 
 
 ## Invariance Properties
 

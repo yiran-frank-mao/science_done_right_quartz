@@ -1,3 +1,7 @@
+---
+created: 2026-05-26
+updated: 2026-12-06
+---
 ## Schwartz Space
 
 > [!definition] Schwartz Space
@@ -10,7 +14,7 @@
 <u><b>e.g.</b></u>
 - In $\R^{2}$, the function $f(x,y)=(x^{\alpha_{1}} +y^{\alpha_{2}}) e^{-(x^{2}+y^{2})}$ is in $\S(\R^{2})$ for any multi-index $(\alpha_{1},\alpha_{2})\in \N^{2}$;
 - Any compactly supported smooth function is in $\mathcal{S}(\R^{n})$, see [[Schwartz Space and Generalized Functions#^802db0|the proposition]];
-$\quad$
+ 
 
 > [!proposition]
 > For every $\alpha,\beta\in \N^{n}$, $\|\cdot \|_{\alpha,\beta}$ is indeed a seminrom. Moreover, $\mathcal{S}(\R^{n})$ is a Fréchet space with the topology induced by the countable family of seminorms $\{\|\cdot\|_{\alpha,\beta}\}_{\alpha,\beta\in \N^{n}}$.
@@ -36,7 +40,7 @@ Instead of focusing on pointwise values, distributions generalize functions by h
 <u><b>e.g.</b></u>
 - Let $f\colon\R\to \C$ be some integrable polynomially bounded function (i.e., there exists some polynomial $p(x)$ such that $|f(x)|\leq p(x)$ for all $x\in\R$). Then it induces a tempered distribution $\tilde{f}\colon \S(\R)\to \C$ by $$\newcommand{\dd}{\,\mathrm{d}}\tilde{f}(\varphi) = \int_{\R} f(x)\varphi(x)\dd x.$$The integral converges because every $\varphi \in \S(\R)$ decays faster at infinity than any polynomial. In this way classical functions are identified with a subclass of distributions, often called *regular distributions*.
 - The familiar Dirac delta from physics is not a classical function but is perfectly defined as a distribution $\S(\R)\to \R$. It “picks out” the value of a test function at zero: $$\delta(\varphi)= \varphi(0).$$More generally, the shifted delta at point $a$ works similarly: $\delta_{a} (\varphi) = \varphi(a)$. In fact, many singular objects in physics (point sources, surface charges, impulsive forces) are rigorously modeled this way as distributions rather than classical functions. To show it is continuous, we need the following lemma:
-$\quad$
+ 
 
 > [!lemma] Continuity Test Lemma
 > A linear functional $f\colon \S(\R^{n})\to \C$ is continuous if and only if there exists a finite set $F\subset \N^{n}\times \N^{n}$ and a constant $c>0$ such that $$|f(\varphi)| \leq c \sum_{(\alpha,\beta)\in F} \|\varphi\|_{\alpha,\beta}$$for all $\varphi\in \S(\R^{n})$.

@@ -1,6 +1,6 @@
 ---
 created: 2024-04-25
-updated: 2024-09-25
+updated: 2026-12-06
 ---
 ## Cauchy Sequence
 
@@ -36,7 +36,7 @@ Let $(X,d)$ be a [[Metric Spaces#^concept-e26011bc6f0a|metric space]]. A sequenc
 - $\R^{k}$ with the standard Euclidean metric is complete.
 - $(0,1)$ with the induced Euclidean metric is not complete.
 - $C[−1,1]$ is complete under the metric $$d_\infty(f,g)=\max_{x\in[-1,1]}|f(x)-g(x)|.$$
-$\quad$
+ 
 
 >[!proposition]
 >Let $(X,d)$ be a complete metric space and $S ⊂ X$. Then $(S,d)$ is complete iff $S$ is closed in $X$.

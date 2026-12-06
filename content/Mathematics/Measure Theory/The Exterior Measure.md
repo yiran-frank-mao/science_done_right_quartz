@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 ## Exterior Measure
 
 The notion of exterior measure is the first of two important concepts needed to develop a theory of measure. Loosely speaking, the exterior measure $m_{*}$ assigns to any subset of $\R^{d}$ a first notion of size.
@@ -20,7 +24,7 @@ We shall first define the rectangle and cube in $\newcommand{\R}{\mathbb{R}}\R^{
 > - The exterior measure of a rectangle is its volume.
 > - $m_{*}(\R^{d})=\infty$.
 > - $m_{*}$ is translation invariant.
-> $\quad$
+>  
 
 *Proof*  A single point set can be viewed as a cube of side length zero.
 

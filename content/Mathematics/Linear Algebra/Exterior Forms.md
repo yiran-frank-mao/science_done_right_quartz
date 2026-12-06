@@ -1,3 +1,7 @@
+---
+created: 2026-06-14
+updated: 2026-12-06
+---
 ## $k$-Forms
 
 > [!definition] $k$-form 
@@ -9,7 +13,7 @@
 - Suppose that we have chosen a linear coordinate system $(x^{1},x^{2},\dots,x^{n})$ on a vector space $V$, then each coordinate $x^{i}$ defines a $1$-form.
 - If a uniform force field $\mathbf{F}$ is given on $\R^{3}$, its work $A$ along the displacement $\mathbf{r}$ is a $1$-form acting on $\mathbf{r}$.
 - The oriented area of a parallelogram [[Mathematics/Linear Algebra/Vector Spaces#^concept-4e452455341d|spanned]] by two vectors $\mathbf{u}$ and $\mathbf{v}$ in $\R^{2}$ is given by the $2$-form $$S(\mathbf{u},\mathbf{v}) = \det( \begin{bmatrix}\mathbf{u} &\mathbf{v}\end{bmatrix} )$$
-$\quad$
+ 
 
 > [!corollary]
 > Every $k$-form on $\R^{k}$ is either zero or the oriented volume of the parallelepiped spanned by $k$ vectors in $\R^{k}$.
@@ -53,7 +57,7 @@ Moreover, by skew-symmetry,$$\omega(v_{\sigma(1)},\dots,v_{\sigma(k)})=\sgn(\tau
 > - $\omega\wedge\eta = (-1)^{kl} \eta\wedge\omega$ for any $k$-form $\omega$ and $l$-form $\eta$.
 > - $(\lambda_{1}\omega_{1}+\lambda_{2}\omega_{2})\wedge \eta =\lambda_{1}\omega_{1}\wedge\eta+\lambda_{2}\omega_{2}\wedge\eta$ for any $k$-forms $\omega_{1}$, $\omega_{2}$ and $l$-form $\eta$.
 > - $(\omega\wedge \eta) \wedge\beta = \omega \wedge (\eta\wedge\beta)$.
->$\quad$ ^f54177
+>  ^f54177
 
 <u><b>e.g.</b></u>  Let $e_{i}$ be a basis for a vector space $V$ with dual basis $e_{i}^{*}$. Then we can calculate $$\begin{aligned} &\,(e_{1}^{*}\wedge e_{2}^{*}+e_{2}^{*}\wedge e_{3}^{*})(e_{1}+e_{2},e_{3}+e_{1})\\=&\, (e_{1}^{*}\wedge e_{2}^{*}+e_{2}^{*}\wedge e_{3}^{*})(e_{1},e_{3}+e_{1}) + (e_{1}^{*}\wedge e_{2}^{*}+e_{2}^{*}\wedge e_{3}^{*})(e_{2},e_{3}+e_{1}) \\=&\, (e_{1}^{*}\wedge e_{2}^{*}+e_{2}^{*}\wedge e_{3}^{*})(e_{1},e_{3}) + (e_{1}^{*}\wedge e_{2}^{*}+e_{2}^{*}\wedge e_{3}^{*})(e_{2},e_{3}) + (e_{1}^{*}\wedge e_{2}^{*}+e_{2}^{*}\wedge e_{3}^{*})(e_{2},e_{1})\\=&\, (e_{1}^{*}\wedge e_{2}^{*})(e_{1},e_{3}) + (e_{2}^{*}\wedge e_{3}^{*})(e_{1},e_{3}) + (e_{1}^{*}\wedge e_{2}^{*})(e_{2},e_{3}) \\&\, + (e_{2}^{*}+e_{3}^{*}) (e_{2},e_{3}) + (e_{1}^{*}\wedge e_{2}^{*})(e_{2},e_{1})+(e_{2}^{*}\wedge e_{3}^{*})(e_{2},e_{1})\\=&\, 0+0+0+1-1+0=0\end{aligned}$$
 

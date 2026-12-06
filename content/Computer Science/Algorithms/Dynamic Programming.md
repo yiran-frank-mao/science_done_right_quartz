@@ -1,6 +1,6 @@
 ---
 created: 2023-11-04
-updated: 2025-02-12
+updated: 2026-12-06
 cssclasses:
   - img-grid
   - img-zoom
@@ -12,7 +12,7 @@ completed: true
 > A given problem $P$ is a dynamic programming problem if
 > - **Optimal Substructure:** The optimal solution to the problem is formed by optimal solutions to sub-problems.
 > - **Overlapping Sub-problems:** Some of the sub-problems are the same, and therefore if we remember the solution, we only need to solve these sub-problems once.
-> $\quad$
+>  
 
 ## Chain Matrix Multiplication
 

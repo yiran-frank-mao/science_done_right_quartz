@@ -1,6 +1,6 @@
 ---
 created: 2024-07-26
-updated: 2024-10-19
+updated: 2026-12-06
 completed: true
 ---
 ## Complex Differentiability
@@ -26,7 +26,7 @@ completed: true
 > - $f$ is $\R$-differentiable at $z_{0}$ and the Jacobian $J_{f}(x_{0},y_{0})=\begin{pmatrix}a & -b \\ b & a\end{pmatrix}$.
 > - $f$ is $\R$-differentiable at $z_{0}$, and we have the Cauchy-Riemann equations hold.
 > - $f$ is $\R$-differentiable at $z_{0}$, and $\frac{\partial f}{\partial\overline{z}}=0$. In this case $f^{\prime}(z_0)=\frac{\partial f}{\partial z}(z_0)$.
->$\quad$ ^754871
+>  ^754871
 
 *Proof*  The last three arguments are equivalent simply by definition of Jacobian. To see the first two are equivalent, suppose $f'(z_0)=a+ib$, we just check this is equivalent to the Jacobian in terms of multiplication:$$f'(z_0)\Delta{z}=(a\Delta x-b\Delta y)+i(b\Delta x+a\Delta y)$$and accordingly in $\R^{2}$, we have $$\begin{pmatrix}a\Delta x-b\Delta y\\b\Delta x+a\Delta y\end{pmatrix}=\begin{pmatrix}a&-b\\b&a\end{pmatrix}\begin{pmatrix}\Delta x\\\Delta y\end{pmatrix}$$$\square$
 

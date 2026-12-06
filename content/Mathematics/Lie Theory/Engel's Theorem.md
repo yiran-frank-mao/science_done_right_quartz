@@ -1,3 +1,7 @@
+---
+created: 2025-10-19
+updated: 2026-12-06
+---
 ## Engel's Theorem
 
 > [!definition] ad-Nilpotent
@@ -40,7 +44,7 @@ Step 4. Since $\operatorname{codim}(\mathfrak{h})=1$, we have that $\mathfrak{g}
 <u><b>e.g.</b></u>  
 - Consider the Lie algebra $\mathfrak{b}_{n}(\C)$ of all upper triangular $n \times n$ complex matrices: $$\mathfrak{b}_{n}(\mathbb{C}) \cdot\begin{pmatrix} 1 \\0 \\\vdots \\0\end{pmatrix}=\mathbb{C}\begin{pmatrix}1 \\0 \\\vdots \\0\end{pmatrix}$$
 - This theorem is not true if the field is not algebraically closed. Consider $$\left\{\begin{pmatrix}a & b \\-b & a\end{pmatrix} : a, b \in \mathbb{R}\right\} \subset \mathrm{M}_{2}(\mathbb{R}) \cong \mathfrak{g l}(\mathbb{R}^{2}).$$Then for any arbitrary matrix $A=\begin{pmatrix}a & b \\-b & a\end{pmatrix}$ such that $b \neq 0$, the characteristic polynomial is $p_{A}(t)=(t-a)^{2}+b^{2}$, which has no real roots. Thus, there are no eigenvectors in $\mathbb{R}^{2}$ for such matrices.
-$\quad$
+ 
 
 > [!corollary]
 > Let $\mathfrak{g} \subset \mathfrak{g l}(V)$ be a solvable Lie algebra, over an [[Constructing Fields from Polynomials#^5b9555|algebraically closed]] field $F$ of characteristic $0$. Then, $\mathfrak{g}$ stabilises a full flag $\left(V_{i}\right)_{i=0}^{n}$, i.e., $\mathfrak{g} \cdot V_{i} \subset V_{i}$ for all $0 \leq i \leq n$. ^e9c4ad
@@ -63,7 +67,7 @@ There exists a similar result for nilpotent Lie algebras:
 > 2. There exists a chain of ideals $$\mathfrak{g}=\mathfrak{a}_{1} \supset \mathfrak{a}_{2} \supset \cdots \supset \mathfrak{a}_{n}=(0)$$ such that $\mathfrak{a}_{i} / \mathfrak{a}_{i+1}$ is abelian.
 > 3. $[\mathfrak{g}, \mathfrak{g}]$ is [[Ideals, Simple and Semisimple Lie Algebras#^f7e0b3|nilpotent]].
 > 4. $\ad(\mathfrak{g}) \subset \operatorname{End}(\mathfrak{g})$ is solvable.
-> $\quad$ ^58b6d6
+>   ^58b6d6
 
 *Proof*  $(1)\implies (2)$:
 Suppose $\g$ is soluble. Then there exists $n$ such that $D^{n}(\g)=(0)$. Let $\newcommand{\a}{\mathfrak{a}}\a_{j}=D^{j}(\g)$. Then we get a chain of ideals $$\g=\a{1} \supset \a{2} \supset \cdots \supset \a_{n}=(0),$$and each $\a_{i} / \a_{i+1}$ is abelian because by definition $\a_{i+1}=\left[\a_{i}, \a_{i}\right]$ is the commutator.

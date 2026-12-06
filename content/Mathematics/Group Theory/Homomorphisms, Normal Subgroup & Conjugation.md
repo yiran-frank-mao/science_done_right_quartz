@@ -1,6 +1,6 @@
 ---
 created: 2023-11-22
-updated: 2026-06-26
+updated: 2026-12-06
 completed: true
 ---
 ## Homomorphisms
@@ -35,7 +35,7 @@ completed: true
 - Let $\varphi : G \to H$ be a [[Homomorphisms, Normal Subgroup & Conjugation#^concept-99cd09958525|homomorphism]], then $\ker(\varphi) \triangleleft G$. Fix some $x\in \ker(\varphi)$, then for all $g\in G$ we have $\varphi(g x g^{-1})=\varphi(g)\varphi(x)\varphi(g^{-1})=\varphi(g)\varphi(g)^{-1}=e$.
 - Every subgroup of an [[Groups, Order and Subgroups#^6d511a|abelian group]] is normal;
 - Finite simple abelian group is [[Cyclic Groups#^c52ddd|cyclic]] with a [[Division and Prime#^47f235|prime]] [[Groups, Order and Subgroups#^3bce31|order]].
-$\quad$
+ 
 
 From the definition of a normal subgroup, we immediately have the following properties:
 
@@ -43,7 +43,7 @@ From the definition of a normal subgroup, we immediately have the following prop
 > The followings are true:
 >1. $N \leq G$ is normal iff the right coset $Ng$ coincides with the left coset $gN$ for every $g \in G$.
 >2. We required in the definition that $gN g^{−1} \subset N$ , but it follows that $gN g^{−1} = N$.
->$\quad$
+> 
 
 It is clear that not every subgroup is normal. For example, let $G=S_3$ and $H=\langle (1~2)\rangle$, then $(1~3)H(1~3)^{-1}=\langle (2~3)\rangle\neq H$. However, we can make an arbitrary subgroup as normal as possible by two ways. One is to instead of sticking to $G$, find the largest subgroup of $G$ in which $H$ is normal; the other is to fix $G$, but to find the largest normal subgroup of $G$ contained in $H$. The first one is called the *normaliser* of $H$ in $G$, and the second one is called the *normal core* of $H$ in $G$.
 
@@ -95,7 +95,7 @@ It is clear that $H_{G} \triangleleft G$. Now let $K\triangleleft G$ such that $
 - Any two [[Cyclic Groups#^c52ddd|cyclic group]] of the same order are isomorphic.
 - Let $G$ be a [[Groups, Order and Subgroups#^6e0960|group]] and $g \in G$. The map$$ \gamma_{g}\colon G \to G, \quad a \mapsto gag^{-1},$$ called *conjugation by $g$*, is an automorphism. We first check that $\gamma_g$ is a homomorphism:$$ \gamma_g(ab) = gabg^{-1} = ga(g^{-1}g)bg^{-1} = (gag^{-1})(gbg^{-1})=\gamma_g(a)\gamma_g(b) $$The map is injective because $\gamma_g(a) = e \implies gag^{-1}=e \implies ga=g \implies a=e$. And is surjective since for all $a \in G$, we have $\gamma_g(g^{-1}ag)=a$.
 - $\operatorname{Aut}(\mathbb{Z})\cong \mathbb{Z}/2$, that is, the only automorphisms on $\mathbb{Z}$ are the identity map and the negation map $n\mapsto -n$.
-$\quad$
+ 
 
 >[!theorem] Cayley’s Theorem
 > For every $g \in G$ define a function by left multiplication with $g$: $$\lambda_{g}\colon G\to G,\quad x\mapsto g x$$

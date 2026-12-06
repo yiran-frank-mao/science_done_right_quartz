@@ -1,6 +1,6 @@
 ---
 created: 2024-03-22
-updated: 2025-05-03
+updated: 2026-12-06
 ---
 
 >[!definition] Open and Closed Ball
@@ -22,18 +22,18 @@ updated: 2025-05-03
 >- $\exterior(A) = \interior(A^{c})$ and $\interior(A) = \exterior(A^{c})$.
 >- int(A), $\exterior(A)$ and $∂A$ are mutually disjoint and $X = \interior(A)∪\exterior(A)∪∂A$.
 >- If $A ⊂ B$, then $\interior(A) ⊂ \interior(B)$ and $\exterior(A) ⊃ \exterior(B)$.
->$\quad$
+> 
 
 >[!proposition] 
 >**Prop**  Let $(X,d)$ be a metric space, $x ∈X$ and $r >0$. Then
 >- $\interior(B_{r}(x))=B_{r}(x)$.
 >- $\exterior(B_{r}(x))⊃\{y∈X\mid d(y,x)>r\}$.
 >- $\partial B_r(x)\subset\{y\in X\mid d(y,x)=r\}$.
->$\quad$
+> 
 
 >[!corollary] 
 >**Corollary**  Let $(X, \| \cdot \|)$ be a [[Normed Spaces#^concept-d7c3bfd21209|normed vector space]] and let $d$ be the induced metric. Then,
 >- $\interior(B_r(x))=B_r(x)$.
 >- $\exterior(B_r(x))=\{y\in{X}:d(y,x)>r\}$.
 >- $\partial B_{r}(x)=\{y\in X:d(y,x)=r\}$.
->$\quad$
+> 

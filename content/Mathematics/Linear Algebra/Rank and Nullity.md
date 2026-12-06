@@ -1,3 +1,7 @@
+---
+created: 2025-10-27
+updated: 2026-12-06
+---
 ## Various Subspaces
 
 > [!definition] Row Space, Column Space, Null Space
@@ -41,4 +45,4 @@ We immediately have the following characterization of solutions to linear equati
 > 13. The row vectors of $A$ is a basis for $F^{n}$;
 > 14. $rank (A) = n$;
 > 15. $nullity (A) = 0$.
-> $\quad$
+>  

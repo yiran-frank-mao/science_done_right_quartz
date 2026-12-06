@@ -1,6 +1,6 @@
 ---
 created: 2024-03-22
-updated: 2024-09-26
+updated: 2026-12-06
 ---
 >[!definition] Bounded Subset
 >A subset $\newcommand{\R}{\mathbb{R}}\newcommand{\N}{\mathbb{N}}\newcommand{\S}{\mathbb{S}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\E}{\mathbb{E}}\newcommand{\Q}{\mathbb{Q}}\newcommand{\interior}{\operatorname{\text{int}}}\newcommand{\exterior}{\operatorname{\text{ext}}}\newcommand{\car}[1]{\overline{\overline{#1}}}S$ of $(X,d)$ is *bounded* if there exist $a\in X$ and $r>0$ such that $S\subset B(a,r)$. ^7012df
@@ -16,7 +16,7 @@ updated: 2024-09-26
 - Open balls are open. In fact, suppose $B(a,r)$ is a open ball on metric space $(X, d)$. For all $x\in B(a,r)$, we have $d(a,x)<r$. Let $\epsilon=r-d(a,x)>0$, consider ball $B(x,\epsilon)$. For all $y\in B(x,\epsilon)$, we have $$
 d(a,y)\leq d(a,x)+d(x,y)<d(a,x)+r-d(a,x)=r
 $$ Thus $y\in B(a,r)$, it follows that $B(x,\epsilon)\subset B(a,r)$, hence $B(a,r)$ is open.
-$\quad$
+ 
 
 > [!proposition]
 > In a metric space $(X,d)$, a subset $A$ is open iff $\interior(A)=A$ iff every $x ∈A$ has an open ball $B_{r}(x)$ such that $B_{r} (x) ⊂ A$.

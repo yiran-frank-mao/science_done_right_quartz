@@ -1,5 +1,6 @@
 ---
-updated: 2025-09-05
+updated: 2026-12-06
+created: 2026-06-06
 ---
 ## Coalgebras, Bialgebras and Hopf Algebras
 
@@ -25,7 +26,7 @@ updated: 2025-09-05
 <u><b>e.g.</b></u>  
 - The [[Associative Algebras#^a15722|group algebra]] $F[G]$ of a [[Groups, Order and Subgroups#^6e0960|group]] $G$ is a Hopf algebra with comultiplication defined by $\Delta(g) = g\otimes g$ for all $g\in G$, counit defined by $e(g)=1$ for all $g\in G$, and antipode defined by $s(g)=g^{-1}$ for all $g\in G$.
 - Any [[Universal Enveloping Algebra#^3bf4c7|universal enveloping algebra]] of a [[Lie Algebra#^5007ba|Lie algebra]] is a Hopf algebra, as shown [[Universal Enveloping Algebra#^966336|here]].
-$\quad$
+ 
 
 > [!remark]+
 > Just like an inverse in most cases is unique, the antipode is also unique when it exists.

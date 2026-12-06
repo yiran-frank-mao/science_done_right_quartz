@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 ## Simple Functions and Measurable Functions
 
 As we defined the [[Measurable Spaces and Functions#^11c83a|measurable functions]], when the domain of a function is endowed with the Lebsgue $\sigma$-algebra, we call it *Lebesgue measurable*:
@@ -13,7 +17,7 @@ As we defined the [[Measurable Spaces and Functions#^11c83a|measurable functions
 > 3. $f^{-1}(O)$ is measurable for all open sets $O\subset \R$.
 > 4. $f^{-1}(C)$ is measurable for all closed sets $C\subset \R$.
 >
->$\quad$
+> 
 
 > [!proposition]
 > If $f$ is continuous on $\R^{d}$, then $f$ is measurable. If $f$ is measurable and finite-valued, and $\Phi$ is continuous, then $\Phi\circ f$ is measurable. 
@@ -23,7 +27,7 @@ As we defined the [[Measurable Spaces and Functions#^11c83a|measurable functions
 > If $f$ and $g$ are measurable, then  
 > 5. The integer powers $f^k$, $k \geq 1$ are measurable.  
 > 6. $f+g$ and $fg$ are measurable if both $f$ and $g$ are finite-valued.
->$\quad$
+> 
 
 > [!definition] Almost Everywhere
 > We say that a property holds almost everywhere (a.e.) if the set of points where the property fails is a null set.

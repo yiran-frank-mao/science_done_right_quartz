@@ -1,6 +1,6 @@
 ---
 created: 2024-08-19
-updated: 2025-06-18
+updated: 2026-12-06
 completed: true
 tags:
   - analysis
@@ -62,7 +62,7 @@ Now we choose $N$ such that $1/N<\delta$. Then all $\Gamma(s,t)\in \partial S_{i
 > Moreover, if $D$ is bounded, then these are also equivalent to
 > - $\C\setminus D$ is [[Connectedness and Paths#^946cc4|connected]].
 > - $\partial D$ is [[Connectedness and Paths#^946cc4|connected]].
-> $\quad$
+>  
 
 <u><b>e.g.</b></u>  $\C\setminus\{0\}$ is not [[The Fundamental Group#^3b18ee|simply connected]] since $\hat{\C}\setminus(\C\setminus\{0\})=\{0,\infty\}$ is not connected.
 

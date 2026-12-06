@@ -1,3 +1,7 @@
+---
+created: 2025-10-21
+updated: 2026-12-06
+---
 ## Decomposition
  
  > [!theorem] Jordan-Chevalley Decomposition
@@ -11,7 +15,7 @@
 > 2. There exists polynomials $p, q \in F[t]$ such that $p(0)=q(0)=0, x_{s}=p(x)$ and $x_{n}=q(x)$.
 > 3. For all $y \in \operatorname{End}(V)$, if $[x, y]=0$, then $\left[x_{s}, y\right]=\left[x_{n}, y\right]=0$.
 > 4. If $A \subset B \subset V$ with $x \cdot B \subset A$, then $x_{s} \cdot B \subset A$ and $x_{n} \cdot B \subset A$.
-> $\quad$ ^caa6cd
+>   ^caa6cd
 
 *Proof*  Since $F$ is algebraically closed, then the characteristic polynomial of $x$ is of the form: $$\chi_{x}(t)=\prod_{i=1}^{k}\left(t-a_{i}\right)^{m_{i}} \in F[t]$$where $a_{1}, \ldots, a_{k}$ are the distinct eigenvalues of $x$. Denote the generalised eigenspaces of $x$ by $V_{i}=\ker\left(x-a_{i} I\right)^{m_{i}}$. Let $I_{i}=\left(t-a_{i}\right)^{m_{i}} \triangleleft F[t]$. For $i \neq j$ we have that $I_{i}$ and $I_{j}$ are coprime, then by the [[Ring Homomorphisms and Ideals#^27e653|Chinese Remainder Theorem]],$$\exists p \in F[t] \text { such that } p \equiv a_{i} \bmod \left(t-a_{i}\right)^{m_{i}} \text { for } i=1, \ldots, k$$
 We also require that $p \equiv 0 \bmod t$, noting that this is redundant if $0$ is an eigenvalue.

@@ -1,3 +1,7 @@
+---
+created: 2025-10-30
+updated: 2026-12-06
+---
 ## Closed Subspaces and Orthogonality
 
 > [!proposition]
@@ -14,7 +18,7 @@
 > Suppose $A \subset \H$ is a closed subspace of a Hilbert space $\H$, and $f\in \H$. Then
 >  - There exists a unique element $g\in A$ which is closest to $f$, in the sense that $\|f-g\|=\inf_{h\in \S}\|f-h\|$.
 >  - $f-g$ is perpendicular to $\S$. i.e. $\langle f-g,h\rangle=0$ for all $h\in \S$.
-> $\quad$
+>  
 
 > [!proposition]
 > If $S$ is a closed subspace of a Hilbert space $\newcommand{\H}{\mathcal{H}}\H$, then $\H$ is a [[Direct Sum#^2700ee|direct sum]] of $S$ and its orthogonal: $\H=S\oplus S^{\perp}$. 

@@ -1,6 +1,6 @@
 ---
 created: 2023-11-04
-updated: 2024-09-24
+updated: 2026-12-06
 ---
 ## Introduction
 Differential Geometry is a fascinating field of mathematics that studies the geometry of smooth shapes and spaces, known as smooth manifolds. It combines techniques from differential calculus, integral calculus, linear algebra, and multilinear algebra to explore these structures.
@@ -19,6 +19,7 @@ Differential Geometry is a fascinating field of mathematics that studies the geo
 [[Smooth Partitions of Unity]]
 [[Inverse Function Theorem]]
 [[Smooth Maps]]
+[[Submanifolds and Smooth Embeddings]]
 [[Tangent Vectors and Spaces]]
 [[Vector Fields and Lie Algebra]]
 [[Integral Curves and Flows]]

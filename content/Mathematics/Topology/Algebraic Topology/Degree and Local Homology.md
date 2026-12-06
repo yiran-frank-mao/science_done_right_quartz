@@ -1,6 +1,6 @@
 ---
 created: 2025-10-02
-updated: 2025-10-02
+updated: 2026-12-06
 tags:
   - algebraic_topology
   - homology
@@ -28,7 +28,7 @@ completed: true
 > 5.  If $r\colon S^n \to S^n$ is a reflection across a hyperplane through the origin, then $\deg(r) = -1$.
 > 6.  The degree of the antipodal map, $-\id\colon x \mapsto -x$, is $\deg(-\id) = (-1)^{n+1}$.
 > 7.  If $f$ has no fixed points, then $\deg(f) = (-1)^{n+1}$.
-> $\quad$
+>  
 
 *Proof Sketch*
 * **(5)** Think of $S^n$ as two $n$-simplices, a northern hemisphere $\Delta^n_N$ and a southern hemisphere $\Delta^n_S$, glued along their common boundary (the equator). A generator for $H_n(S^n)$ is represented by the cycle $\Delta^n_N - \Delta^n_S$. A reflection $r$ across the equator maps $\Delta^n_N$ to $\Delta^n_S$ and vice versa. So, $r_*([\Delta^n_N - \Delta^n_S]) = [\Delta^n_S - \Delta^n_N] = -[\Delta^n_N - \Delta^n_S]$. Thus, $\deg(r)=-1$.

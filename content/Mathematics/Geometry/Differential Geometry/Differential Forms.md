@@ -1,3 +1,7 @@
+---
+created: 2026-06-14
+updated: 2026-12-06
+---
 Exterior differential forms arise when concepts such as the work of a field along a path and the flux of a fluid through a surface are generalized to higher dimensions. Each of differential forms assigns an exterior form to each [[Tangent Vectors and Spaces#^76649d|tangent space]] of a manifold.
 
 ## Differential Forms
@@ -10,7 +14,7 @@ Exterior differential forms arise when concepts such as the work of a field alon
 - The simplest example of a differential form is the differential of a function. Specifically, if $f\colon \R^{n}\to \R$ is a smooth map, then $\nabla f$ is a [[Vector Fields and Lie Algebra#^a87ff1|vector field]] with the property that for any vector field $X$,  $$\newcommand{\d}{\mathrm{d}}\d f(X) = \langle \nabla f,X\rangle$$
 - Every differential $1$-form on $\R^{n}$ with a given coordinate system $(x^{1},\dots,x^{n})$ can be expressed uniquely as $$\omega(v) = \sum_{i=1}^{n} a_{i}(v)\d x^{i},$$where $a_{i}$ are smooth functions on $\R^{n}$ and $\d x^{i}$ are the coordinate [[Tangent Vectors and Spaces#^c1b44c|differentials]]. In fact, every differential $k$-form on the space $\R^{n}$ with a coordinate system $(x^{1},\dots,x^{n})$ can be expressed uniquely as $$\omega(v) = \sum_{i_{1}<\cdots<i_{k}} a_{i_{1},\cdots,i_{k}}(v)\d x^{i_{1}}\wedge\cdots\wedge \d x^{i_{k}},$$where $a_{i_{1},\cdots,i_{k}}$ are smooth functions on $\R^{n}$ and $\d x^{i_{1}}\wedge\cdots\wedge \d x^{i_{k}}$ are the coordinate differentials.  ^b84dd7
 
-$\quad$
+ 
 
 > [!definition] Volume Form
 > A volume form is a top degree differential form on a [[Manifolds, Atlases and Smooth Structures#^6ef2ef|smooth manifold]] $M$ of dimension $n$, that is non-vanishing everywhere. ^923fae
@@ -115,7 +119,7 @@ On a smooth manifold, the exterior derivative extends the concept of the [[Tange
 > - It is a degree $1$ derivation of the graded commutative algebra $\Omega(M)$, $$\d (\omega_{1}\wedge\omega_{2})=\d\omega_{1}\wedge\omega_{2}+(-1)^{\deg\omega_{1}}\omega_{1}\wedge\d\omega_{2}.$$
 > - $\d(\d f)=0.$
 > - $\d$ is local in the sense that if $\omega$ vanishes on a neighborhood of $p\in M$, $\d\omega$ vanishes on a neighborhood of  $p\in M$.
->$\quad$ ^825b86
+>  ^825b86
 
 <u><b>e.g.</b></u>  We can use the above properties to compute: $$\begin{aligned}&\,\d(x\d y\wedge \d z+ x\d x\wedge \d z)\\=&\,\d(x\d y \wedge\d z)+\d(x\d x\wedge\d z)\\=&\, \d(x\d y) \wedge \d z + \d(x\d x)\wedge\d z\\=&\, \d x \wedge\d y\wedge \d z. \end{aligned}$$
 

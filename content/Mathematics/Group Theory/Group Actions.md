@@ -1,6 +1,6 @@
 ---
 created: 2023-11-22
-updated: 2024-10-28
+updated: 2026-12-06
 ---
 > [!definition] Group Action
 > Let $G$ be a [[Groups, Order and Subgroups#^6e0960|group]] and $X$ a set. An *action* of $G$ on $X$ is a function
@@ -15,7 +15,7 @@ updated: 2024-10-28
 - $G$ (the group) acts on $G$ (the set) by left multiplication.
 - Let $H\leq G$. Then $G$ acts on the [[Cosets and Lagrange’s Theorem#^b825de|left coset space]] $G /H = \{g H \mid g \in G \}$ by left multiplication.
 - $G$ acts on itself by conjunction $x\mapsto g x g^{-1}$.
-$\quad$
+ 
 
 > [!proposition]
 > A group action of $G$ on a set $X$ is the same as a [[Homomorphisms, Normal Subgroup & Conjugation#^concept-99cd09958525|homomorphism]] $G \to \operatorname{Sym}(X)$, where $\operatorname{Sym}(X)$ is the group of all bijections $X \to X$ under composition.

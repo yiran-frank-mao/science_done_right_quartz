@@ -1,7 +1,8 @@
 ---
-updated: 2025-10-12
+updated: 2026-12-06
 tags:
   - symplectic_geometry
+created: 2026-04-13
 ---
 ## Symplectic Vector Space
 
@@ -17,7 +18,7 @@ tags:
 > - *coisotropic* if $W^{\omega}\subset W$,
 > - *symplectic* if $W \cap W^{\omega} = \{0\}$, i.e. $\omega|_{W}$ is non-degenerate.
 > - *Lagrangian* if $W=W^{\omega}$.
-> $\quad$ ^651b51
+>   ^651b51
 
 > [!lemma]
 > For any subspace $W\subset (V, \omega)$, there holds $$\dim W+\dim W^{\omega} = \dim V, \quad W^{\omega\omega}=W.$$
@@ -29,7 +30,7 @@ tags:
 > - $W$ is symplectic if and only if $W^{\omega}$ is symplectic.
 > - $W$ is isotropic if and only if $W^{\omega}$ is coisotropic.
 > - $W$ is Lagrangian if and only if it is isotropic and has half the dimension of $V$.
->$\quad$
+> 
 
 > [!definition] Symplectic Basis 
 > Let $(V, ω)$ be a symplectic vector space of dimension $2n$. Then a basis $u_{1}, \dots , u_{n}, v_{1}, \dots , v_{n}$ such that $$\omega(u_{j},u_{k})=\omega(v_{j},v_{k})=0,\quad \omega(u_{j},v_{k})=\delta_{jk}$$is called a symplectic basis.

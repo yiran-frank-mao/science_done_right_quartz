@@ -2,6 +2,8 @@
 cssclasses:
   - img-grid
   - img-zoom
+created: 2025-04-13
+updated: 2026-12-06
 ---
 ## The Fundamental Braid
 
@@ -21,7 +23,7 @@ cssclasses:
 > 1. $\Delta_n$ is the fundamental braid in $B_n$.  
 > 2. $\Delta_n$ is the unique positive braid where any two strands cross exactly once.  
 > 3. $\Delta_n$ is the half twist of the identity braid of $n$ strands.
-> $\quad$
+>  
 
 *Proof*  We omit the proof of the uniqueness of a positive braid where any two strands cross exactly once. A technical proof may involve lattice structures and Garside theory.    
 **$(1) \implies (2)$:** It is straightforward to see that $\Delta_n$ is a positive braid where any two strands cross exactly once by stacking generators.  
@@ -90,7 +92,7 @@ By the crossing number definition of the fundamental braid, each prefix correspo
 > - $\beta$ is a permutation braid.  
 > - Each pair of strands in $\beta$ crosses at most once.  
 > - $\beta \in B_n/\langle \sigma_1^2, \sigma_2^2, \dots, \sigma_{n-1}^2 \rangle$.
->$\quad$
+> 
 
 If $\beta$ is a positive braid where no pair of strands crosses more than once, it induces a unique permutation $\varphi(\beta)$ in the symmetric group $S_n$, where $\varphi$ is the isomorphism $B_n/\langle \sigma_{1}^{2}, \sigma_{2}^{2}, \dots, \sigma_{n-1}^{2} \rangle\cong S_{n}$. Conversely, every permutation can be realized by such a braid.  Thus, any positive permutation braid is uniquely identified by a permutation in $S_n$. These permutation braids serve as the fundamental building blocks of the normal form.
 Suppose $\beta \in B_n^+$ is a positive braid. We can attempt to factor it into a product of permutation braids using a greedy approach: first, select the longest possible prefix of $\beta$ that forms a valid permutation braid by ensuring that each pair of strands crosses at most once. Then, continue this process with the remaining part of $\beta$.

@@ -1,3 +1,7 @@
+---
+created: 2025-10-19
+updated: 2026-12-06
+---
 ## Abstraction of Exponentials
 
 We know exponentials and logarithms as functions $\newcommand{\R}{\mathbb{R}}\R\to \R$. Here, we shall generalize them in an abstract way to the setting of formal power series over a field.
@@ -29,7 +33,7 @@ We now define the exponential and logarithm of complex matrices by substituting 
 > 4. $\exp(X)^{*}=\exp(X^{*})$
 > 5. $\exp(X+Y)=\exp(X)\exp(Y)$ if $X$ and $Y$ commute.
 > 6. $\lambda\exp(X)\lambda^{-1}=\exp(\lambda X \lambda^{-1})$.
-> $\quad$
+>  
 
 > [!proposition] Lie's Product Formula
 > For any two complex matrices $X,Y\in M_{n}(\C)$, we have $$\exp(X+Y)=\lim_{m\to\infty}\left(\exp(X/m)\exp(Y/m)\right)^{m}.$$

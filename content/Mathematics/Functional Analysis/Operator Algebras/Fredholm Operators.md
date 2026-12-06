@@ -1,6 +1,6 @@
 ---
 created: 2025-10-09
-updated: 2025-10-09
+updated: 2026-12-06
 tags:
   - functional-analysis
   - operator-theory
@@ -28,7 +28,7 @@ completed: true
 * Let $S$ be the unilateral shift operator on $\ell^{2}(\mathbb{N})$. Then $S$ is Fredholm and $\text{ind}(S) = -1$.
 * If an operator $T$ is invertible, then it is Fredholm and $\text{ind}(T) = 0$.
 * If $K$ is a compact operator, then $I+K$ is a Fredholm operator.
-$\quad$
+ 
 
 > [!theorem] Atkinson's Lemma
 > An operator $T \in B(\H)$ is Fredholm if and only if it is invertible modulo the compact operators. That is, there exist operators $L, R \in B(\H)$ such that:

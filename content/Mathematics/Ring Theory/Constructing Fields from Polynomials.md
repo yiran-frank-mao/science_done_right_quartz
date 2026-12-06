@@ -1,3 +1,7 @@
+---
+created: 2026-06-06
+updated: 2026-12-06
+---
 ## Adjoining Roots
 
 > [!proposition]
@@ -27,7 +31,7 @@
 > 3. The (monic) greatest common divisor $d$ of $f$ and $g$ is the same, whether computed in $F[x]$ or in $K[x]$.
 > 4. If $f$ and $g$ have a common root in $K$, they are not relatively prime in $F[x]$. If $f$ and $g$ are not relatively prime in $F[x]$, there exists an extension field in which they have a common root.
 > 5. If $f$ is an irreducible element of $F[x]$ and if $f$ and $g$ have a common root in $K$, then $f$ divides $g$ in $F[x]$.
-> $\quad$
+>  
 
 *Proof*  We prove each statement one by one:
 1. In $F[x]$, suppose we have $g=fq+r$, this is also true in $K[x]$ since $F\subset K$. Meanwhile, division with remainder is unique, so we have $g=fq+r$ in $K[x]$ as well. Thus, the statement holds. $\square$

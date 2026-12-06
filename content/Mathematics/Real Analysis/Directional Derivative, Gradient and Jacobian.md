@@ -1,3 +1,7 @@
+---
+created: 2025-09-07
+updated: 2026-12-06
+---
 ## Extreme Values
 
 > [!theorem] Second Derivatives Test
@@ -6,6 +10,6 @@
 > - If $D>0$ and either $\pddf{^2 f}{x^2}(a,b)<0$ or $\pddf{^2 f}{y^2}(a,b)<0$, then $f$ has a local maximum at $(a,b)$.
 > - If $D<0$, then $f$ has a saddle point at $(a,b)$.
 > - If $D=0$, the test is inconclusive. i.e., we need to consider higher order derivatives to determine.
-> $\quad$
+>  
 
  

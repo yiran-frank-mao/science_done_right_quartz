@@ -1,3 +1,7 @@
+---
+created: 2026-04-24
+updated: 2026-12-06
+---
 We restricted to commutative unital rings for the previous pages, now let us have a look at some noncommutative rings. In particular, the associative algebras.
 
 ## Ideals in Non-Commutative Rings
@@ -7,7 +11,7 @@ We restricted to commutative unital rings for the previous pages, now let us hav
 > - left ideal if $ra∈I$ for all $a∈I$ and $r ∈R$
 > - right ideal if $ar ∈I$ for all $a∈I$ and $r ∈R$
 > - a two-sided ideal if it is both left and right.
->$\quad$
+> 
 
 <u><b>e.g.</b></u> In $M_n(F)$ the left (right) ideals are matrices having some columns (rows) consisting of zeros and the other columns (rows) arbitrary. There are no non-trivial two-sided ideals in $M_n (F )$, it is a simple ring.
 

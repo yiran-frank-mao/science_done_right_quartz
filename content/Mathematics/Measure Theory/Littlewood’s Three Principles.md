@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 We may summarize the properties of measurable sets and measurable functions by the following three principles, which give an intuitive understanding.
 
 > [!principle] Littlewood’s Three Principles
@@ -5,7 +9,7 @@ We may summarize the properties of measurable sets and measurable functions by t
 > 1. Every (measurable) set is nearly a finite union of intervals.
 > 2. Every (measurable) function is nearly continuous.
 > 3. Every convergent sequence is nearly uniformly convergent.
->$\quad$
+> 
 
 A precise description of the third principle is given by the Egorov's theorem:
 

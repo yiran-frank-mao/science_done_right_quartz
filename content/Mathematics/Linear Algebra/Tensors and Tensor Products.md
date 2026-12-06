@@ -1,6 +1,6 @@
 ---
 created: 2024-05-18
-updated: 2024-09-24
+updated: 2026-12-06
 ---
 Tensors and tensor products are multilinear generalizations of vectors and matrices. They provide a flexible framework for representing and manipulating data in various fields. In fact, there are multiple ways to define tensors and tensor products. We will start with an abstract algebraic definition, and then provide constructive definitions in terms of multilinear maps. ^bd55c9
 
@@ -27,7 +27,7 @@ Tensors and tensor products are multilinear generalizations of vectors and matri
 > - $(v_{1}+v_{2})\otimes w = v_{1}\otimes w + v_{2}\otimes w$.
 > - $v\otimes (w_{1}+w_{2}) = v\otimes w_{1} + v\otimes w_{2}$.
 > - $(\lambda v)\otimes w = \lambda(v\otimes w) = v\otimes (\lambda w)$ for all $\lambda\in F$.
-> $\quad$
+>  
 
 >[!remark]+ Intuition of Tensor Products
 >Tensor products of vector spaces are to Cartesian products of sets as direct sums of vectors spaces are to disjoint unions of sets.

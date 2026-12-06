@@ -1,3 +1,7 @@
+---
+created: 2025-09-08
+updated: 2026-12-06
+---
 ## Integration of Simple Functions
 
 > [!definition] Lebesgue Integral of a Simple Function  
@@ -21,7 +25,7 @@
 > 5. **Triangle inequality**: If $\varphi$ is a simple function, then so is $|\varphi|$, and  
 >    $$\left| \int \varphi \right| \leq \int |\varphi|.$$
 >
->$\quad$
+> 
 
 > [!proposition] 
 > If $f$ and $g$ are a pair of simple functions that agree almost everywhere, then  
@@ -47,7 +51,7 @@ The following lemma allows us to define the integral for bounded functions suppo
 > Let $f$ be a bounded function supported on a set $E$ of finite measure. If $\{\varphi_n\}_{n=1}^{\infty}$ is any sequence of simple functions bounded by $M$, supported on $E$, and with $\varphi_n(x) \to f(x)$ for a.e. $x$, then:  
 > 1. The limit $\lim\limits_{n \to \infty} \int \varphi_n$ exists.  
 > 2. If $f = 0$ a.e., then the limit $\lim\limits_{n \to \infty} \int \varphi_n$ equals $0$.
-> $\quad$
+>  
 
 > [!definition]  Lebesgue Integral of a Bounded Function Supported on Sets of Finite Measure
 > Let $f$ be a measurable function bounded by $M$, supported on a set $E$ of finite measure. We define the Lebesgue integral of $f$ as  $$\int f :=\lim_{n\to \infty} \int \varphi_{n}$$ where $\{\varphi_{n}\}$ is a sequence of simple functions bounded by $M$, $\supp(\varphi_{n})\subseteq \supp(f)$, and converging pointwise to $f$ a.e.
@@ -91,7 +95,7 @@ The following lemma allows us to define the integral for bounded functions suppo
 > 5. If $g$ is integrable and $0\leq f\leq g$, then $f$ is integrable.
 > 6. If $f$ is integrable, then $f(x)<\infty$ for almost all $x$.
 > 7. If $\int f=0$, then $f(x)=0$ for a.e. $x$.
-> $\quad$ ^dd51c1
+>   ^dd51c1
 
 Note that $f_{n}(x)\geq 0$ and $f_{n}(x)\to f(x)$ for a.e. $x$ not necessarily imply $\int f_n \to \int f$. For example, consider $$f_{n}(x)=\begin{cases}n \quad \text{if } 0<x<1/n, \\ 0 \quad \text{otherwise.}\end{cases}$$Then $f_{n}(x)\to 0$ as $n\to\infty$ for every $x$, but $\int f_{n}=1$ for all $n$. Indeed, the limit of the integrals is greater than the integral of the limit function in general:
 
@@ -143,7 +147,7 @@ Note that $f_{n}(x)\geq 0$ and $f_{n}(x)\to f(x)$ for a.e. $x$ not necessarily i
 >  
 > 2. **Absolute continuity of the integral**: There exists a $\delta > 0$ such that  
 >    $$\int_E |f| < \epsilon \quad \text{whenever } m(E) < \delta.$$
-> $\quad$
+>  
 
 > [!theorem] Dominated Convergence Theorem
 > Suppose $\{f_n\}$ is a sequence of measurable functions such that $f_n(x) \to f(x)$ a.e. as $n \to \infty$. If $|f_n(x)| \leq g(x)$ a.e., where $g$ is integrable, then  

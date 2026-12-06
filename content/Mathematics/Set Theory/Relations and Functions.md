@@ -1,6 +1,6 @@
 ---
 created: 2024-02-23
-updated: 2024-10-29
+updated: 2026-12-06
 completed: true
 ---
 ## Relations
@@ -40,7 +40,7 @@ completed: true
 >- Reflexivity: $a ∼ a$
 >- Symmetry: $a∼b \implies b∼a$
 >- Transitivity: $a∼b \text{ and } b∼c \implies a∼c$
->$\quad$ ^14741d
+>  ^14741d
 
 <u><b>e.g.</b></u>  The relation “is equal to”, denoted $=$, is an equivalence relation on the set $\mathbb{R}$.
 
@@ -100,7 +100,7 @@ Though the equality does not hold in general, if it holds, we call them saturate
 >- $f$ is called injective or one-one if $f (x_{1}) = f (x_{2})$ implies $x_{1} = x_{2}$.
 >- $f$ is called surjective or onto if $f(X)=Y$, i.e. for every $y ∈Y$ there is $x ∈X$ such that $y = f (x)$.
 >- $f$ is called bijective if $f$ is both injective and surjective.
->$\quad$ ^042daf
+>  ^042daf
 
 > [!proposition]
 > If a set $X$ is finite, then a function $f \colon X \to X$ is injective if and only if it is [[Relations and Functions#^042daf|surjective]]. ^9109dc

@@ -1,8 +1,9 @@
 ---
-updated: 2025-02-06
+updated: 2026-12-06
 completed: true
 cssclasses:
   - img-zoom
+created: 2026-05-26
 ---
 ## A Smooth Approach
 
@@ -17,7 +18,7 @@ cssclasses:
 >  - Ambient isotopy: a continuous deformation of the space.
 >  - Smooth isotopy: a differentiable deformation of knots.
 >  - Thick tubes instead of circles.
-> $\quad$
+>  
 
 > [!definition] Knot Equivalence
 > We will say that two knots (or links) $K_{1}$ and $K_{2}$ are *equivalent* if they are ambient isotopic, that is, if there is a continuous $h\colon S^{3} \times [0, 1] \to S^3$ such that $h(\cdot, t) = h_{t} : S^{3} \to S^{3}$ satisfy $\DeclareMathOperator{\id}{id} h_{0}=\id_{S^{3}}$ and $h_{1}\circ K_{1}=K_{2}$. Such a map $h$ is called an ambient isotopy.

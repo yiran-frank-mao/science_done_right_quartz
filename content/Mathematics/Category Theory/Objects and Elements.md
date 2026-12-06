@@ -1,3 +1,7 @@
+---
+created: 2025-12-08
+updated: 2026-12-06
+---
 ## Initial and Terminal
 
 >[!definition] Initial and Terminal Objects
@@ -11,7 +15,7 @@
 - In $\mathsf{UnitalRing}$, $\Z$ is the initial object, and the trivial ring $\{0\}$ is the terminal object.
 - In $\mathbf{P}$, an object is initial iff it is the least element, and terminal iff it is the greatest element.
 - For any category $\mathsf{C}$ and any object $X \in \mathsf{C}_{0}$, the identity arrow $1_X \colon X\to X$ is a terminal object in $\mathsf{C}/X$ and an initial object in $X/\mathsf{C}$.
-$\quad$
+ 
 
 >[!proposition] 
 > Initial and terminal objects are unique up to isomorphism if exists.

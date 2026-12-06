@@ -1,3 +1,7 @@
+---
+created: 2025-10-30
+updated: 2026-12-06
+---
 Recall the tensor product of abelian groups:
 
 > [!definition] Tensor Product of Abelian Groups
@@ -38,6 +42,6 @@ Recall the tensor product of abelian groups:
 - $H^{*}(S^{1}\times S^{1)}\cong \Lambda_{\Z}(x)\otimes \Lambda_{\Z}(y) = \Lambda_{\Z}(x,y)$
 - $H^{*}(\RP^{\infty} \times \RP^{\infty}; \Z/2)\cong \Z/2[x] \otimes_{\Z/2} \Z/2[y]\cong \Z/2[x,y]$
 - $H^{*}(\CP^{\infty} \times \CP^{\infty}; \Z)\cong \Z[x] \otimes_{\Z} \Z[y]\cong \Z[x,y]$
-$\quad$
+ 
 
 The general Künneth formula relates the (co)homology of a product $X\times Y$ to the (co)homology of the factors, giving a tensor-product term plus a torsion correction via ⁡$\newcommand{\Tor}{\operatorname{Tor}}\Tor$ over the chosen coefficient ring $R$.

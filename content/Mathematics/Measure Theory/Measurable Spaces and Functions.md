@@ -1,6 +1,6 @@
 ---
 created: 2024-08-17
-updated: 2024-10-07
+updated: 2026-12-06
 tags:
   - measure
   - sigma-algebra
@@ -25,7 +25,7 @@ tags:
 - The following $\sigma$-algebra on $X$ is called the *countable–cocountable $\sigma$-algebra*: $$\mathcal{S}=\{A\subseteq X \mid  A \text{ is countable or } A^{c} \text{ is countable} \}$$This is clearly a $\sigma$-algebra because a countable union of countable sets is still countable. When $X=\R$, every singleton set $\{x\}\in\mathcal{S}$, but their uncountable union in $[0,1]$, which is simply $[0,1]$, is not measurable. This is an example that an uncountable union of sets is not in the $\sigma$-algebra. ^401f01
 - For any set $X$, its power set $\mathcal{P}(X)$ is a $\sigma$-algebra on $X$.
 - The trivial $\sigma$-algebra on $X$ is $\{\emptyset, X\}$.
-$\quad$
+ 
 
 > [!proposition]
 > Suppose $X$ is a set and $\mathcal{A}$ is a set of subsets of $X$. Then the intersection of all $\sigma$-algebras on $X$ that contain $\mathcal{A}$ is a $\sigma$-algebra on $X$.
@@ -56,14 +56,14 @@ $\quad$
 - Suppose $X$ is a set, $\mathcal{S}$ is a $σ$-algebra on $X$, and $c ∈ X$. The *Dirac measure* $δ_{c}$ on $(X,\mathcal{S})$ is $$\delta_{c}(E)=\begin{cases}1 \quad \text{if }c\in E, \\ 0 \quad \text{otherwise}.\end{cases}$$
 - Consider the countable-cocountable $\sigma$-algebra on $X$. Define a measure on $X$ by $$\mu(E)=\begin{cases}0 \quad \text{if }E\text{ is countable}, \\ 3 \quad \text{otherwise}.\end{cases}$$
 - The outer measure is **not** a measure on $(\R,\mathcal{P}(\R))$, but is indeed a measure on $(\R,\mathcal{B})$.
-$\quad$
+ 
 
 > [!proposition]
 > For a measure $\mu$ defined on a measurable space $(X,\mathcal{S})$, the following properties hold:
 > - Monotonicity: $\mu(E)\leq \mu(F)$ for $E\subseteq F$;
 > - $\mu(F\setminus E)=\mu(F)-\mu(E)$ for $E\subseteq F$ and $\mu(E)<\infty$;
 > - Subadditivity: $\mu\left(\bigcup_{i=1}^{\infty} E_{i}\right)\leq \sum^{\infty}_{i}\mu(E_{i})$.
-> $\quad$
+>  
 
 *Proof*  Observe that for any $E\subset F$, $E$ and $F\setminus E$ are disjoint, and $F=E\cup (F\setminus E)$, thus $$\mu(F)=\mu(E)+\mu(F\setminus E)\geq \mu(E).$$For subadditivity, we can divide the union into disjoint sets. Suppose $G_{n}=\bigcup_{i=1}^{n} E_{i}$, let $F_{1}:=E_{1}$, and $F_{i}:=E_{i}\setminus G_{i-1}$ for $i\geq 2$. Then each $F_{i}$ is disjoint, and we have $$\mu\left(\bigcup_{i=1}^{\infty} E_{i}\right)=\mu\left(\bigcup_{i=1}^{\infty} F_{i}\right)= \sum_{i=1}^{\infty} \mu(F_{i})\leq \sum_{i=1}^{\infty}\mu(E_{i}),$$where the last inequality follows from monotonicity. $\square$
 
@@ -95,7 +95,7 @@ $\quad$
 <u><b>e.g.</b></u>  
 - The Lebesgue measure on $\R$ is $\sigma$-finite because $\R=\bigcup_{i=1}^{\infty} [-i,i]$.
 - The counting measure on $\R$ is not $\sigma$-finite, because one cannot decompose $\R$ into a countable union of sets with finite [[Cardinality#^1fd903|cardinality]].
-$\quad$
+ 
 
 A set of measure zero is “negligible” for integration and probability, but it may have highly nontrivial—or even nonmeasurable—subsets. *Completeness* ensures that changing a measurable function on a null set still leaves a measurable function, which makes “almost everywhere” statements behave cleanly.
 
@@ -112,7 +112,7 @@ A set of measure zero is “negligible” for integration and probability, but i
 > - $\mu_{*}(\emptyset)=0$;
 > - $\mu_{*}(A) \leq \mu_{*}(B)$ if $A\subseteq B$;
 > - $\mu_{*}(\bigcup_{i=1}^{\infty} A_{i}) \leq \sum_{i=1}^{\infty} \mu_{*}(A_{i})$.
->$\quad$ ^bb3d18
+>  ^bb3d18
 
 > [!definition] Carathéodory Measurable
 > Suppose $\mu_{*}$ is an exterior measure. A set $E$ in $X$ is *Carathéodory measurable* or simply measurable if one has $$\mu_*(A)=\mu_*(E\cap A)+\mu_*(E^c\cap A)\quad\text{ for every }A\subset X.$$ ^6580a8
@@ -146,7 +146,7 @@ This property plays a crucial role in the case of exterior Lebesgue measure.
 > A premeasure on a boolean algebra $\mathcal{A}$ over a set $X$, is a function $\mu\colon\mathcal{A}\to [0,\infty]$ such that 
 > - $\mu(\emptyset)=0$.
 > - If $E_{1},E_{2},\dots$ is a countable collection of disjoint sets in $\mathcal{A}$ with $\bigcup_{i=1}^{\infty} E_{i} \in \mathcal{A}$, then $$\mu\left(\bigcup_{i=1}^{\infty} E_{i}\right)=\sum_{i=1}^{\infty}\mu(E_{i}).$$
-> $\quad$
+>  
 > 
 
 Premeasures give rise to exterior measures in a natural way:

@@ -1,6 +1,6 @@
 ---
 created: 2024-01-16
-updated: 2024-09-24
+updated: 2026-12-06
 ---
 ## The Bayesian Theorem
 
@@ -9,7 +9,7 @@ updated: 2024-09-24
 > - $\pr(A\mid B)$ is a conditional probability, also called posterior.
 > - $\pr(B\mid A)$ is also a conditional probability, also called the likelihood.
 > - $\pr(A)$ and $\pr(B)$ are probabilities of observing $A$ and $B$ respectively without any given conditions, are known as the prior probability and marginal probability.
->$\quad$
+> 
 
 ## Bayesian Inference
 

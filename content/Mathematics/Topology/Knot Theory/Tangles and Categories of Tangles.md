@@ -1,9 +1,10 @@
 ---
 completed: true
-updated: 2025-02-07
+updated: 2026-12-06
 tags:
   - algebra
   - topology
+created: 2026-06-10
 ---
 ## Topological Definition of Tangles
 
@@ -42,7 +43,7 @@ Recall the definition of a braid category $\mathsf{Braid}$:
 > - tensor product of objects is addition, $0\in\Z$ is the monoidal unit.
 > - the braiding is the mirror of the tangle:
 >  ![tangle_category_braiding.svg|550](https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/tangle_category_braiding.svg)
-> $\quad$
+>  
 
 > [!remark] 
 > The braiding is not symmetric! Because the mirror of a tangle is not the same as the flipping of a tangle.
@@ -65,7 +66,7 @@ Recall the definition of a braid category $\mathsf{Braid}$:
 > - oriented tangles as morphisms, such that the orientation of the tangle is compatible with the "orientation" of the objects.
 > - the composition of morphisms is tangle composition when the words match
 > - the tensor product of morphisms is (horizontal) stacking
-> $\quad$
+>  
 
 > [!proposition]
 > $\mathsf{OTangle}$ is finitely presented.

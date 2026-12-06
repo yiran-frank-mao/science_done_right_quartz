@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 ## Point Operations
 
 >[!definition] 
@@ -23,7 +27,7 @@
 >- The transformed histogram $H_{b}$ is as flat as possible.
 >- The order of gray-levels is maintained.
 >- The histogram bars are not fragmented.
->$\quad$
+> 
 
 >[!algorithm]
 >**Algorithm**  <i><u>Histogram Equalization</u></i>
@@ -59,7 +63,7 @@ Image warping is the operation that change the spatial domain of an image.
 >- Some source pixels map to the same target pixel.
 >- Some target pixels may have no corresponding source.
 >- Holes in reconstruction.
-$\quad$
+ 
 
 >[!algorithm] 
 >**Algorithm**  <i><u>Inverse Warping</u></i>

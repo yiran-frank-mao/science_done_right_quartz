@@ -1,3 +1,7 @@
+---
+created: 2026-06-22
+updated: 2026-12-06
+---
 ## Horizontal Composition
 
 >[!definition] 
@@ -21,4 +25,4 @@
 >- There is also a category whose objects are the objects in which a morphism from $C$ to $D$ is a $2$-cell $\alpha\colon f\Rightarrow g$ under an operation called horizontal composition, with identities $1_{1_{C}}$.
 >- The horizontal composite $1_{h} * 1_{f}$ of identities for vertical composition must be the identity $1_{h\circ f}$ for the composite $1$-morphisms.
 >- The law of middle four interchange holds.
->$\quad$
+> 

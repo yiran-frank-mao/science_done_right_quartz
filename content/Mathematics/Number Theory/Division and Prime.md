@@ -1,6 +1,6 @@
 ---
 created: 2024-01-11
-updated: 2024-10-03
+updated: 2026-12-06
 ---
 In this note, we will discuss the basic concepts of number theory. In short, number theory is the study of $\Z$.
 
@@ -56,7 +56,7 @@ In this note, we will discuss the basic concepts of number theory. In short, num
 > 1. Given two integers $a\geq b >0$.
 > 2. Apply the division algorithm to obtain $a = bq_{1} + r_{1}$, where $0\leq r_{1} < b$.
 > 3. If $r_{1} = 0$, then $\gcd(a,b) = b$. Otherwise, replace $a$ by $b$ and $b$ by $r_{1}$, and repeat step 2.
-> $\quad$
+>  
 
 <u><b>e.g.</b></u>  To compute $(56,12)$, we have the following steps:
 1. $56 = 12 \cdot 4 + 8$;

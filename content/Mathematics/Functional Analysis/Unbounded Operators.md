@@ -1,3 +1,7 @@
+---
+created: 2026-05-07
+updated: 2026-12-06
+---
 > [!definition] Unbounded Operators
 > An *unbounded operator* $T$ is a linear mapping $\newcommand{\H}{\mathcal{H}}T\colon D(T)\to \H_{2}$, where the linear subspace $D(T)⊂\H_{1}$ is called the *domain* of $T$.
 
@@ -53,7 +57,7 @@ The following proposition guarantees the unique existence of adjoints for unboun
 > - $T^{*}$ is closed;
 > - $T$ is closable if and only if $D(T^{*})$ is dense, in which case $\bar{T}=T^{**}$;
 > - If $T$ is closable, then $(\bar{T})^{*}=T^{*}$.
->$\quad$ ^113ce9
+>  ^113ce9
 
 *Proof*   For the first statement, suppose $\{f_{n}\}\subset D(T^{*})$ such that $f_{n}\to f$ and $T^{*}f_{n}\to g$, then for all $\varphi\in D(T)$, we have $$\langle T\varphi,f\rangle=\lim_{n\to \infty}\langle T\varphi, f_{n}\rangle=\lim_{n\to \infty}\langle \varphi, T^{*}f_{n}\rangle=\langle \varphi,g\rangle,$$so $f\in D(T^{*})$ and $T^{*}f=g$. This shows that $T^{*}$ is closed.
 Now we prove the second statement. Suppose $D(T^{*})$ is dense, then 

@@ -1,3 +1,7 @@
+---
+created: 2025-09-25
+updated: 2026-12-06
+---
 The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. They describe how well points and sets can be distinguished by open sets.
 
 ## Kolmogorov Space $(T_{0})$
@@ -15,7 +19,7 @@ The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. 
 > - A [[Mathematics/Topology/General Topology/Topological Spaces#^concept-39ce12df888c|topological space]] $X$ is $T_{1}$;
 > - Every singleton set $\{x\}$ is closed for all $x\in X$;
 > - For $A\subset X$, the intersection of all open sets containing $A$, is $A$.
-> $\quad$
+>  
 
 *Proof*  If $X$ is $T_{1}$, for any singleton set $\{x\}$, there are no [[Closure, Interior and Boundary#^11cf9f|limit points]], so the closure of $\{x\}$ is $\{x\}$, which is closed; Now assume every singleton set is closed, then for any point $y$ in the intersection of all open sets containing $A$, if $y\notin A$, since $\{y\}$ is closed, $X\setminus\{y\}$ is an open set containing $A$, but $y\notin X\setminus\{y\}$ which is a contradiction; Lastly, suppose the intersection of all open sets containing $A$ is $A$, and $x$, $y$ are two distinct points, then $X\setminus\{y\}$ and $X\setminus\{x\}$ serve as open sets containing $x$ and $y$ respectively, but not the other. $\square$
 
@@ -64,10 +68,11 @@ Now for any two disjoint compact sets $K_{1}$ and $K_{2}$, for any $x\in K_{1}$,
 ## Closed Map Lemma
 
 > [!lemma] Closed Map Lemma
-> A continuous map from a compact space to a Hausdorff space is automatically [[Continuous Maps on Topological Spaces#^cd295d|closed]].
-> 
+> A continuous map from a compact space to a Hausdorff space is automatically [[Continuous Maps on Topological Spaces#^cd295d|closed]]. ^concept-ba358a4796cc
 
-*Proof*  Suppose $f\colon X\to Y$ is continuous with $X$ compact and $Y$ Hausdorff. Then for any closed $C\subset X$, $C$ is compact (ref. [[Compactness of Topological Space#^f5bb06|proposition]]), so $f(C)\subset Y$ is compact (ref. [[Compactness of Topological Space#^1075ec|theorem]]), thus $f(C)$ is closed by [[Separation and Hausdorff Spaces#^dd7357|the proposition]]. $\square$
+> [!proof]
+> Suppose $f\colon X\to Y$ is continuous with $X$ compact and $Y$ Hausdorff. Then for any closed $C\subset X$, $C$ is compact (ref. [[Compactness of Topological Space#^f5bb06|proposition]]), so $f(C)\subset Y$ is compact (ref. [[Compactness of Topological Space#^1075ec|theorem]]), thus $f(C)$ is closed by [[Separation and Hausdorff Spaces#^dd7357|the proposition]]. 
+> 
 
 > [!remark]+ Closed Map Lemma is Useful
 > Knowing a map is closed is extremely useful. For closed maps, if it is surjective, then it is a quotient map; if it is injective, then it is a topological embedding; if it is bijective, then it is a homeomorphism.
@@ -91,7 +96,7 @@ Now for any two disjoint compact sets $K_{1}$ and $K_{2}$, for any $x\in K_{1}$,
 > - $H(x) = 1$ for $x \in \overline{B_{r_1}(0)}$,  
 > - $0 < H(x) < 1$ for $x \in B_{r_2}(0) \setminus B_{r_1}(0)$, and  
 > - $H(x) = 0$ for $x \notin B_{r_2}(0)$.
-> $\quad$
+>  
 
 *Proof*  Let $f\colon \R\to \R$ satisfy $$f(t)=\begin{cases}e^{-1/t}, \quad & t>0, \\ 0, \quad & t\leq 0.\end{cases}$$Then the function $H\colon \R^{n} \to \R$ such that $$H(x):=\frac{f(r_{2}-|x|)}{f(r_{2}-|x|)+f(|x|-r_{1})}$$will do the job. $\square$
 
@@ -102,7 +107,7 @@ Now for any two disjoint compact sets $K_{1}$ and $K_{2}$, for any $x\in K_{1}$,
 > 2. The support $\operatorname{supp}(\rho_{\alpha}) = \{x \in X : \rho_{\alpha}(x) \neq 0\}$ is contained in $U_{\alpha}$ for each $\alpha \in A$;
 > 3. The set of supports $\{\operatorname{supp}(\rho_{\alpha}) : \alpha \in A\}$ is locally finite;
 > 4. For each $x \in X$, $\sum_{\alpha \in A} \rho_{\alpha}(x) = 1$.
->$\quad$
+> 
 
 > [!theorem]
 > Let $X$ be paracompact Hausdorff space and $\mathcal{A} = \{U_{\alpha}\}_{\alpha \in A}$ an indexed open cover. Then there exists a continuous partition of unity subordinate to the cover $\mathcal{A}$.

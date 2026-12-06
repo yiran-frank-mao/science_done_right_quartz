@@ -1,3 +1,7 @@
+---
+created: 2026-07-26
+updated: 2026-12-06
+---
 In this page, we will deal with the standard $\sigma$-algebra $\mathcal{B}$ making $\R^{d}$ (in particular $\R$) a [[Measurable Spaces and Functions#^60a516|measurable space]], as well as measurable functions that has $(\R,\mathcal{B})$ as its codomain. We will not assume any conditions more than a measurable space on the domain of $f$.
 
 ## Borel Sets
@@ -12,7 +16,7 @@ Recall the definition of a measurable space:
 <u><b>e.g.</b></u>  
 - Every closed subset of $\R$ is a Borel set because every closed subset of $\R$ is the complement of an open subset of $\R$.
 - Every half-open interval $[a, b)$ (where $a, b \in \R$) is a Borel set because $[a, b) =  \bigcap_{k=1}^{\infty} (a − 1/k , b)$.
-$\quad$
+ 
 
 ## Measurable Functions
 
@@ -42,7 +46,7 @@ As its name indicates, we observe that
 > Suppose $(X, \mathcal{S})$ is a measurable space and $f, g \colon X \to \R$ are $\mathcal{S}$-measurable. Then
 > - $f + g$, $f − g$, and $f g$ are $\mathcal{S}$-measurable functions;
 > - if $g(x)\neq 0$ for all $x\in X$, then $f/g$ is an $\mathcal{S}$-measurable function.
-> $\quad$
+>  
 > 
 
 > [!proposition]

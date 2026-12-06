@@ -1,6 +1,6 @@
 ---
 created: 2024-10-04
-updated: 2024-10-23
+updated: 2026-12-06
 completed: true
 ---
 ## Isolated Singularities
@@ -31,7 +31,7 @@ completed: true
 > 2. $f$ has a holomorphic extension to $D\cup\{a\}$.
 > 3. $\lim_{z\to a}f(z)$ exists.
 > 4. $f$ is bounded on some $\Delta(a,0,\epsilon)$.
-> $\quad$
+>  
 
 *Proof*  $1)⇒2)$: If $f$ has a removable singularity at $a$, then $f$ has a Laurent expansion $f(z)=\sum_{n=-\infty}^\infty c_n(z-a)^n$ with $c_n=0$ for all $n<0$. That is, $f(z)=\sum_{n=0}^\infty c_n(z-a)^n$, which is a [[Series of Complex Functions#^4e8565|power series]], converging normally on some disk $\Delta(a,r)$ to a holomorphic function $h\in H(\Delta(a,r))$. Clearly $h$ agrees with $f$ on $\Delta(a,0,r)$. Then we define $g\colon D\cup\{a\} \to \C$ by$$g(z)=\begin{cases}f(z)&z\neq a\\q(a)&z=a\end{cases}$$Then $g$ is [[Complex Differentiability#^44f14c|complex differentiable]] on $D$ since it agrees with $f$ in a neighborhood of any $z ∈D$, and is $\C$-differentiable at $a$ since it agrees with $h$ on $\Delta(a,r)$. Therefore $g\in H(D\cup\{a\})$, as required.
 $2)⇒3)$: The holomorphic extension $g$ is continuous at $a$, so $\lim_{z\to a}f(z)=g(a)$.
@@ -68,7 +68,7 @@ The order of a zero is telling you how quickly $f(z)$ approaches $0$ as $z → a
 > 3. If $f$ has a zero of order $N$ at $a$ and $g$ has a pole of order $M$ at $a$, then
 > 	- If $M >N$, then $f(z)g(z)$ has a pole of order $M−N$ at $a$.
 > 	- If $N ≥M$, then $f(z)g(z)$ has a removable singularity at $a$, and if $N >M$ then (once we remove the singularity) it becomes a zero of order $N−M$.
-> $\quad$
+>  
 
 > [!definition] Meromorphic Function
 > A function $f$ is called *meromorphic* on $D$ if $f$ is holomorphic on $D$ except for some isolated singularities which are poles.

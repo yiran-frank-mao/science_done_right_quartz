@@ -1,3 +1,7 @@
+---
+created: 2025-10-19
+updated: 2026-12-06
+---
 >[!definition] Ring Homomorphism
 > A *ring homomorphism* is a map $\varphi \colon R \to S$ between [[Ring, Field and Integral Domain#^concept-b822d04b4a4b|rings]] which is compatible with addition, multiplication and maps the unit of $R$ to that of $S$ (if they are unital). A ring homomorphism which admits an inverse is an isomorphism. ^16be07
 
@@ -68,7 +72,7 @@ A primary tool for constructing new rings is to take a ring $R$ and a ‘free’
 &=\varphi((ad+bc)i+(ac-bd)) \\
 &=\varphi((a+bi)(c+di)),
 \end{align} $$$\varphi$ is homomorphism, yielding a isomorphism. ^a4b259
-$\quad$
+ 
 
 > [!proposition] Universal Property of Quotients
 > Let $\varphi\colon R\to S$ be a ring homomorphism with kernel $K$ and let $I$ be another ideal. Let $π\colon R\to R/I$ be the canonical quotient map. Then if $I \subset K$,there exists a unique ring homomorphism $\bar{\varphi}:R/I →S$ such that $φ=\bar{\varphi}\circ \pi$.

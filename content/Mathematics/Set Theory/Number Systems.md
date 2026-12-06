@@ -1,6 +1,6 @@
 ---
 created: 2024-03-05
-updated: 2025-09-01
+updated: 2026-12-06
 completed: true
 ---
 ## Naturals and Integers
@@ -12,7 +12,7 @@ completed: true
 >- For all natural numbers $m$ and $n$, if $S(m) = S(n)$, then $m = n$. That is, $S$ is injective.
 >- There is no natural number whose successor is $0$.
 >- If $M$ is a set such that $0\in M$, and for every $n\in \N$, $n\in M \implies S(n)\in M$, then $M$ contains every natural number. That is the successor function generates all the natural numbers different from $0$.
->$\quad$ ^b4eff7
+>  ^b4eff7
 
 > [!definition] Addition on Naturals
 > Addition is a function $+\colon \N \times\N \to \N$, defined recursively by $$a+0=a,\quad a+S(b)=S(a+b)$$
@@ -61,7 +61,7 @@ completed: true
 >- $\N$ is not bounded above by any element of $f(F)$.
 >- For all $y\in F$ with $y>_{F}0_{F}$, there is $n\in \mathbb{N}$ such that $\frac{1}{n}<_{\Q}f(y)$.
 >- For all $x, y \in F$ with $y>_{F}0_{F}$, then there is $n\in \mathbb{N}$ such that $n f(y)>_{\Q}f(x)$.
->$\quad$
+> 
 
 We shall check they are equivalent.
 

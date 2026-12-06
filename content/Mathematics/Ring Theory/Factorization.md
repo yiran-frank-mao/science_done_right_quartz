@@ -1,6 +1,6 @@
 ---
 created: 2025-02-16
-updated: 2025-02-16
+updated: 2026-12-06
 tags:
   - algebra
   - euclidean-domain
@@ -21,7 +21,7 @@ We can extend the notion of factorization to rings (integral domains) other than
 > - $a$ and $b$ are *associates* if $a$ divides $b$ and $b$ divides $a$. i.e. $a=ub$ for some unit $u$.
 > - $a$ is *irreducible* if $a$ is not a unit and it has no proper divisors, i.e. its only divisors are units and associates of $a$.
 > - $p$ is *prime* if $p$ is not a unit and whenever $p$ divides $ab$, $p$ divides $a$ or $p$ divides $b$.
->$\quad$ ^d98fbf
+>  ^d98fbf
 
 > [!remark]-
 > $p$ is a prime is equivalent to saying that $(p)$ is a [[Principle Ideal Domains and Various Ideals#^da4561|prime ideal]].
@@ -47,7 +47,7 @@ We can extend the notion of factorization to rings (integral domains) other than
 - A polynomial ring $F[x]$ over a field $F$ is an Euclidean domain with size function be the degree of the polynomial (ref. [[Polynomial Rings#^71da0e|division algorithm holds for monic polynomials]]). But for a non field ring $R$, $\deg$ will not make $R[x]$ a Euclidean domain. A simple example is in $\Z[x]$, $2x+1$ cannot divide $x^{2}$ with remainder, because $2\not\mid 1$ in $\Z$. Indeed, $\Z[x]$ is not even a [[Principle Ideal Domains and Various Ideals#^74559c|PID]].
 - The ring of Gaussian integers ([[Complex Numbers#^a81924|complex numbers]] with both real and imaginary parts being integers) $\Z[i]$ is an Euclidean domain with size function being the [[Complex Numbers#^add791|complex norm]]. 
 - In fact, if $m^{2}+1<4$, then the complex norm will make $\Z[\sqrt{-m}]$ a Euclidean domain. This is because if we want to divide $a$ by $d$, we can look at the complex number $a/d$. If it is in $\Z[\sqrt{-m}]$, then we are done, and the remainder $r=0$. Otherwise, we can pick the nearest integer to $a/d$ in $\Z[\sqrt{-m}]\subset\C$ as $q$, and let their difference be $s\in\C$, then we have $a/d=q+s$, so $a=qd+sd$. Note that $\sigma(sd)=\sigma(s)\sigma(d)\leq \sigma(d)$, because by our assumption, $m^{2}+1<4$, so $\sigma(s)<1$. Hence $\sigma(sd)<\sigma(d)$, and we can take $r=sd$ as the remainder. Geometrically, the condition $m^2 + 1 < 4$ means that every point in the parallelogram (or rectangle) of side lengths $1$ and $\sqrt{m}$ in the complex plane is within distance less than $1$ from some vertex.
-$\quad$
+ 
 
 > [!proposition]
 > An [[Mathematics/Ring Theory/Factorization#^concept-57c9342cbc6e|Euclidean domain]] is a [[Principle Ideal Domains and Various Ideals#^74559c|principal ideal domain]]. ^5f7518
@@ -121,7 +121,7 @@ Conversely, suppose $R$ is a unique factorization domain. Let $p$ be an irreduci
 > - the greatest common divisor of its coefficients is $1$ (thus any units). 
 > - no prime in $R$ divides all the coefficients of $f$.
 > - For any prime $p\in R$, the canonical map $\pi\colon R[x] \to (R/(p))[x]$ evaluated at $f$ is nonzero.
->$\quad$ ^acdde9
+>  ^acdde9
 
 If $f\in R[x]$ is not primitive, we can always uniquely write $f=d f_{0}$ where $d$ is the greatest common divisor of the coefficients of $f$ and $f_{0}$ is primitive. Similarly in $(\Frac R)[x]$, we can write $f=cf_{0}$ where $c$ is a fraction number and $f_{0}$ is primitive in $R[x]$.
 
@@ -210,12 +210,12 @@ We have seen that the ring $\Z[i]$ of Gauss integers is a Euclidean domain. In t
 > The following are true in $\Z[i]$:
 > - A Gauss integer that is a real is an intger.
 > - An integer $d$ divides a Gauss integer $a+bi$ in $\Z[i]$ if an only if $d$ divides both $a$ and $b$ in $\Z$.
->$\quad$
+> 
 
 > [!lemma]
 > Let $p$ be an prime integer, the followings are equivalent:
 > - $p$ is a prime in $\Z[i]$.
 > - the quotient $\Z[i]/(p)$ is a field.
 > - $x^{2}+1$ is an irreducible element in $\newcommand{\F}{\mathbb{F}}\F_{p}[x]$.
->$\quad$
+> 
 

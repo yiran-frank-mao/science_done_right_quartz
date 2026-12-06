@@ -1,6 +1,7 @@
 ---
 completed: true
-updated: 2025-08-31
+updated: 2026-12-06
+created: 2025-09-08
 ---
 ## Field Extensions and Common Fields
 
@@ -59,7 +60,7 @@ Here are the three most important classes of fields:
 > Let $\alpha$ be an element of an extension field $K/F$ which is algebraic over $F$, and let $f$ be the irreducible polynomial for $\alpha$ over $F$. Then
 > - The canonical map $F[x]/(f) \to F[\alpha]$ is an isomorphism, and $F[\alpha]$ is a field. Thus $F[\alpha] = F(\alpha)$.
 > - More generally, let $\alpha_1, \dots, \alpha_k$ be elements of an extension field $K/F$, which are algebraic over $F$. The ring $F[\alpha_1, \dots, \alpha_k]$ is equal to the field $F(\alpha_1, \dots, \alpha_k)$.
-> $\quad$
+>  
 
 *Proof*  Let $\varphi\colon F[x]\to K$ be the map, as $f$ is irreducible, the ideal $(f)$ is maximal, and $(f)\subseteq \ker \varphi$ so $(f)=\ker\varphi$. Then by the first isomorphism theorem, $F[x]/(f)\cong F[\alpha]$, is a field. The second statement follows from induction: $$F[\alpha_1,\ldots,\alpha_k]=F[\alpha_1,\ldots,\alpha_{k-1}][\alpha_k]=F(\alpha_1,\ldots,\alpha_{k-1})\left[\alpha_k\right]=F(\alpha_1,\ldots,\alpha_n).$$$\square$
 

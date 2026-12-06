@@ -1,6 +1,6 @@
 ---
 created: 2024-08-12
-updated: 2024-11-01
+updated: 2026-12-06
 completed: true
 ---
 ## Path Integral
@@ -67,7 +67,7 @@ Recall the definition of a reversed path:
 >- $\int_\gamma f(z)\dd z=0$ whenever $\gamma$ is a piecewise $C^{1}$ closed path in $D$.
 >- $\int_{\gamma}f(z)\dd z=\int_{\tilde{\gamma}}f(z)\dd z$ whenever $\gamma$ and $\tilde{\gamma}$ are piecewise $C^{1}$ paths with common endpoints. That is the integral is path independent.
 >- $f$ has a primitive on $D$.
->$\quad$
+> 
 
 *Proof*  First consider the equivalence of the first two statements. Suppose property (1) holds, $\gamma$ and $\tilde{\gamma}$ are piecewise $C^{1}$ paths with common endpoints. Then $$\tilde{\tilde{\gamma}}(t)=\begin{cases}\gamma(t)&0\leq t\leq1\\\tilde{\gamma}(2-t)&1\leq t\leq2\end{cases}$$is a continuous closed path $[0,2] \to D$. Thus $$0=\int_{\tilde{\tilde{\gamma}}}f(z)\dd z=\int_{\gamma}f(z)\dd z-\int_{\tilde{\gamma}}f(z)\dd z$$Indeed, the converse is also true since we can cut any closed path into two paths with common endpoints. (3) implies (2) is obvious as if $F$ is the primitive for $f$, we then have$$\int_{\gamma}f(z) \dd z = F(\gamma(1))-F(\gamma(0))\quad \text{ for all path } \gamma $$which shows that the integral is path independent.
 Now we show that (2) implies (3). Fix some point $a\in D$, choose any piecewise $C^{1}$ path $\gamma$ in $D$ such that $\gamma(0)=a$ and $\gamma(1)=z$, then define $$F(z):=\int_{\gamma}f(z) \dd z$$This is indeed well-defined as by assumption the integral is path-independent. Fix $z_{0}\in D$. We are required to show that $F'(z_{0})=f(z_{0})$. Choose $r>0$ such that $∆(z_{0}, r) ⊂ D$. Fix a path $\gamma_{0}$ such that $\gamma_{0}(0)=a$ and $\gamma_{0}(1)=z_{0}$. Then for $z\in ∆(z_{0}, r)$, by path independence, we have $$F(z)=\int_{\gamma_0}f(w)\dd{w}+\int_{[z_0,z]}f(w)\dd{w}$$Notice that $f\big|_{\Delta(z_{0},r)}$ has the property that the integral around any closed triangle in $∆(z_{0},r)$ is zero by assumption, so we can apply the above [[Integration and Primitives#^1fcaa7|lemma]] to conclude that $$\frac{\dd}{\dd z}\int_{[z_0,z]}f(w)\dd{w}=f(z)$$Therefore, $$F'(z)=0+f(z)=f(z)$$Since this holds for all $z\in\Delta(z_{0},r)$ and $z_{0}$ is arbitrary, $F$ is a primitive of $f$ on $D$. $\square$

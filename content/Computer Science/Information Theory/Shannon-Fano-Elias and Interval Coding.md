@@ -1,6 +1,6 @@
 ---
 created: 2024-09-17
-updated: 2024-10-21
+updated: 2026-12-06
 completed: true
 tags:
   - coding
@@ -16,7 +16,7 @@ tags:
 > 2. Calculate the length of the required binary string $\ell(a_i)=\left\lceil\log_2\frac1{p_i}\right\rceil+1$.
 > 3. Convert the value to binary $[\bar{F}_{i}]_{2}$.
 > 4. Trim the binary string to the required length $\ell(a_i)$, assign the trimmed binary string to the outcome $a_{i}$ as its codeword.
-> $\quad$
+>  
 
 <u><b>e.g.</b></u>  Suppose $X$ has outcomes $(a_{1},a_{2}, a_{3},a_{4})$ and probabilities $\left(\frac29, \frac19, \frac13, \frac13 \right)$. Then we have the following table:
 

@@ -1,3 +1,7 @@
+---
+created: 2026-03-08
+updated: 2026-12-06
+---
 ## Subobjects
 
 >[!definition] Subobject
@@ -48,7 +52,7 @@ Then by uniqueness of the pullback, we have $y=y'$. $\square$
 >![|300](https://svgshare.com/i/14SP.svg)
 >- If the two squares are pullbacks, so is the outer rectangle. That is $$E \times_{A}(A \times_{C} B) \cong E \times_{C} B$$
 >- If the right square and outer square are pullbacks, so is the left square.
->$\quad$
+> 
 
 **Corollary**  The pullback of a commutative triangle is a commutative triangle. Specifically, given a commutative triangle as on the right end of the following “prism diagram”:
 

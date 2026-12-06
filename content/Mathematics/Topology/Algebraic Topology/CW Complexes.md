@@ -1,6 +1,6 @@
 ---
 created: 2025-08-06
-updated: 2025-08-11
+updated: 2026-12-06
 tags:
   - algebraic-topology
   - cw-complex
@@ -54,7 +54,7 @@ completed: true
 <u><b>e.g.</b></u> 
 - Consider the genus-$g$ surface $M_{g}$ with subcomplex $A$ being the 1–skeleton. Then $M_{g}/A$ is $S^{2}$, since it has exactly one 2–cell attached to one 0–cell.
 - Since valid quotients and products of CW complexes are again CW complexes, [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|suspensions]], and [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|wedge sums]] of CW complexes are also CW complexes.
-$\quad$
+ 
 
 ## Euler Characteristic
 
@@ -66,7 +66,7 @@ $\quad$
 <u><b>e.g.</b></u>
 - For the 2-sphere $S^2$, using the structure with two 0-cells, two 1-cells, and two 2-cells: $\chi(S^2) = 2 - 2 + 2 = 2$.
 - For the genus $g$ surface $M_g$, using the structure with 1 0-cell, $2g$ 1-cells, and 1 2-cell: $\chi(M_g) = 1 - 2g + 1 = 2 - 2g$.
-$\quad$
+ 
 
 ## The Fundamental Group of a CW Complex
 
@@ -100,7 +100,7 @@ The real projective space $\newcommand{\RP}{\mathbb{R}\mathrm{P}}\RP^n$ can be d
 2.  As the quotient space $(\mathbb{R}^{n+1} \setminus \{0\}) / \sim$, where $x \sim \lambda x$ for any non-zero [[Number Systems#^5fea5c|real number]] $\lambda$.
 3.  As the quotient of the $n$-sphere $S^n$ by identifying antipodal points: $x \sim -x$.
 4.  As the quotient of the $n$-disk $D^n$ by identifying antipodal points on its boundary: $x \sim -x$ for $x \in \partial D^n$.
-$\quad$
+ 
 
 > [!proposition]
 > $\RP^n$ is a CW complex with exactly one $k$-cell for each dimension $k$ from $0$ to $n$.

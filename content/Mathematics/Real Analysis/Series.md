@@ -1,3 +1,7 @@
+---
+created: 2025-09-08
+updated: 2026-12-06
+---
 ## Series and Its Convergence
 
 > [!definition] Series Convergence
@@ -7,7 +11,7 @@
 <u><b>e.g.</b></u>
 - Geometric series $\sum_{j=0}^{\infty}a r^{j}$ converges to $\frac{a}{1-r}$ for $|r|<1$ and diverges otherwise.
 - Harmonic series $\sum_{j=1}^{\infty}\frac{1}{j}$ diverges.
-$\quad$
+ 
 
 > [!definition] Absolute Convergence
 > A series $\sum_{j=1}^{\infty}a_j$ *converges absolutely* if $\sum_{j=1}^{\infty}|a_j|$ converges.

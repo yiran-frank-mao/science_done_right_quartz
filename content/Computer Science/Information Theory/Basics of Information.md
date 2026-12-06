@@ -1,3 +1,7 @@
+---
+created: 2025-08-24
+updated: 2026-12-06
+---
 >[!definition] Information
 >Information is amount of unexpected (uncertain) data a message contains.
 
@@ -19,10 +23,10 @@
 >We can avoid uncertainty when
 >- dealing with noise (imperfections) in the channel.
 >- compressing the messages.
->$\quad$
+> 
 
 >[!comment]
 >Information measures how much
 >1. unexpected data a message contains.
 >2. the receiver's uncertainty is reduced on seeing the message.
->$\quad$
+> 

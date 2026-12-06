@@ -1,3 +1,7 @@
+---
+created: 2025-06-01
+updated: 2026-12-06
+---
 ## Hamiltonian Actions
 
 > [!definition] Symplectic Group Action
@@ -13,7 +17,7 @@
 <u><b>e.g.</b></u>  
 - The moment map of the Hamiltonian action of $S^{1}$ or $\R$ on $(M,\omega)$, is a function $\mu\colon M\to \R$, which plays the role of a Hamiltonian function.
 - For the case where $G=T^{n}=(S^{1})^{n}$ is an $n$-torus, the coadjoint action is trivial because $\g^{*}\cong \R^{n}$. So the action $\psi$ is Hamiltonian when each restriction $\psi\bigg|_{S^{1}}$ is Hamiltonian in the previous sense. That is, For each basis vector $\partial_{i}$ of $\R^{n}$, the $i$th component $\mu_{i}$ of $\mu$ is a hamiltonian function that is invariant under the action of the torus. Moreover, if $\mu \colon M\to \R^{n}$ is a moment map for a torus action, then clearly any of its translations $\mu + c$ $(c \in \R^{n})$ is also a moment map for that action. Reciprocally, any two moment maps for a given hamiltonian torus action differ by a constant. We will investigate the torus action further in the context of [[Toric Symplectic Manifold#^4025d9|toric symplectic manifolds]].
-$\quad$
+ 
 
 ## Symplectic Reduction
 

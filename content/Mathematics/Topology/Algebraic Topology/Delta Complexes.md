@@ -1,6 +1,6 @@
 ---
 created: 2025-09-15
-updated: 2025-09-15
+updated: 2026-12-06
 completed: true
 tags:
   - homology-of-torus
@@ -41,7 +41,7 @@ Imagine two triangles, $U$ and $L$. We glue their corresponding edges to form a 
 <u><b>e.g.</b></u>
 * **Boundary of an edge (1-simplex)**: $d_1([v_0, v_1]) = [v_1] - [v_0]$. This is the "endpoint minus the start point".  For a loop, where $v_0=v_1$, the boundary is $0$.
 * **Boundary of a triangle (2-simplex)**: $d_2([v_0, v_1, v_2]) = [v_1, v_2] - [v_0, v_2] + [v_0, v_1]$. This represents the sum of the oriented edges forming the boundary of the triangle.
-$\quad$
+ 
 
 ## Simplicial Homology Groups
 

@@ -2,8 +2,9 @@
 tags:
   - lie-algebra
   - algebra
-updated: 2025-09-28
+updated: 2026-12-06
 completed: true
+created: 2025-10-30
 ---
 ## Lie Algebra Ideals
 
@@ -21,7 +22,7 @@ completed: true
 3. The centralizer of a subset $S \subseteq \g$, $C_{\g}(S) = \{x \in \g \mid [x, s] = 0 \text{ for all } s \in S\}$, is an ideal if $S$ is an ideal. (This is sufficient but not necessary)
 4. The commutator algebra of $\g$, $[\g, \g] = \text{span}\{[x, y] \mid x, y \in \g\}$, is an ideal.
 5. For ideals $\newcommand{\b}{\mathfrak{b}}\a, \b \triangleleft \g$, their sum $\a + \mathfrak{b} = \{x + y \mid x \in \a, y \in \mathfrak{b}\}$, and their Lie bracket $[\a, \mathfrak{b}] = \text{span}\{[x, y] \mid x \in \a, y \in \mathfrak{b}\}$ are also ideals.
-$\quad$
+ 
 
 > [!definition] Simple Lie Algebras
 > A [[Lie Algebra#^5007ba|Lie algebra]] $\g$ is *simple* if it has no non-trivial ideals.
@@ -39,7 +40,7 @@ If $a=b=0$, then $u=ch$ with $c \neq 0$, so $0\notin\a$, yielding a contradictio
 > - Suppose $\newcommand{\h}{\mathfrak{h}}\varphi\colon \g \to \h$ is a Lie algebra homomorphism, then $\newcommand{\im}{\mathrm{im}\,}\g/\ker{\varphi}\cong \im\varphi$.
 > - If $\a ,\b\triangleleft \g$ and $\a \subseteq \b$ are ideals, then $(\g/\a)/(\b/\a)\cong \g/\b$.
 > - If $\a ,\b\triangleleft \g$, then $\b/(\a\cap \b)\cong (\a+\b)/\a$.
-> $\quad$
+>  
 
 > [!proposition]
 > If $\a\triangleleft \g$ is an ideal, then $[\a,\a]\triangleleft [\g,\g]$, and $[\g,\g]/[\a,\a]\cong [\g/\a,\g/\a]$. ^d5396d
@@ -63,7 +64,7 @@ If $a=b=0$, then $u=ch$ with $c \neq 0$, so $0\notin\a$, yielding a contradictio
 > 1.  If $\g$ is solvable, so are its subalgebras and homomorphic images.
 > 2.  If $\a \triangleleft \g$ is a solvable ideal and the quotient $\g/\a$ is solvable, then $\g$ is solvable.
 > 3.  If $\a, \mathfrak{b} \triangleleft \g$ are solvable ideals, then their sum $\a+\mathfrak{b}$ is also a solvable ideal.
-> $\quad$
+>  
 
 *Proof*  
 1. Suppose $\h < \g$ is a subalgebra. Then $D^k(\h) \subseteq D^k(\g)$ for all $k$. If $\g$ is solvable, then $D^N(\g) = \{0\}$ for some $N$, so $D^N(\h) \subseteq D^N(\g) = \{0\}$, hence $\h$ is solvable. If $\varphi\colon \g \to \mathfrak{k}$ is a homomorphism, then $\varphi(D^k(\g)) = D^k(\varphi(\g))$ for all $k$. If $\g$ is solvable, then $D^N(\g) = \{0\}$ for some $N$, so $D^N(\varphi(\g)) = \varphi(D^N(\g)) = \{0\}$, hence $\varphi(\g)$ is solvable.
@@ -87,7 +88,7 @@ This implies there exists a unique maximal solvable ideal in $\g$:
 <u><b>e.g.</b></u>
 - The Lie algebra of strictly upper triangular matrices is nilpotent. However, the Borel subalgebra of all upper triangular matrices is solvable but not nilpotent.
 - The affine Lie algebra $\mathfrak{aff}_{1}=\operatorname{span}\{H,X\}$ with $[H,X]=X$ is solvable but not nilpotent.
-$\quad$
+ 
 
 > [!proposition]
 > Nilpotency implies solvability.
@@ -99,7 +100,7 @@ $\quad$
 > 1. Subalgebras and homomorphic images of a nilpotent Lie algebra are nilpotent.
 > 2. If $\g/Z(\g)$ is nilpotent, then $\g$ is nilpotent.
 > 3. If $\g$ is nilpotent and non-zero, then its center $Z(\g)$ is non-zero.
-> $\quad$
+>  
 
 *Proof*  (1) is clear, we will show (2) and (3).
 (2) Let $\pi\colon \g \twoheadrightarrow \g/Z(\g)$ be the quotient map. Suppose $C^{n}(\g/Z(\g))=(0)$. Then $\pi(C^{n}(\g))=C^{n}(\g/Z(\g))=(0)$. So $C^{n}(\g) \subseteq Z(\g)$. Thus, $C^{n+1}(\g)=[\g,C^{n}(\g)] \subseteq [\g,Z(\g)]=\{0\}$. Hence, $\g$ is nilpotent.

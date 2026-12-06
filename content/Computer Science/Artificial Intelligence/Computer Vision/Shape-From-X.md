@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 
 ## Shape-from-Shading
 
@@ -9,7 +13,7 @@ Shading is the modulation of surface reflectance caused by the geometry of a sce
 >- The amount of light that falls on the surface;
 >- The fraction of light that is reflected (albedo);
 >- Geometry of light reflection: shape of the surface, orientation of the surface, and the direction of the light source, viewpoint.
->$\quad$
+> 
 
 
 

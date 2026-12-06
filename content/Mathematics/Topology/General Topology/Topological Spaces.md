@@ -1,6 +1,6 @@
 ---
 created: 2023-12-11
-updated: 2024-09-26
+updated: 2026-12-06
 tags:
   - topology
   - metric-space
@@ -22,7 +22,7 @@ tags:
 - Zariski Topology on $\R^{n}$: A set is open if it is $\R^n$, $\emptyset$, or its complement is the set of zeros of a polynomial with real coefficients.
 - A topology is *cofinite* if all open subsets are $T$, $\emptyset$, or the set whose complement is finite.
 - A topology is *cocountable* if all open subsets are $T$, $\emptyset$, or the set whose complement is [[Equinumerous and Countability#^79eb6c|countable]].
-$\quad$
+ 
 
 > [!definition] Closedness
 > In a [[Mathematics/Topology/General Topology/Topological Spaces#^concept-39ce12df888c|topological space]] $(X, \mathcal{T})$, a set $C$ is called *closed* if $X\setminus C$ is open. i.e. $T\setminus C\in \mathcal{T}$. ^0849a0
@@ -43,7 +43,7 @@ $\quad$
 - Suppose that $X$ consists of more than one point. Then the trivial topology on $X$ is not metrizable.
 - Discrete topology on $X$ is metrizable by the discrete metric: $$d(x,y)=\begin{cases}0,&x=y,\\1,&x\neq y.\end{cases}$$
 - Cofinite topology on $X$ is metrizable iff $X$ is finite. In fact, assume the indiscrete topology on $T$ is induced by a metric $d$ on $T$. Let $x,y\in T$ with $x\neq y$. Then $d(x,y)=\epsilon>0$. The set $B\left(x,\frac{\epsilon}{2}\right)$ is an open subset of $(T,d)$. Since $x\in B\left(x, \frac{\epsilon}{2}\right)$, this set is not empty. And since $y\notin B\left(x, \frac{\epsilon}{2}\right)$ this set is not all of $T$. But $\emptyset$ and $T$ are the only open sets, yielding a contradiction.
-$\quad$
+ 
 
 ## Bases and Sub-bases
 
@@ -61,7 +61,7 @@ $\quad$
 > Let $X$ be a set. Let $\mathcal{T}$ and $\mathcal{T}^{\prime}$ be two topologies on $X$ with bases $\mathcal{B}$ and $\mathcal{B}^{\prime}$ respectively. The followings are equivalent:
 >- $\mathcal{T} \subset \mathcal{T}^{\prime}$.
 >- For each $B\in \mathcal{B}$ and each $x\in B$ there is $B^{\prime}\in \mathcal{B}^{\prime}$ such that $x\in B^{\prime} \subset B$.
->$\quad$
+> 
 >
 
 *Proof*  Suppose $\mathcal{T}\subset \mathcal{T}'$, since $\mathcal{B}'$ is a basis for $\mathcal{T}'$, for each $B\in\mathcal{B}$ and $x\in B$, note that $B$ is also in $\mathcal{T}'$, so there exists some $B'\in\mathcal{B}'$ such that $x\in B'\subset B$. Conversely, for any $U\in \mathcal{T}$, because $\mathcal{B}$ is a basis, we shall write $U=\cup_{i\in I} B_{i}$ for $B_{i}\in\mathcal{B}$. For each $B_{i}$ and each $x\in B_{i}$, there exists some $B^{\prime}_{x}\in \mathcal{B}^{\prime}$ such that $x\in B^{\prime}_{x}\subset B_{i}$. Therefore, we have $$U=\bigcup_{i\in I}B_{i}=\bigcup_{i\in I}\bigcup_{x\in B_{i}}B^{\prime}_{x},$$which is a union of sets from $\mathcal{B}^{\prime}$, hence $U\in \mathcal{T}^{\prime}$. $\square$

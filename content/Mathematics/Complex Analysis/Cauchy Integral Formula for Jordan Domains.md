@@ -1,6 +1,6 @@
 ---
 created: 2024-08-26
-updated: 2024-11-02
+updated: 2026-12-06
 completed: true
 ---
 ## Jordan Domains
@@ -24,7 +24,7 @@ Intuitively, the integral of a holomorphic function around a Jordan curve/arc is
 > Let $\Gamma ⊂ \C$ be a Jordan curve or arc. Let $γ$ and $\tilde{\gamma}$ be Jordan parametrisations of $\Gamma$. Then exactly one of the following is true:
 > - for all functions $f$ holomorphic in a neighborhood of $\newcommand{\dd}{\:\mathrm{d}}\Gamma$ we have$$\int_\gamma f(z)\dd z=\int_{\tilde{\gamma}}f(z)\dd z$$
 > - for all functions $f$ holomorphic in a neighborhood of $\Gamma$ we have$$\int_\gamma f(z)\dd z=-\int_{\tilde{\gamma}}f(z)\dd z$$
-> $\quad$
+>  
 
 *Proof*  It suffices to just prove the statement for Jordan arcs, as any Jordan curve can be cut into Jordan arcs. So let $\Gamma$ be a Jordan arc. Then either $\gamma(0)=\tilde{\gamma}(0)$ or $\gamma(1)=\tilde{\gamma}(0)$. For case 1, $\gamma$ and $\tilde{\gamma}$ are [[The Homotopy Invariance Theorem#^fc0803|PCE-homotopic]] via $$\Lambda(t,s)=\gamma(st+(1-s)\gamma^{-1}(\tilde{\gamma}(t)))$$Notice that by injectivity, the inverse $\gamma^{-1}$ exists. And $\gamma^{-1}$ is continuous since $[0,1]$ is compact, so $\gamma^{-1}\circ\tilde{\gamma}:[0,1]\to[0,1]$ is continuous as well by [[Continuous Maps on Topological Spaces#^3626d1|the proposition]], leading to the continuity of $\Lambda$. Therefore, by the Homotopy Invariance Theorem, we have $$\int_{\gamma}f(z)\dd z=\int_{\tilde{\gamma}}f(z)\dd z$$The proof for case 2 is by applying case 1 to $\gamma$ and $\tilde{\gamma}^{-}$, and we will get a negative sign eventually. $\square$
 

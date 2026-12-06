@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 ## Homographies
 
 >[!definition] 
@@ -57,7 +61,7 @@
 >	2. Compute initial estimate for optimal $\{\mathbf{x}_{i}\}$.
 >	3. Minimise cost
 >3. Denormalise the recovered solution.
->$\quad$
+> 
 
 ## Epipolar Geometry
 
@@ -112,7 +116,7 @@
 >4. Reshape $\mathbf{f}$ to get $F^{\prime}$.
 >5. But since $\rank F=2$, replace $F^{\prime}$ with $F$ by computing the SVD of $F^{\prime}$ and setting the smallest singular value to $0$. That is to solve the following [[Convex Optimization Problems#^9790f7|optimization problem]]: $$F=\argmin_{F} \|F-F^{\prime}\|^{2} \quad \text{subject to} \quad \det(F) = 0$$Concretely, decompose $F^{\prime}=U\Sigma V^{\top}$ and set $F=U\Sigma^{\prime}V^{\top}$ where $$\Sigma = \begin{bmatrix}\sigma_{1}&0&0\\0&\sigma_{2}&0\\0&0&\sigma_{3}\end{bmatrix},\quad \Sigma^{\prime} = \begin{bmatrix}\sigma_{1}&0&0\\0&\sigma_{2}&0\\0&0&0\end{bmatrix}$$
 >6. Return $F$. 
->$\quad$ ^c2bf24
+>  ^c2bf24
 
 >[!comment]
 >The 8-Point Algorithm has advantage of being simple and fast, but it is sensitive to noise, and it optimises a non-physical algebraic quantity.

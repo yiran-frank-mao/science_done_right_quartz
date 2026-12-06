@@ -1,8 +1,9 @@
 ---
-updated: 2025-03-02
+updated: 2026-12-06
 cssclasses:
   - img-grid
   - img-zoom
+created: 2026-03-05
 ---
 > [!definition] Yoneda Embedding
 > The *Yoneda embedding* is the functor $y \colon \mathsf{C} \to \mathsf{Set}^{\mathsf{C}^\text{op}}$ taking $C ∈ \obj\mathsf{C}$ to the contravariant representable functor: $$y(C)=\Hom_\mathsf{C}(-,C)\colon\mathsf{C}^\mathrm{op}\to\mathsf{Sets},$$and taking $f\colon C\to D$ to the natural transformation: $$y(f)=\Hom_\mathsf{C}(-,f)\colon\Hom_\mathsf{C}(-,C)\to\mathrm{Hom}_\mathsf{C}(-,D).$$
@@ -13,7 +14,7 @@ cssclasses:
 > ![yonedaLemma_1.svg|300](https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/yonedaLemma_1.svg)
 > - Naturality in $C$ means that, given any $h \colon C → D$, the following diagram commutes: 
 > ![yonedaLemma_2.svg|300](https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/yonedaLemma_2.svg)
-$\quad$ ^ecd8f3
+  ^ecd8f3
 
 > [!theorem]
 > The Yoneda embedding $y \colon \mathsf{C} → \mathsf{Sets}^{\mathsf{C}^\text{op}}$ is full and faithful.

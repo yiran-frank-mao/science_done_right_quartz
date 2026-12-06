@@ -1,6 +1,6 @@
 ---
 created: 2025-08-28
-updated: 2025-09-05
+updated: 2026-12-06
 tags:
   - functional-analysis
   - operator-theory
@@ -31,7 +31,7 @@ Throughout this note, we will assume that $H$ is a [[Symmetric and Self-Adjoint 
 > 1.  For $k_1 > k_2$, we have a continuous inclusion $\H^{k_1} \subset \H^{k_2}$.
 > 2.  The operator $(1+H)^t$ is a unitary map from $\H^k \to \H^{k-2t}$.
 > 3. $\| w \|_{1}\geq \|w\| \geq \| w \|_{-1}$.
-> $\quad$ ^af59cb
+>   ^af59cb
 
 *Proof*  (1) and (2) are immediate from our construction. For (3), note that $$\| w \|_{1}^{2} = \langle (I+H)^{1/2} w, (I+H)^{1/2} w \rangle =\langle (I+H) w,  w \rangle = \|w\|^{2} + \|H^{1/2}\|^{2}, $$so $\| w \|_{1}\geq \|w\|$. Moreover, by [[The Spectral Theorem of Unbounded Operators#^bb27f4|the spectral theorem]], since the function $\lambda\mapsto(1+\lambda)^{−1/2}$ is continuous and bounded on $[0,\infty)$, with maximum value $1$ at $λ=0$, $(I+H)^{-1/2}$ is a bounded operator with operator norm less than or equal to $1$. Thus, $$\| w \|_{-1} = \| (I+H)^{1/2}w \| \leq \|w\|. $$ $\square$
 

@@ -1,6 +1,6 @@
 ---
 created: 2024-09-16
-updated: 2024-10-15
+updated: 2026-12-06
 completed: true
 tags:
   - series
@@ -18,7 +18,7 @@ A particular important class of sequence of functions are series of functions. T
 > 1. Let $\sum_{n=0}^{\infty}z_{n}$ be an absolutely convergent series. Then any reodering of the series converges to the same value.
 > 2. If $\sum_{n,m=0}^\infty|z_{n,m}|$ converges, then $$\sum_{n=0}^\infty\left(\sum_{m=0}^\infty z_{n,m}\right)=\sum_{m=0}^\infty\left(\sum_{n=0}^\infty z_{n,m}\right)=\sum_{n,m=0}^\infty z_{n,m}$$
 > 3. If both $\sum_{n=0}^{\infty}z_n$ and $\sum_{n=0}^\infty w_n$ converge absolutely, then $$\left(\sum_{n=0}^\infty z_n\right)\left(\sum_{n=0}^\infty w_n\right)=\left(\sum_{n,m=0}^\infty z_nw_m\right)$$
->$\quad$
+> 
 
 > [!proposition] Weierstrass M-test for Numbers
 > Let $z_{k}\in \C$ be a sequence, and suppose $a_{k}\in \R$ are nonnegative numbers such that $|z_{k}|\leq a_{k}$ for all $k$ and such that $\sum_{k=0}^{\infty}a_{k}$ converges, then $\sum_{k=0}^{\infty} z_{k}$ converges.

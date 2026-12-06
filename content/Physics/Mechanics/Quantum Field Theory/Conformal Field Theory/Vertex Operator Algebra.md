@@ -1,3 +1,7 @@
+---
+created: 2025-10-13
+updated: 2026-12-06
+---
 > [!definition] Vertex Algebra
 > A *vertex algebra* is a collection of data:
 > 1. A [[Mathematics/Linear Algebra/Vector Spaces#^f4b63e|vector space]] $V$ (usually over $\newcommand{\C}{\mathbb{C}}\C$), called the *state space*.
@@ -9,5 +13,5 @@
 > 1. Vacuum Axiom: $Y(\ket{0}, z) = \id_{V}$ and $Y(a, z)\ket{0} \in a + zV[[z]]$.
 > 2. Translation Axiom: $[T, Y(a, z)] = \partial_z Y(a, z)$ and $T\ket{0} = 0$.
 > 3. Locality Axiom: For all $a, b \in V$, there exists an integer $N > 0$ such that $(z - w)^N [Y(a, z), Y(b, w)] = 0$ in $V[[z, w]]$.
-> $\quad$
+>  
 > 

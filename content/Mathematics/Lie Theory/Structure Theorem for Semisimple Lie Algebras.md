@@ -1,3 +1,7 @@
+---
+created: 2025-10-19
+updated: 2026-12-06
+---
 ## Structure of Semisimple Lie Algebras
 
 > [!theorem] Structure Theorem for Semisimple Lie Algebras
@@ -16,7 +20,7 @@ Hence there exists unique $i$ such that $\mathfrak{a}=\left[\mathfrak{a}, \mathf
 > 1. $[\g,\g]=\g$
 > 2. All ideals and homomorphic images of $\g$ are semisimple.
 > 3. If $\mathfrak{b}\triangleleft \g$ then $\mathfrak{b}=\bigoplus_{k}\mathfrak{a}_{i_{k}}$.
->$\quad$
+> 
 > 
 
 ## A Summary of Characterizations of Semisimple Lie Algebras
@@ -30,4 +34,4 @@ By the structure theorem, we can deduce the following equivalent characterizatio
 > 3. $\g$ has no non-zero abelian ideals.
 > 4. $\g$ has no non-zero solvable ideals.
 > 5. the radical of $\g$ is zero.
-> $\quad$
+>  

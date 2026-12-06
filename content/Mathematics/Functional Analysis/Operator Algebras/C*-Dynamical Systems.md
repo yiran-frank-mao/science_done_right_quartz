@@ -1,6 +1,6 @@
 ---
 created: 2025-10-15
-updated: 2025-10-15
+updated: 2026-12-06
 cssclasses:
   - img-grid
   - img-zoom
@@ -27,7 +27,7 @@ If $X$ is a topological space, we say that $G$ acts *continuously* if the action
 	- $s \cdot (t \cdot z) = s \cdot x_z(t)$. The solution starting at $x_z(t)$ is just a time-shift of the original solution, i.e., $x_{x_z(t)}(s) = x_z(t+s)$. Thus, $s \cdot (t \cdot z) = x_z(t+s) = (t+s) \cdot z$.
 
 - Let  be a locally compact topological space and let $h \in \text{Homeo}(X)$ be a homeomorphism. The group $G = \mathbb{Z}$ acts continuously on  via $n \cdot x := h^n(x)$ for $n \in \mathbb{Z}$ and $x \in X$.
-$\quad$
+ 
 
 A group action on a space $X$ induces a natural action on the C\*-algebra of continuous functions on $X$.
 
@@ -52,7 +52,7 @@ A group action on a space $X$ induces a natural action on the C\*-algebra of con
 > 1. $\pi\colon \mathcal{A} \to B(\H)$ is a $\ast$-representation of $\mathcal{A}$ on $\H$.
 > 2. $U\colon G \to U(\H)$ is a unitary representation of $G$ on $\H$.
 > 3. They satisfy the covariance condition: $\pi(\alpha_s(a)) = U_s \pi(a) U_s^*$ for all $a \in \mathcal{A}$ and $s \in G$.
-> $\quad$ ^ff0e48
+>   ^ff0e48
 
 <u><b>e.g.</b></u>  Let $(C_0(G), G, L)$ be the dynamical system where $G$ acts on itself by left multiplication, and $L$ is the action on functions by left translation: $(L_s f)(t) = f(s^{-1}t)$. Define a representation $\pi$ of $C_0(G)$ on $\ell^2(G)$ by multiplication operators: $$(\pi(f)\xi)(s) = f(s)\xi(s) \quad \text{for } f \in C_0(G), \xi \in \ell^2(G)$$Let $\lambda$ be the *left regular representation* of $G$ on $\ell^2(G)$: $$(\lambda_{s}\xi)(t) = \xi(s^{-1}t)$$Then $(\pi, \lambda)$ is a covariant representation.
 
@@ -61,7 +61,7 @@ A group action on a space $X$ induces a natural action on the C\*-algebra of con
 Given any C\*-dynamical system $(\mathcal{A}, G, \alpha)$ and a representation $\pi_{0}\colon \mathcal{A} \to B(\H)$, one can construct a covariant representation on the larger Hilbert space $\ell^2(G, \H)$. It consists of functions $\xi\colon G \to \H$ such that $\sum_{t \in G} \|\xi(t)\|_H^2 < \infty$. The inner product is $\langle \xi, \eta \rangle = \sum_{t \in G} \langle \xi(t), \eta(t) \rangle_H$.
 1. **Unitary Representation $\lambda$**: Define $\lambda\colon G \to \mathcal{U}(\ell^2(G,H))$ by $$(\lambda_s \xi)(t) = \xi(s^{-1}t)$$This is a unitary representation of $G$.
 2. **Algebra Representation $\Pi$**: Define $\Pi\colon \mathcal{A} \to B(\ell^2(G, H))$ by $$(\Pi(a)\xi)(t) = \pi_0(\alpha_{t^{-1}}(a))\xi(t)$$
-$\quad$
+ 
 
 > [!theorem]
 > The pair $(\Pi, \lambda)$ constructed above is a covariant representation of $(\mathcal{A}, G, \alpha)$.

@@ -1,6 +1,6 @@
 ---
 created: 2025-10-07
-updated: 2025-10-22
+updated: 2026-12-06
 tags:
   - algebraic-topology
   - homology
@@ -31,7 +31,7 @@ completed: true
 	- $\mathbb{Z}/p\mathbb{Z}$ for a prime $p$.
     * The field of rational numbers $\mathbb{Q}$.
     * The $p$-adic integers $\mathbb{Z}_p$.
-$\quad$
+ 
 
 ## Naturality and Splitting
 
@@ -83,7 +83,7 @@ To make this precise, we first recall the notion of an opposite category:
 > 3.  Additivity: For a disjoint union of spaces, $H^{n}(\coprod_{\alpha} X_{\alpha}) = \bigoplus_\alpha H^{n}(X_{\alpha})$.
 > 4.  Long Exact Sequence: For any pair $(X,A)$, there is a long exact sequence in cohomology:
 > $$\dots \to H^{n}(X,A) \to H^n(X) \to H^{n}(A) \xrightarrow{\partial^{n}} H^{n+1}(X,A) \to \dots$$
-> $\quad$
+>  
 
 > [!remark] Why study cohomology?
 > - It is another algebraic invariant of topological spaces, which sometimes contains different information than homology.

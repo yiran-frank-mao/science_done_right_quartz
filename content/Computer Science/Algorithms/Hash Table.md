@@ -1,6 +1,7 @@
 ---
-updated: 2025-08-26
+updated: 2026-12-06
 completed: true
+created: 2026-06-14
 ---
 A *hash table* is a data structure that allows you to quickly store and retrieve data using a key, making operations like searching, inserting, and deleting very fast on average. It is widely used in real-world applications where speed is critical. For example, programming languages use hash tables to implement dictionaries or maps, letting developers associate values with unique keys. Web browsers rely on them for caching, so frequently visited websites load faster. Databases use hash tables for indexing, enabling quick lookups of records. Even compilers use them to manage symbol tables, keeping track of variable and function names efficiently.
 
@@ -81,4 +82,4 @@ A *hash table* is a data structure that allows you to quickly store and retrieve
 > 	2. If $\sum_{i=0}^{m-1} m_i > c\cdot n$ for a selected constant $c>0$, then redo the initial step.
 > 	3. Choose a universal hash function $h_2^i ∈ H$ to be the hash function for this inner hash table at position $i$ and insert its elements. 
 > 	4. As long as there are two $k\neq k^\prime$ with $h_2^i (k)=h_2^i (k^\prime)$, pick a different $h_2^i$ and rehash those elements in that inner table according to the new function.
->  $\quad$
+>   

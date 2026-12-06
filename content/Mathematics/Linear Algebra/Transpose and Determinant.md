@@ -1,3 +1,7 @@
+---
+created: 2026-06-14
+updated: 2026-12-06
+---
 ## Transpose
 
 
@@ -23,4 +27,4 @@
 > - If $B$ is obtained by swapping 2 rows of $A$, then $\det B = −\det A$.
 > - If $B$ is obtained by adding $\alpha\cdot A_{i}$ to $A_{j}$ for $i\neq j$, then $\det B=\det A$. 
 > - $\det AB= \det BA = \det A\det B$.
->$\quad$
+> 

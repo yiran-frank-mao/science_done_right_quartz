@@ -1,6 +1,7 @@
 ---
 completed: true
-updated: 2026-06-24
+updated: 2026-12-06
+created: 2026-07-16
 ---
 ## Groups
 
@@ -22,7 +23,7 @@ updated: 2026-06-24
 >2. For any $a \in G$, $(a^{-1})^{-1} = a$.
 >3. $(ab)^{-1} = b^{-1}a^{-1}$.
 >4. In $G$ the cancellation laws holds: for $a,b,c \in G$, $ab=ac$ implies that $b=c$.
->$\quad$
+> 
 
 *Proof*
 1. If $b$ and $c$ are both inverses of $a$, then $b = be = b(ac) = (ba)c = ec = c$. Hence the inverse is unique;
@@ -55,7 +56,7 @@ $\square$
 > 1. If $a$ and $b$ commute, then $(ab)^n = a^nb^n$.
 > 2. $a^ma^n=a^{m+n}$.
 > 3. $(a^n)^m = a^{mn}$.
-> $\quad$
+>  
 
 *Proof*  
 1. If $a$ and $b$ commute, then $(ab)^n = (ab)(ab)\cdots(ab)= a^nb^n$;

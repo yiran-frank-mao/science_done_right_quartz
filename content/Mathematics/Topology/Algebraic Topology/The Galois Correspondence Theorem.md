@@ -1,6 +1,6 @@
 ---
 created: 2025-08-19
-updated: 2025-08-25
+updated: 2026-12-06
 tags:
   - algebraic-topology
   - covering-spaces
@@ -26,7 +26,7 @@ This construction establishes a fundamental link between the topology of coverin
 > Let $X$ be a [[Connectedness and Paths#^630354|PC]], [[Connectedness and Paths#^ba4f32|LPC]], and [[Fundamental Theorem of Covering Spaces#^a1129b|SLSC]] space.
 > 1. There is a one-to-one correspondence between the set of isomorphism classes of **based** path-connected covering spaces of $X$ and the set of [[Groups, Order and Subgroups#^1ccb07|subgroups]] of $\pi_1(X, x_0)$.
 > 2. There is a one-to-one correspondence between the set of isomorphism classes of path-connected covering spaces of $X$ (unbased) and the set of conjugacy classes of subgroups of $\pi_1(X, x_0)$.
-> $\quad$
+>  
 
 *Proof*  (1) is clear from the above proposition. To prove (2), we need to show that changing the basepoint in the cover $\widetilde{X}$ corresponds to conjugating the subgroup $H = p_*(\pi_1(\widetilde{X}, \tilde{x}_0))$.
 Let $\tilde{x}_1$ be another point in the fiber over $x_0$. Since $\widetilde{X}$ is path-connected, choose a path $\tilde{f}$ in $\widetilde{X}$ from $\tilde{x}_0$ to $\tilde{x}_1$. Its projection $f = p \circ \tilde{f}$ is a loop in $X$ based at $x_0$, so its class $[f]$ is in $\pi_1(X, x_0)$.

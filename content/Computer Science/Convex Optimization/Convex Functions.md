@@ -1,6 +1,6 @@
 ---
 created: 2023-11-10
-updated: 2024-09-17
+updated: 2026-12-06
 ---
 ## Convex Functions
 
@@ -42,7 +42,7 @@ Here are some practical methods for establishing convexity of a function:
 1. Verify definition (often simplified by restricting to a line).
 2. For twice differentiable functions, show $\nabla^2f(x) \succeq 0$.
 3. Show that $f$ is obtained from simple convex functions by operations that preserve convexity.
-$\quad$
+ 
 
 **Def**  <i><u>Perspective</u></i>
 The perspective of a function $f : \R^n \to \R$ is the function $g : \R^n × \R \to \R$ such that $$ g(x,t)=tf(\frac{x}{t}), \quad \textbf{dom}g=\{(x,t)\mid x/t \in \textbf{dom}f, t>0 \} $$
@@ -77,7 +77,7 @@ The perspective of a function $f : \R^n \to \R$ is the function $g : \R^n × \R 
 >     - $g$ concave, $h$ convex, $\tilde{h}$ nonincreasing
 > - **Perspective Transformation**: The perspective of $f : \R^n \to \R$ is convex if $f$ is convex.
 > - **Conjugate**: The [conjugate](Convex%20Functions.md#^745078) of a function is always convex.
-> $\quad$
+>  
 
 ## Epigraph and Sublevel Set
 

@@ -1,3 +1,7 @@
+---
+created: 2025-12-07
+updated: 2026-12-06
+---
 ## The Postulates of Classical Mechanics
 
 A series of experimental facts is at the basis of classical mechanics. These facts are summarized in the following principles:
@@ -9,7 +13,7 @@ A series of experimental facts is at the basis of classical mechanics. These fac
 > There exist coordinate systems (called inertial) possessing the following two properties:
 > 1. All laws of nature at all moments of time are the same in all inertial coordinate systems.
 > 2. All coordinate systems in uniform rectilinear motion with respect to an inertial system are themselves inertial systems.
-> $\quad$
+>  
 
 <u><b>e.g.</b></u>  If a coordinate system attached to the earth is inertial, then an experimenter on a train which is moving uniformly in a straight line with respect to the earth cannot detect the motion of the train by experiments conducted entirely inside his car.
 

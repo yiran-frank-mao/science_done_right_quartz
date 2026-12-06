@@ -1,6 +1,6 @@
 ---
 created: 2024-02-26
-updated: 2024-09-17
+updated: 2026-12-06
 ---
 ## Fundamentals of Digital Images
 
@@ -22,7 +22,7 @@ updated: 2024-09-17
 >- **Separation of color and brightness**: It separates color and brightness information into different components, which makes it easier to adjust color without affecting brightness.
 >- **Robustness to lighting variations**: It is more robust to lighting variations than other color spaces, such as RGB, because it separates brightness information from color information.
 >- **Approximately uniform color spacing**: The HSV color space has a nearly uniform color spacing, which means that the perceptual difference between colors is roughly equal.
->$\quad$
+> 
 
 >[!theorem] 
 > One can transform from RGB space to HSV space by following formula: Let $C=\max(R,G,B)-\min(R,G,B)$. Then $$\begin{aligned}V&=\max(R,G,B) \\H&=\begin{cases}0,\quad &\text{if } C=0 \\ 60^{\circ}\left(\frac{G-B}{C}\right), \quad &\text{if } V=R \\ 60^{\circ}\left(2+\frac{B-R}{C}\right), \quad &\text{if } V=G \\60^{\circ}\left(4+\frac{R-G}{C}\right), \quad &\text{if } V=B \end{cases} \\S &= \begin{cases}0, \quad &\text{if } V=0 \\\frac{C}{V}, \quad&\text{otherwise}\end{cases}\end{aligned}$$

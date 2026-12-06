@@ -1,6 +1,6 @@
 ---
 created: 2024-01-22
-updated: 2024-09-24
+updated: 2026-12-06
 ---
 ## Sample Space and Probability Space
 
@@ -12,7 +12,7 @@ updated: 2024-09-24
 > - $\Omega$ is called a *sample space*, which is the set of all possible outcomes. An *event* $A$ is a subset of $\Omega$;
 > - $\mathcal{F}$ is called an *event space*, which is a [$\sigma$-algebra](Measurable%20Spaces%20and%20Functions#^60a516) over $\Omega$.
 > - $P\colon \mathcal{F}\to[0,1]$ is a a [[Random Variable and Probability Space#^149e60|probability measure]], which assigns, to each event a probability.
-> $\quad$ ^c9205a
+>   ^c9205a
 
 ## Random Variable
 

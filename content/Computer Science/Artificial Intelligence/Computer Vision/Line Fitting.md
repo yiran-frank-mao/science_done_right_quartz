@@ -1,3 +1,7 @@
+---
+created: 2025-04-13
+updated: 2026-12-06
+---
 ## Random Sample Consensus
 
 > [!algorithm]
@@ -49,7 +53,7 @@ Let $D$ be the image space, $P$ be the parameter space of the shapes we're looki
 > - Complexity of search time increases exponentially with the number of model parameters.
 > - Non-target shapes can produce spurious peaks in parameter space.
 > - Quantization: hard to pick a grid size
-> $\quad$
+>  
 
 
 

@@ -1,6 +1,7 @@
 ---
 completed: true
-updated: 2025-08-31
+updated: 2026-12-06
+created: 2025-09-03
 ---
 ## Structure From Motion
 
@@ -10,7 +11,7 @@ updated: 2025-08-31
 >2. Feature matching: find scene points seen by multiple cameras;
 >3. Reconstruction: Robustly estimate camera poses and triangulation;
 >4. Refinement (Bundle Adjustment): Refine camera poses $R$, $T$ and scene structure $\{\mathbf{X}_{i}\}$.
->$\quad$
+> 
 
 >[!algorithm] COLAMP
 > *COLAMP* is a robust and efficient algorithm for SfM. It is based on the idea of local bundle adjustment and global optimization. Detail of the algorithm can be found [here](https://colmap.github.io/tutorial.html).

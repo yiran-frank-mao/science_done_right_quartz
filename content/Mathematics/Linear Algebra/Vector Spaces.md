@@ -1,3 +1,7 @@
+---
+created: 2026-06-06
+updated: 2026-12-06
+---
 >[!definition] Vector Space 
 >Let $F$ be a [[Ring, Field and Integral Domain#^575174|field]]. A $F$-vector space is a set $V$ with two operations:
 >- Addition: $+\colon V\times V\to V, (v_{1},v_{2})\mapsto v_1+v_2$
@@ -10,7 +14,7 @@
 >- Additive Inverse: $\forall v\in V, \exists w\in V, v+w=0$
 >- Multiplicative Identity: $\exists 1\in F, \forall v\in V,1\cdot v=v$
 >- Distributivity: $\forall a,b\in F, v_{1},v_{2}\in V, a\cdot(v_{1}+v_{2})=a\cdot v_{1}+a\cdot v_{2}, (a+b)\cdot v_{1}=a\cdot v_{1}+b\cdot v_{2}$
->$\quad$ ^f4b63e
+>  ^f4b63e
 
 <u><b>e.g.</b></u>  The set $\newcommand{\R}{\mathbb{R}}F[a,b]=\{f\colon[a,b]\to\R\}$ is a vector space on $\R$ under the addition and scalar multiplication defined by $$(f+g)(x)=f(x)+g(x),\quad (\alpha f)(x) = \alpha f(x)$$$C[a,b]=\{f\colon[a,b]\to\R\mid f \text{ is continuous}\}$ is a subspace under the same addition and scalar multiplication.
 
@@ -20,7 +24,7 @@
 >- $c\cdot 0_{V} = 0_{V}$
 >- $(-1)\cdot v=-v$
 >- $c\cdot v=0 \implies c=0_{F} \text{ or } v=0_{V}$
->$\quad$
+> 
 
 *Proof*  $0_{F}\cdot v=(0_{F}+0_{F})\cdot v=0_{F}\cdot v+0_{F}\cdot v$. It follows that $$0=0_{F}\cdot v+ (-0_{F}\cdot v)=0_{F}\cdot v$$ $\square$
 
@@ -32,7 +36,7 @@
 >- $0\in W$
 >- $w_{1},w_{2}\in W \implies w_{1}+w_{2}\in W$
 >- $c\in F, w\in W \implies cw \in W$
->$\quad$
+> 
 
 ## Span and Linear Combinations
 
