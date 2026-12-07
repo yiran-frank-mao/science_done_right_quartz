@@ -13,7 +13,7 @@ article {
   font-size: 1.125rem; // 18px if 1rem = 16px
 }
 
-article ol,
+article ol:not(:where(.footnotes ol)),
 article ul {
   margin-top: -0.625em;
 }
