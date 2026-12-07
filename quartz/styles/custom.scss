@@ -48,3 +48,14 @@ article .table-container {
 .footnotes > hr {
   display: none;
 }
+
+
+@use "./base.scss";
+
+article a.internal {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px; // adds slight breathing room below text
+}
