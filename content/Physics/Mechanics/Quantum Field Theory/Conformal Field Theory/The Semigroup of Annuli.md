@@ -1,3 +1,7 @@
+---
+created: 2026-06-16
+updated: 2026-12-07
+---
 In [[The Integrability Theorem|the integrability theorem]], we demonstrated that every projective representation of $\mathfrak{X}_{\C}(S^{1})$ integrates to a projective representation of $\newcommand{\Diff}{\mathrm{Diff}}\Diff^{+}(S^{1})$, and so does $\mathfrak{X}_{\R}(S^{1})$. This result initially appears paradoxical, as one might expect a real Lie algebra to integrate to a real Lie group, with its complexification integrating to the complexification of that group. However, this expectation is not met here, as $\Diff^{+}(S^{1})$ lacks a complexification. Instead, an "almost" complexification of it is a semigroup of annuli.
 
 ## $\Diff^+(S^1)$ Cannot be Complexified
@@ -51,7 +55,7 @@ Once we checked that $\Ann$ is a well-defined semigroup, for any $[(\Sigma,\gamm
 For more alternative realizations of $\Ann$, see 
 
 ## References
-[@neretinHOLOMORPHICEXTENSIONSREPRESENTATIONS1990]
+[1990, Yu A Neretin, Holomorphic extensions of representations of the group of diffeomorphisms of the circle](https://www.mathnet.ru/eng/sm1625) 
 
 
 
