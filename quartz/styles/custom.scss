@@ -1,4 +1,5 @@
 @use "./variables.scss" as *;
+@use "./base.scss";
 
 // put your custom CSS here!
 
@@ -48,9 +49,6 @@ article .table-container {
 .footnotes > hr {
   display: none;
 }
-
-
-@use "./base.scss";
 
 article a.internal {
   background-color: transparent;
