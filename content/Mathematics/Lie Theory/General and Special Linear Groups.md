@@ -1,8 +1,21 @@
+---
+created: 2025-09-16
+updated: 2026-12-07
+---
 ## Special Linear Groups
 
 Recall the special linear groups:
 
 ![[Linear Groups#^e54947]]
+
+> [!proposition]
+> The Lie algebra $\newcommand{\sl}{\mathfrak{sl}}\sl_{n}(\R)$ of the special linear group $\newcommand{\SL}{\mathrm{SL}}\SL_{n}(\R)$ is the set of all traceless $n\times n$ real matrices, with the Lie bracket given by the commutator of matrices.
+> 
+
+> [!proof]
+> Suppose 
+> 
+
 
 <u><b>e.g.</b></u>
 - The Lie algebra $\newcommand{\sl}{\mathfrak{sl}}\sl_{2}(\R)$ consists of all $2\times 2$ real matrices with trace zero. A standard basis is given by $$n^{+} = \begin{pmatrix}0 & 1 \\ 0 & 0\end{pmatrix}, \quad n^{-} = \begin{pmatrix}0 & 0 \\ 1 & 0\end{pmatrix}, \quad h = \begin{pmatrix}1 & 0 \\ 0 & -1\end{pmatrix}$$with Lie brackets $$[h,n^{+}] = 2n^{+}, \quad [h,n^{-}] = -2n^{-}, \quad [n^{+},n^{-}] = h.$$As $\sl_{2}(\R)$ is so important in physics, people give special names to these basis elements: $n^{+}$ is called the *raising operator*, $n^{-}$ the *lowering operator*, and $h$ the *Cartan operator*. ^62ffcf

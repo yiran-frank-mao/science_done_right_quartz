@@ -1,9 +1,14 @@
 ---
 created: 2026-05-26
-updated: 2026-12-06
+updated: 2026-12-08
 ---
-> [!definition] Lie Algebra  
+> [!definition] Lie Algebra
 > A Lie algebra over a [[Ring, Field and Integral Domain#^575174|field]] $F$ is a $F$-vector space $\newcommand{\g}{\mathfrak{g}}\g$ endowed with an operation $[\cdot,\cdot] \colon \g \times \g \to \g$ which is linear in each argument, satisfies $[a,a]=0$ for all $a\in \g$ and the Jacobi identity:  $$[a, [b,c]] + [b, [c,a]] + [c, [a,b]] = 0 $$for all $a, b, c \in \g$. ^5007ba
+> 
+
+> [!remark]
+> Some authors replace $[a,a]=0$ with the weaker condition $[a,b] = -[b,a]$ for all $a,b\in \g$. This is equivalent to the original definition if the characteristic of the field is not 2. However, in characteristic 2, these two conditions are not equivalent.
+> 
 
 <u><b>e.g.</b></u>  
 - If $M$ is a [[Manifolds, Atlases and Smooth Structures#^6ef2ef|smooth manifold]], $\mathfrak{X}(M)$ is a Lie algebra.

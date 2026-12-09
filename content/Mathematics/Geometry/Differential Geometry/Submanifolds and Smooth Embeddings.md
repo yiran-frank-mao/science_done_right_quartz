@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 > [!definition] Smooth Embedding
 > A smooth map $F\colon M \to N$ is a *smooth embedding* if $F$ is both a topological embedding and an immersion.  ^9d6e60

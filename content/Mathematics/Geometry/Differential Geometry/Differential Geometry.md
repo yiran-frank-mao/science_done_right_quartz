@@ -1,11 +1,11 @@
 ---
 created: 2023-11-04
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 ## Introduction
 Differential Geometry is a fascinating field of mathematics that studies the geometry of smooth shapes and spaces, known as smooth manifolds. It combines techniques from differential calculus, integral calculus, linear algebra, and multilinear algebra to explore these structures.
 
-<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/smooth_maps_between_smooth_manifolds.svg" alt="differential_geometry" style="width:32%;"/>
+<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/smooth_maps_between_smooth_manifolds.svg" alt="differential_geometry" style="width:36%;"/>
 
 ## Contents
 
@@ -31,6 +31,7 @@ Differential Geometry is a fascinating field of mathematics that studies the geo
 [[de Rham Cohomology]]
 [[Tensor Fields]]
 [[Connections]]
+[[Jet Bundles and Jet Spaces]]
 
 ### Riemannian Geometry
 [[Riemannian Metrics]]

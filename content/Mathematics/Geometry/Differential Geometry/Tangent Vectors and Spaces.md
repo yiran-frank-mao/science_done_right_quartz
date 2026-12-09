@@ -8,7 +8,7 @@ updated: 2026-12-07
 >Fix an $n$-manifold $M$ and a point $\newcommand{\(}{\left(}\newcommand{\)}{\right)}\newcommand{\d}{\mathrm{d}}\renewcommand{\{ }{\left\{ } \renewcommand{\}}{\right\}} \newcommand{\pddf}[2]{\frac{\partial#1}{\partial#2}} p \in M$. A tangent curve based at $p\in M$ is a smooth map $\gamma \colon I \to M$ sending $0 \mapsto p$, where $\newcommand{\R}{\mathbb{R}}I \subseteq \R$ is an open neighbourhood of $0$.
 
 >[!definition] First Order Agreement
->On an $n$-manifold $M$, two tangent curves $\gamma_{1}$ and $\gamma_{2}$ based at $p$ are said to agree to first order if there exists a chart $\varphi$ around $p$ such that $$(\varphi\circ \gamma_{1})^{\prime}(0)=(\varphi\circ \gamma_{2})^{\prime}(0)$$We write $\pi_{p}^{\varphi}$ for the map $\gamma \mapsto (\varphi\circ\gamma)^{\prime}(0)$.
+>On an $n$-manifold $M$, two tangent curves $\gamma_{1}$ and $\gamma_{2}$ based at $p$ are said to *agree to first order* if there exists a chart $\varphi$ around $p$ such that $$(\varphi\circ \gamma_{1})^{\prime}(0)=(\varphi\circ \gamma_{2})^{\prime}(0)$$We write $\pi_{p}^{\varphi}$ for the map $\gamma \mapsto (\varphi\circ\gamma)^{\prime}(0)$.
 
 >[!lemma]
 >If $\gamma_{1}$ and $\gamma_{2}$ satisfy $\pi_{p}^{\varphi}(\gamma_{1})=\pi_{p}^{\varphi}(\gamma_{2})$, that is they agree to first order, then $\gamma_{1}$ and $\gamma_{2}$ agree to first order in any chart around $p$.
@@ -44,7 +44,6 @@ updated: 2026-12-07
 > [!remark]
 > In our definition, we can replace the domain of a derivation with $C^{\infty}(M)$. That is, derivations are local, in the sense that once $f,g\in C^{\infty}(M)$ agree on a neighborhood of $p$, then $\chi(f)=\chi(g)$. 
 > 
-
 
 > [!remark]+ Derivations are directional derivatives
 > The archetypal example of a derivation is the directional derivative of a function along a curve: Given a smooth path $\gamma\colon I\to M$ with $\gamma(0) = x$, we can define $$\chi(f)= \left. \frac{\d}{\d t} (f\circ \gamma) \right|_{t=0}$$ Indeed, all derivations are of this form.
