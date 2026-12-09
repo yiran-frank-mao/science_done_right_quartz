@@ -1,6 +1,6 @@
 ---
 created: 2024-07-19
-updated: 2024-09-21
+updated: 2026-12-08
 ---
 > [!definition] Uniquely Decodable Code
 > A code $\newcommand{\N}{\mathbb{N}}c$ for $X$ is uniquely decodable if no two strings from $\mathcal{A}^+_{X}$ have the same codeword. That is, for all $x,y \in \mathcal{A}^+_{X}$, $$x\neq y \implies c(x)\neq c(y).$$
@@ -10,7 +10,8 @@ updated: 2024-09-21
 > [!proposition]
 > Uniform lossless codes are uniquely decodable; Uniquely decodable codes are lossless.
 
-*Proof*  Let $c$ be a uniform lossless code. Then $c$ is injective. So for all $x,y \in \mathcal{A}_{X}^+$ such that $x \neq y$, there is some $n\in\N$, that the $n$th characters $x_{n} \neq y_{n}$. By injectivity of $c$, $c(x_{n})\neq c(y_{n })$. Since $c$ is uniform, $c(x)\neq c(y)$, $c$ is uniquely decodable.  $\square$
+> [!proof]
+> Let $c$ be a uniform lossless code. Then $c$ is injective. So for all $x,y \in \mathcal{A}_{X}^+$ such that $x \neq y$, there is some $n\in\N$, that the $n$th characters $x_{n} \neq y_{n}$. By injectivity of $c$, $c(x_{n})\neq c(y_{n })$. Since $c$ is uniform, $c(x)\neq c(y)$, $c$ is uniquely decodable.  
 
 > [!definition] Prefix Codeword
 > A codeword $\mathbf{c}\in \{0,1\}^{+}$ is said to be a prefix of another codeword $\mathbf{c}^{\prime} \in \{0,1\}^+$ if there exists a string $\mathbf{ t}\in \{0,1\}^{+}$ such that $\mathbf{c}^{\prime}=\mathbf{c}\mathbf{t}$.
@@ -64,15 +65,5 @@ L(C,X)&=\sum_{i} p_{i} \ell_{i} \\ &< \sum_{i} p_{i} \left(\log_{2}\frac{1}{p_{i
 >[!proposition] 
 > Shannon codes do not necessarily have smallest expected length.
 
-*Proof*  Consider $p_{1}= 0.0001$ and $p_{2}=0.9999$. Notice that $H(X)=0.0013$. Then the Shannon code $C$ has $\ell_{1}=14$ and $\ell_{2}=1$ so the expected length is $1.0013$. However, the code $C^{\prime}=(0,1)$ with $\ell_{1}=1$ and $\ell_{2}=1$ has expected length $1$. $\square$
-
-
-
-
-
-
-
-
-
-
-
+> [!proof]
+> Consider $p_{1}= 0.0001$ and $p_{2}=0.9999$. Notice that $H(X)=0.0013$. Then the Shannon code $C$ has $\ell_{1}=14$ and $\ell_{2}=1$ so the expected length is $1.0013$. However, the code $C^{\prime}=(0,1)$ with $\ell_{1}=1$ and $\ell_{2}=1$ has expected length $1$.

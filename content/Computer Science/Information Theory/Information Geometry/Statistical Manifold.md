@@ -1,6 +1,6 @@
 ---
 created: 2024-08-09
-updated: 2024-10-23
+updated: 2026-12-08
 ---
 ## Statistical Manifold
 
@@ -29,12 +29,14 @@ C(X,Z,Y)&=\langle \nabla_{X}Z-\bar{\nabla}_{X}Z, Y\rangle\\
 >[!proposition]
 >$\nabla^{\alpha}$ is [[Torsion and Curvature#^bec0c5|torsion free]] for any $\alpha\in\R$.
 
-*Proof*  Choose some coordinate chart, then we can derive the coordinate form: $$\begin{aligned} \Gamma_{ij,k}^{\alpha}=\Gamma_{ij,k}^{\mathrm{LC}}-\frac\alpha2C_{ij,k} \\ \Gamma_{ij,k}^{-\alpha} = \Gamma_{ij,k}^{\mathrm{LC}}+\frac\alpha2C_{ij,k}\end{aligned}$$where $\Gamma_{ki,j}=\sum_{l}\Gamma_{ij}^lg_{lk}$. Observe that they don't change if swap indices $i$ and $j$, thus they are torsion free by [[Torsion and Curvature#^50eeae|theorem]]. $\square$
+> [!proof]
+> Choose some coordinate chart, then we can derive the coordinate form: $$\begin{aligned} \Gamma_{ij,k}^{\alpha}=\Gamma_{ij,k}^{\mathrm{LC}}-\frac\alpha2C_{ij,k} \\ \Gamma_{ij,k}^{-\alpha} = \Gamma_{ij,k}^{\mathrm{LC}}+\frac\alpha2C_{ij,k}\end{aligned}$$where $\Gamma_{ki,j}=\sum_{l}\Gamma_{ij}^lg_{lk}$. Observe that they don't change if swap indices $i$ and $j$, thus they are torsion free by [[Torsion and Curvature#^50eeae|theorem]]. 
 
 >[!proposition]
 >For any fixed $\alpha\in \R$, $(\nabla^{\alpha}, \nabla^{-\alpha})$ forms a pair of conjugate connection.
 
-*Proof* $$\begin{aligned}&\langle\nabla^{\alpha}_{X}Y, Z\rangle + \langle y, \nabla^{-\alpha}_{X} Z\rangle\\=& \langle\nabla^{\mathrm{LC}}_{X}Y, Z\rangle +\frac{\alpha}{2} C(X,Y,Z) +\langle \nabla^{\mathrm{LC}}_{X}Z, Y\rangle-\frac{\alpha}{2}C(Y,X,Z)\\=& \langle\nabla^{\mathrm{LC}}_{X}Y, Z\rangle + \langle Y, \nabla^{\mathrm{LC}}_{X}Z\rangle\\=& X\langle Y,Z\rangle \end{aligned}$$The last equation holds since the Levi-Civita connection is self-conjugate. $\square$
+> [!proof]
+> $$\begin{aligned}&\langle\nabla^{\alpha}_{X}Y, Z\rangle + \langle y, \nabla^{-\alpha}_{X} Z\rangle\\=& \langle\nabla^{\mathrm{LC}}_{X}Y, Z\rangle +\frac{\alpha}{2} C(X,Y,Z) +\langle \nabla^{\mathrm{LC}}_{X}Z, Y\rangle-\frac{\alpha}{2}C(Y,X,Z)\\=& \langle\nabla^{\mathrm{LC}}_{X}Y, Z\rangle + \langle Y, \nabla^{\mathrm{LC}}_{X}Z\rangle\\=& X\langle Y,Z\rangle \end{aligned}$$The last equation holds since the Levi-Civita connection is self-conjugate. 
 
 Therefore for any $\alpha\in\R$, $(M,g,\nabla^{\alpha}, \nabla^{-\alpha})$ forms a statistical manifold with totally symmetric cubic tensor $C$ being defined correspondingly.
 

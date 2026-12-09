@@ -1,6 +1,6 @@
 ---
 created: 2024-08-14
-updated: 2024-10-23
+updated: 2026-12-08
 ---
 ## Divergence
 
@@ -61,7 +61,8 @@ B_F(p:q)&=\sum_{i} \left(p_{i}\log p_{i} - q_{i}\log q_{i} \right)- \left\langle
 >[!proposition]
 > Suppose $F\colon \theta(U)\to \R$ is a potential function, where $\theta$ is an affine coordinate. Then the relation between the dual coordinate $\eta$ and coordinate $\theta$ is: $$\eta_{p} = \nabla F(\theta_{p}), \quad \theta_{p} = \nabla F^{*}(\eta_{p}) \quad \text{for all } p\in U$$
 
-*Proof*  In the definition of dual potential, $\langle \theta_{p},\eta_{p}\rangle  - F(\theta_{p})$ achieves supremum when $\nabla F(\theta_{p})=\eta_{p}$. Since Legendre-Fenchel transformation is involutive, we have $\nabla F^{*}(\eta_{p})=\theta_{p}$. $\square$
+> [!proof]
+> In the definition of dual potential, $\langle \theta_{p},\eta_{p}\rangle  - F(\theta_{p})$ achieves supremum when $\nabla F(\theta_{p})=\eta_{p}$. Since Legendre-Fenchel transformation is involutive, we have $\nabla F^{*}(\eta_{p})=\theta_{p}$. 
 
 > [!proposition] Crouzeix Identity
 > The following identity holds, relating Hessians of the potential functions: $$\nabla^{2}F(\theta)\nabla^{2}F^{*}(\eta)=I$$
@@ -69,7 +70,8 @@ B_F(p:q)&=\sum_{i} \left(p_{i}\log p_{i} - q_{i}\log q_{i} \right)- \left\langle
 >[!corollary]
 > On a Bregman manifold, suppose $e_{i}$ and $\tilde{e}_{j}$ are basis vectors for some tangent space under the original and dual coordinates, then $$\langle e_{i} , \tilde{e}_{j} \rangle = \delta_{ij}$$ Furthermore,  $$\tilde{e}_{j} = g^{ik}e_{k}, \quad \langle \tilde{e}_{i}, \tilde{e}_{j}\rangle = g^{ij}$$
 
-*Proof*  Since on a Bregman manifold, $g=\nabla^{2}F$. Thus by Crouzeix identity, we immediately have $\langle e_{i} , \tilde{e}_{j} \rangle = \delta_{ij}$. Now write $\tilde{e}_{j}=c^{k}e_{k}$. Then we have $$\delta_{ij}=\langle e_{i} , \tilde{e}_{j} \rangle = g_{ik}c^{k}$$Thus $c^{k}=g^{jk}$, it follows that $\tilde{e}_{j}=g^{jk}e_{k}$. Therefore, we have $\langle \tilde{e}_{i}, \tilde{e}_{j}\rangle =g^{ik}g_{kl}g^{lj} = g^{ij}$. $\square$
+> [!proof]
+> Since on a Bregman manifold, $g=\nabla^{2}F$. Thus by Crouzeix identity, we immediately have $\langle e_{i} , \tilde{e}_{j} \rangle = \delta_{ij}$. Now write $\tilde{e}_{j}=c^{k}e_{k}$. Then we have $$\delta_{ij}=\langle e_{i} , \tilde{e}_{j} \rangle = g_{ik}c^{k}$$Thus $c^{k}=g^{jk}$, it follows that $\tilde{e}_{j}=g^{jk}e_{k}$. Therefore, we have $\langle \tilde{e}_{i}, \tilde{e}_{j}\rangle =g^{ik}g_{kl}g^{lj} = g^{ij}$. 
 
 > [!proposition]
 > Dual Bregman divergence in the original coordinate is the Bregman divergence of the dual potential in the dual coordinate: $$B_{F^{*}}(\eta_{p}:\eta_{q})=B_{F}(\theta_{q}:\theta_{p})$$

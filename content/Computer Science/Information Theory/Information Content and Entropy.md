@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-06
+updated: 2026-12-08
 created: 2024-01-30
 completed: true
 ---
@@ -62,7 +62,8 @@ The joint uncertainty of $X$ and $Y$ is the uncertainty of $X$ plus the uncertai
 >[!proposition]
 > Relative entropy is jointly convex. That is for any $\lambda \in[0,1]$, we have:$$D_{\mathrm{KL}}\left(\lambda p_{1}+(1-\lambda)p_{2} \| \lambda q_{1}+(1-\lambda)q_{2}\right)\leq \lambda D_{\mathrm{KL}}(p_{1} \| q_{1})+(1-\lambda)D_{\mathrm{KL}}(p_{2} \| q_{2})$$^00c508
 
-*Proof*  It suffices to show that for any $i\in X$, $$\begin{aligned}(\lambda p_1(i)+(1-\lambda) p_{2}(i)) \log \frac{\lambda p_1(i)+(1-\lambda) p_{2}(i)}{\lambda q_1(i)+(1-\lambda) q_{2}(i)} \\ \leq \lambda \left(p_{1}(i)\log \frac{p_{1}(i)}{q_{1}(i)}\right)+(1-\lambda)\left(p_{2}(i)\log \frac{p_{2}(i)}{q_{2}(i)}\right)\end{aligned}$$We can see this by checking convexity of $g\colon [0,1] \times  [0,1] \to \R, (x,y)\mapsto x\log \frac{x}{y}$. The Hessian of $g$ is given by $$\nabla^{2}g=\begin{pmatrix} \frac{1}{x} & -\frac{1}{y} \\ -\frac{1}{y} & \frac{x}{y^{2}} \end{pmatrix}= \frac{1}{y} \begin{pmatrix}\frac{y}{x} & -1 \\ -1 & \frac{x}{y}\end{pmatrix} $$which is positive semidefinite, hence $g$ is convex. $\square$
+> [!proof]
+> It suffices to show that for any $i\in X$, $$\begin{aligned}(\lambda p_1(i)+(1-\lambda) p_{2}(i)) \log \frac{\lambda p_1(i)+(1-\lambda) p_{2}(i)}{\lambda q_1(i)+(1-\lambda) q_{2}(i)} \\ \leq \lambda \left(p_{1}(i)\log \frac{p_{1}(i)}{q_{1}(i)}\right)+(1-\lambda)\left(p_{2}(i)\log \frac{p_{2}(i)}{q_{2}(i)}\right)\end{aligned}$$We can see this by checking convexity of $g\colon [0,1] \times  [0,1] \to \R, (x,y)\mapsto x\log \frac{x}{y}$. The Hessian of $g$ is given by $$\nabla^{2}g=\begin{pmatrix} \frac{1}{x} & -\frac{1}{y} \\ -\frac{1}{y} & \frac{x}{y^{2}} \end{pmatrix}= \frac{1}{y} \begin{pmatrix}\frac{y}{x} & -1 \\ -1 & \frac{x}{y}\end{pmatrix} $$which is positive semidefinite, hence $g$ is convex. 
 
 >[!definition] Mutual Information
 > The mutual information of two random variable $X$ and $Y$ is defined as:$$I(X ; Y) =D_{\mathrm{KL}}(p(X, Y) \| p(X) p(Y)) =\sum_{x \in \mathcal{X}} \sum_{y \in \mathcal{Y}} p(x, y) \log \frac{p(x, y)}{p(x) p(y)}$$

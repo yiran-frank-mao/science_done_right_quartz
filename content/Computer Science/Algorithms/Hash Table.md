@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-06
+updated: 2026-12-08
 completed: true
 created: 2026-06-14
 ---
@@ -72,7 +72,8 @@ A *hash table* is a data structure that allows you to quickly store and retrieve
 > [!theorem]
 > Suppose $n$ is the number of data. Let the number of slots m be $n^2$. The probability that there are any collisions (using a hash function randomly chosen from a set of universal hash functions) is strictly less than $\frac{1}{2}$.
 
-*Proof*  There exist ${n \choose 2}$ pairs of keys (worst case number of collisions). And each collision has probability of $\frac{1}{m}$. Let X be a [[Random Variable and Probability Space#^a0b9ff|random variable]] counting the number of collisions. Then: $$  E[X]= {n \choose 2} \cdot \frac{1}{m} = \frac{1}{2}. $$$\square$
+> [!proof]
+> There exist ${n \choose 2}$ pairs of keys (worst case number of collisions). And each collision has probability of $\frac{1}{m}$. Let X be a [[Random Variable and Probability Space#^a0b9ff|random variable]] counting the number of collisions. Then: $$  E[X]= {n \choose 2} \cdot \frac{1}{m} = \frac{1}{2}. $$
 
 > [!algorithm] Build Bi-Level Hashing
 > Bi-level hashing can be built as follows:
@@ -82,4 +83,4 @@ A *hash table* is a data structure that allows you to quickly store and retrieve
 > 	2. If $\sum_{i=0}^{m-1} m_i > c\cdot n$ for a selected constant $c>0$, then redo the initial step.
 > 	3. Choose a universal hash function $h_2^i ∈ H$ to be the hash function for this inner hash table at position $i$ and insert its elements. 
 > 	4. As long as there are two $k\neq k^\prime$ with $h_2^i (k)=h_2^i (k^\prime)$, pick a different $h_2^i$ and rehash those elements in that inner table according to the new function.
->   
+>

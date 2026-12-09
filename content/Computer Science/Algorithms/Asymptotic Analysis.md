@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-06
+updated: 2026-12-08
 completed:
 created: 2026-03-05
 ---
@@ -43,4 +43,5 @@ created: 2026-03-05
 > [!proposition]
 > $𝑎 (\log 𝑛)^k = 𝑜(𝑛)$ for any positive constants $𝑎 > 0$ and integer $𝑘 > 0$.
 
-*Proof*  We can prove by repeatedly applying the L’Hopital’s rule: $$ \lim_{n \to \infty} \frac{a(\log n)^k}{n}=0 $$ $\square$
+> [!proof]
+> We can prove by repeatedly applying the L’Hopital’s rule: $$ \lim_{n \to \infty} \frac{a(\log n)^k}{n}=0 $$
