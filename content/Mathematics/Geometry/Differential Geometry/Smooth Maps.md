@@ -1,6 +1,6 @@
 ---
 created: 2025-10-19
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 ## Smoothness
 
@@ -42,28 +42,60 @@ updated: 2026-12-06
 > 
 
 > [!definition] Diffeomorphism
-> A map $F\colon M \to N$ between smooth manifolds is a *diffeomorphism* if it is smooth, and has a smooth inverse. 
-> $F$ is a *local diffeomorphism* about $x\in M$ if there is an open neighborhood $U$ of $x$ such that $F|_{U}$ is a diffeomorphism to an open subset of $N$. ^39ce42
+> A map $F\colon M \to N$ between smooth manifolds is a *diffeomorphism* if it is smooth, and has a smooth inverse. ^39ce42
 > 
 
 ## Further Classification of Smooth Maps
 
+### Immersions and Submerions
+
 In calculus and real analysis, a large amount of information of a smooth function is included in its derivative. Similarly, we can classify smooth maps between smooth manifolds through their differentials.
 
 > [!definition] Rank
-> Suppose $F\colon M\to N$ is a smooth map between smooth manifolds, and $x\in M$. The *rank* of $F$ at $x$, denoted $\operatorname{rank}_{x}(F)$, is the rank of the differential $\newcommand{\d}{\mathrm{d}}\d_{x} F \colon T_{x}M \to T_{F(x)}N$. If $\operatorname{rank}_{x}(F)$ is constant for all $x\in M$, we say that $F$ has *constant rank*.
+> Suppose $F\colon M\to N$ is a [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^4fb5f6|smooth map]] between smooth manifolds, and $x\in M$. The *rank* of $F$ at $x$, denoted $\operatorname{rank}_{x}(F)$, is the rank of the differential $\newcommand{\d}{\mathrm{d}}\d_{x} F \colon T_{x}M \to T_{F(x)}N$. If $\operatorname{rank}_{x}(F)$ is constant for all $x\in M$, we say that $F$ has *constant rank*.
 
 > [!definition] Immersion & Submersion
 > A smooth map $F\colon M\to N$ is an *immersion* if $\d_{x} F$ is [[Mathematics/Set Theory/Relations and Functions#^042daf|injective]] for all $x\in M$, and a *submersion* if $\d_{x} F$ is [[Mathematics/Set Theory/Relations and Functions#^042daf|surjective]] for all $x\in M$. Equivalently, $F$ is an immersion if it is full rank and $\dim M\leq \dim N$, and a submersion if it is full rank and $\dim M\geq \dim N$. ^9d6e60
 
-> [!proposition]
+> [!proposition] Constant Rank Theorem
 > If $F\colon M\to N$ has rank $k$ at $x\in M$, then there exist an open neighborhood $U$ of $x$ such  that $F|_{U}$ has rank at least $k$ for all $y\in U$.
+> 
+
+> [!proof]
+> In local coordinates near $p\in M$ and $F(p)\in N$, the differential $\d_{p}F$ has a $k\times k$ submatrix (i.e., minor) with nonzero determinant. By continuity of the determinant, we can find an open neighborhood $U$ of $p$ such that the same submatrix has nonzero determinant for all $q\in U$. Thus $\d_{q}F$ has rank at least $k$ for all $q\in U$.
 > 
 
 <u><b>e.g.</b></u>  
 - Canonical projections $\pi\colon M\times N\to M$ are submersions;
 - A smooth curve $\gamma\colon I\to M$ is an immersion if and only if it has no stationary points, i.e., $\gamma'(t)\neq 0$ for all $t\in I$;
-- Projection map 
-- Composition of immersions is an immersion, and composition of submersions is a submersion.
- 
+- The canonical bundle projection $\pi\colon TM\to M$ is a submersion;
+- Composition of immersions is an immersion, and composition of submersions is a submersion;
+- Suppose $F\colon M\to N$ is a smooth map, then its graph $x\mapsto (x, F(x))$ is an immersion $M\mapsto M\times N$;
+- A composition of submersions is a submersion, and a composition of immersions is an immersion;
+- Consider the parametrization of $S^{2}$ using spherical coordinates $F\colon S^{2}\to \R^{3}$ given by $F(\theta,\phi)=(\sin(\phi)\cos(\theta),\sin(\phi)\sin(\theta),\cos(\phi))$. Then at some $(\theta,\phi)$, we have $$ \d_{(\theta,\phi)} F=
+\begin{pmatrix}
+-\sin(\phi)\sin(\theta) & \cos(\phi)\cos(\theta) \\
+\sin(\phi)\cos(\theta) & \cos(\phi)\sin(\theta) \\
+0 & -\sin(\phi)
+\end{pmatrix}. $$This has full rank 2 whenever $ϕ \neq k\pi$ for all $k\in\mathbb{Z}$.
+
+### Local Diffeomorphisms
+
+> [!definition] Local Diffeomorphism
+> $F$ is a *local diffeomorphism* about $x\in M$ if there is an open neighborhood $U$ of $x$ such that $F|_{U}$ is a diffeomorphism to an open subset of $N$. 
+> 
+
+> [!remark]
+> We have shown that an open subset $U\subset M$ is itself a manifold. Also, in this case, we must have $\dim M=\dim N$!
+> 
+
+<u><b>e.g.</b></u>  Every composition or finite product of local diffeomorphisms is a local diffeomorphism.
+
+> [!theorem] Inverse Function Theorem
+> A smooth map $F\colon M\to N$ is a local diffeomorphism at $p\in M$ if and only if $\d_{p}F\colon T_{p}M\to T_{F(p)}N$ is invertible.
+
+> [!proof]
+> One direction is obvious: if $F$ is a local diffeomorphism, then $\d_{p}F$ must be invertible.
+> 
+
 

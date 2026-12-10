@@ -1,6 +1,7 @@
 ---
 created: 2026-07-21
-updated: 2026-12-06
+updated: 2026-12-09
+completed: true
 ---
 ## Subspaces
 

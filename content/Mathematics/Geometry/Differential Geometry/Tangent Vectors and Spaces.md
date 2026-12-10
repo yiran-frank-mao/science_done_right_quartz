@@ -69,16 +69,23 @@ updated: 2026-12-08
 > It suffices to show that the differential of a local chart $\varphi$ is a linear isomorphism between $T_{x}M$ and $\R^{n}$. We have $$\d_{x}\varphi\colon T_{x}M\to \R^{n},[\gamma]\mapsto (\varphi\circ \gamma)^{\prime}(0)$$The map $\d_{x}\varphi$ is a bijection since the derivative of a diffeomorphism is an invertible linear map.  
 
 > [!proposition] Standard Basis of Tangent Space
-> Now suppose the chart $\varphi=(x^{1},x^{2},\dots x^{n})$ around $p\in M$ is given. Then one can define an ordered basis for $T_{p}M$ as derivations: $$\{\frac{\partial}{\partial x^{1}},\frac{\partial}{\partial x^{2}},\dots,\frac{\partial}{\partial x^{n}}\}$$ where each partial derivative operator (at $p$) is defined as $$\pddf{f}{x^{i}}(p):= \left. \pddf{(f\circ \varphi^{-1})}{x^{i}} \right|_{\varphi(p)}.$$
+> Now suppose the chart $\varphi=(x^{1},x^{2},\dots x^{n})$ around $p\in M$ is given. Then one can define an ordered basis for $T_{p}M$ as derivations: $$\left\{\frac{\partial}{\partial x^{1}},\frac{\partial}{\partial x^{2}},\dots,\frac{\partial}{\partial x^{n}}\right\}$$ where each partial derivative operator (at $p$) is defined as $$\pddf{f}{x^{i}}(p):= \left. \pddf{(f\circ \varphi^{-1})}{x^{i}} \right|_{\varphi(p)}.$$
 
 > [!proof]
 > Since we know the tangent space has dimension $n$, it suffices to check the linear independence of the above vectors. Suppose $\sum_{i=1}^{n}a_{i}\pddf{}{x^{i}}=0$. That is, for every smooth function $f$, we have $$\sum_{i=1}^{n}a_{i}\pddf{f}{x^{i}}(p)=\left. \sum_{i=1}^{n}a_{i}\pddf{(f\circ \varphi^{-1})}{x^{i}}\right|_{\varphi(p)} =  0.$$We can choose $f$ so that $f\circ\varphi^{-1}$ is the coordinate function $x^{j}$, and we get $$\sum_{i=1}^{n}a_{i}\delta_{i}^{j}=a_{j}=0.$$ Thus $a_{j}=0$ for all $j$, and the vectors are linearly independent.
 > 
 
+> [!remark]
+> This means that picking a coordinate chart around a point also gives a basis 
+> 
+
+<u><b>e.g.</b></u>
+- Suppose $V$ is a finite dimensional real vector space. Then $T_{x}V\cong V$ naturally for all $x\in V$. To see this, observe that we can define a map $\varphi_{x}\colon V\to T_{x}V$ by $y\mapsto \frac{\d }{\d t}\bigg|_{t=0} (x+ty)$
+
 ## The Differential of a Smooth Function
 
 > [!definition] Differential
-> The *differential* of a smooth map $F\colon M\to N$ between two manifolds at $x\in M$, written $\d_{x}F\colon T_{x}M\to T_{F(x)}N$, is defined as
+> The *differential* of a smooth map $F\colon M\to N$ between two manifolds at $x\in M$, written $\d_{x}F\colon T_{x}M\to T_{F(x)}N$ (or $T_{x}F$), is defined as
 > 1. For the tangent curve definition, $\d_{x}F([\gamma])=[F\circ \gamma]$.
 > 2. For the chart definition, $\d_{x}F([\varphi,u])=[\psi, \d_{x}(\psi\circ F\circ \varphi^{-1})]$.
 > 3. For the derivation definition, $\d_{x}F(v)(f)=v(f\circ F)$.
@@ -104,7 +111,7 @@ We shall check that the above is well-defined, and all three definitions are equ
 
 > [!proposition] Smooth Structure on Tangent Bundle
 > Given a smooth $n$-manifold $M$, with an atlas $\mathcal{A}=\{\varphi_{\alpha}\colon U_{\alpha}\to V_{\alpha}\subset \R^{n} \}$. Then $TM$ has a canonical topology and smooth structure of dimension $2n$ with its atlas given by 
-> $$\tilde{\mathcal{A}}=\{\tilde{\varphi}_{\alpha}=\d \varphi_{\alpha}\colon TU_{\alpha}\to TV_{\alpha},(x,v)\mapsto (\varphi_{\alpha}(x),\d_{x}\varphi_{\alpha}(v))\}.$$
+> $$\tilde{\mathcal{A}}=\{\d \varphi_{\alpha}\colon TU_{\alpha}\to TV_{\alpha},(x,v)\mapsto (\varphi_{\alpha}(x),\d_{x}\varphi_{\alpha}(v))\}.$$
 >
 
 > [!proof]
