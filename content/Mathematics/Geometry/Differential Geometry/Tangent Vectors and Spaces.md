@@ -80,7 +80,7 @@ updated: 2026-12-08
 > 
 
 <u><b>e.g.</b></u>
-- Suppose $V$ is a finite dimensional real vector space. Then $T_{x}V\cong V$ naturally for all $x\in V$. To see this, observe that we can define a map $\varphi_{x}\colon V\to T_{x}V$ by $y\mapsto \frac{\d }{\d t}\bigg|_{t=0} (x+ty)$
+- Suppose $V$ is a finite dimensional real vector space with its [[Manifolds, Atlases and Smooth Structures#^aaa88b|standard smooth structure]]. Then $T_{x}V\cong V$ naturally for all $x\in V$. To see this, observe that we can define a map $\varphi_{x}\colon V\to T_{x}V$ by $y\mapsto \frac{\d }{\d t}\bigg|_{t=0} (x+ty)$
 
 ## The Differential of a Smooth Function
 
