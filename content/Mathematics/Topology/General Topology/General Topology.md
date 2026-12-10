@@ -44,7 +44,7 @@ The fundamental concepts in point-set topology are **continuity**, **compactness
 [[Uniform Spaces]]
 
 ## More ...
-- [Problem Sheet on Analysis](https://maths-people.anu.edu.au/~john/Assets/Analysis%201%20Problems.pdf)
+[Problem Sheet on Analysis](https://maths-people.anu.edu.au/~john/Assets/Analysis%201%20Problems.pdf)
 
 ## Acknowledgement
 This part is mainly based on the ANU course [MATH2320](https://programsandcourses.anu.edu.au/2024/course/MATH2320) in 2024 and lecture notes from Warwick course [MA260](https://warwick.ac.uk/fac/sci/maths/currentstudents/ughandbook/year2/ma260/).

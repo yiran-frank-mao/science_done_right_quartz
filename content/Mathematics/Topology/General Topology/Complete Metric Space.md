@@ -49,13 +49,18 @@ Let $(X,d)$ be a [[Metric Spaces#^concept-e26011bc6f0a|metric space]]. A sequenc
 ## Contraction Mapping Theorem
 
 >[!definition] Fixed Point
-Let $(X,d)$ be a metric space and $f \colon X →X$ a map. A point $x ∈X$ is called a fixed point of $f$ if $f(x)=x$.
+> Let $(X,d)$ be a metric space and $f \colon X \to X$ a map. A point $x \in X$ is called a *fixed point* of $f$ if $f(x)=x$.
 
 >[!definition] Contraction
-Let $(X,d)$ be a metric space and $f \colon X →X$ a map. $f$ is called a contraction if there exists $q ∈ (0, 1)$ such that $$d(f(x),f(y))\leq qd(x,y),\quad\forall x,y\in X$$where $q$ is called the contraction rate of $f$.
+> Let $(X,d)$ be a metric space and $f \colon X \to X$ a map. $f$ is called a *contraction* if there exists $q ∈ (0, 1)$ such that $$d(f(x),f(y))\leq qd(x,y),\quad\forall x,y\in X$$where $q$ is called the *contraction rate* of $f$.
 
 >[!theorem] Contraction Mapping Theorem
-> Let $(X,d)$ be a complete metric space. If $f \colon X → X$ is a contraction, then it has a unique fixed point.
+> Let $(X,d)$ be a nonempty complete metric space. If $f \colon X \to X$ is a contraction, then it has a unique fixed point.
+> 
+
+> [!proof]
+> Uniqueness is immediate: if $x$ and $y$ are both fixed points of $f$, the contraction property implies $d(x,y)=d(f(x),f(y))\leq q d(x,y)$, which is possible only if $d(x,y)=0$, i.e., $x=y$. To show existence, we define a sequence $(x_{n})_{n=1}^{\infty}$ recursively by first picking some $x_{0}\in X$, and then let $x_{n+1}:=f(x_{n})$. Note that for any $n>0$, we have $d(x_{n+1}, x_{n})=d(f(x_{n}), f(x_{n-1}))\leq qd(x_{n},x_{n-1})$, which implies by induction that $$d(x_{n+1}, x_{n})\leq q^{n}d(x_{1},x_{0}).$$Now for any $m>n>N$, we have $$\begin{aligned}d(x_{m},x_{n})&\leq d(x_{m},x_{m-1})+d(x_{m-1},x_{m-2})+\cdots+d(x_{n+1},x_{n})\\&\leq (q^{m-1}+q^{m-2}+\cdots+q^{n})d(x_{1},x_{0})\\&\leq q^{m-1} \frac{1-q^{m-n}}{1-q}d(x_{1},x_{0})\\&\leq \frac{q^{N}}{1-q}d(x_{1},x_{0}).\end{aligned}$$So we can make $d(x_{m},x_{n})$ arbitrarily small by taking $N$ sufficiently large. Therefore, $(x_{n})$ is a Cauchy sequence, and hence convergent to some point $x\in X$. By continuity of $f$, we have $$f(x)=f(\lim_{n\to\infty} x_n)=\lim_{n\to\infty} f(x_n)=\lim_{n\to\infty} x_{n+1}=x,$$which shows that $x$ is a fixed point of $f$.
+> 
 
 ## Quotient of Complete Metric Spaces
 

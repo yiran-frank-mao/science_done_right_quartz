@@ -7,7 +7,7 @@ Topology is the branch of mathematics that studies the properties of shapes and 
 [[General Topology]]
 [[Differential Geometry#Geometry of Manifolds|Differential Topology]]
 [[Algebraic Topology]]
-### Low-Dimensional Topology ^2fc8e9
-[[Knot Theory]]
+### Low-Dimensional Topology
 [[Morse Theory]]
+[[Knot Theory]]
 [[Topological Quantum Field Theory]]

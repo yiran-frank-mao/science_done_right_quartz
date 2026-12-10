@@ -48,13 +48,17 @@ Every Lie group $G$ has a canonical Lie algebra $\newcommand{\g}{\mathfrak{g}}\g
 > $$  X(g) := \d_{e}\ell_g (v).  $$  
 > The resulting vector field $X$ is called a *left-invariant vector field*.
 
+> [!remark]
+> Note that this construction indeed gives a smooth vector field because for 
+> 
+
 <u><b>e.g.</b></u>
 - Let Lie group $G=\C\setminus\{0\}$, with the group operation of [[Complex Numbers#^a81924|complex number multiplication]]. Fix some $v\in T_{1}G=\R^{2}$, the left-invariant vector field $V$ is given by $$V(z) = \d_{1}\ell_{z} (v) = z v.$$
 
 > [!proposition]
-> The left-invariant vector fields on a Lie group form a Lie algebra. That is, suppose $X$ and $Y$ are smooth left-invariant vector fields on $G$, then $[X,Y]$ is also left-invariant.
+> The left-invariant vector fields on a Lie group $G$ form a Lie algebra. That is, suppose $X$ and $Y$ are smooth left-invariant vector fields on $G$, then $[X,Y]$ is also left-invariant.
 
-*Proof*  It suffices to check $$\D\ell_g|_{e}$$
+*Proof*  Suppose $X|_{g}=\d\ell_{g}(v)$, $Y|_{g}=\d\ell_{g}(w)$ are left invariant vector fields for $v,w\in T_{e}G$. Then for any $f\in C^{\infty}(G)$, $$[X,Y]|_{g}f=[\d\ell_{g}(v), \d\ell_{g}(w)] f=\d\ell_{g}(v)(\d\ell_{g}(w)f)-\d\ell_{g}(w)(\d\ell_{g}(w)f)$$
 
 > [!theorem] 
 > The set of all left-invariant vector fields on a Lie group $G$ is isomorphic to the tangent space at the identity element $e$ of $G$, via evaluation at $e$. In other words, every tangent vector $v\in T_{e}G$ extends uniquely to a left-invariant vector field.

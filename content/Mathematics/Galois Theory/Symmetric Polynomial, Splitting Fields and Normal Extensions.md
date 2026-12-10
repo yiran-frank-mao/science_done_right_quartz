@@ -31,7 +31,7 @@ Maybe the proof is not very clear, but the following example shows all the steps
 
 <u><b>e.g.</b></u>  Let $g(x_{1},x_{2},x_{3},x_{4}):=x_{1}x_{2}^{2}+x_{1}x_{3}^{2}+x_{1}x_{4}^{2}+x_{2}x_{1}^{2}+x_{2}x_{3}^{2}+x_{2}x_{4}^{2}+x_{3}x_{1}^{2}+x_{3}x_{2}^{2}+x_{3}x_{4}^{2}+x_{4}x_{1}^{2}+x_{4}x_{2}^{2}+x_{4}x_{3}^{2}$, then $\bar{g}(x_{1},x_{2},x_{3})=g(x_{1},x_{2},x_{3},0)=x_{1}x_{2}^{2}+x_{1}x_{3}^{2}+x_{2}x_{1}^{2}+x_{2}x_{3}^{2}+x_{3}x_{1}^{2}+x_{3}x_{2}^{2}$, which can be expressed as $h(e^{3}_{1},e^{3}_{2},e^{3}_{3})=e^{3}_{1}e^{3}_{2}-3e^{3}_{3}$, where $e^{3}_{1}=x_1+x_2+x_3$, $e^{3}_{2}=x_1 x_2+x_1 x_3+x_2 x_3$, and $e^{3}_{3}=x_1 x_2 x_3$. Then we have $$g(x_1,x_2,x_3,x_4)-h(e^{4}_{1},e^{4}_{2},e^{4}_{3})=k(x_1,x_2,x_3,x_4)e^{4}_4.$$Note that $g$ has degree $3$, so $k=0$, thus $g(x_{1},x_{2},x_{3},x_{4})=h(e^{4}_{1},e^{4}_{2},e^{4}_{3})=e^{4}_{1}e^{4}_{2}-3e^{4}_{3}$, we are done.
 
-> [!lemma] General Vieta's Formulas
+> [!lemma] Vieta's Formulas
 > Suppose $u_{1},\cdots, u_{n}\in R$, we abbreviate $e_{i}(u_{1},u_{2},\cdots,u_{n})\in R$ with $e_{i}$. Then 
 > $$ (x-u_{1})(x-u_{2})\cdots(x-u_{n}) = x^{n}-e_{1}x^{n-1}+e_{2}x^{n-2}+\cdots+ (-1)^{n} e_{n} $$
 > as polynomials in $R[x]$.
