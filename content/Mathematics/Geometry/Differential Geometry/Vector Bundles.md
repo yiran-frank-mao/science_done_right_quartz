@@ -8,7 +8,7 @@ updated: 2026-12-06
 >- a [[Continuous Maps on Topological Spaces#^33ee5a|continuous]] [[Relations and Functions#^042daf|surjection]] $\pi \colon E \to X$, called the bundle projection;
 >- for every $x\in X$, the fiber $\pi^{-1}(\{x\})$ yields a finite-dimensional real [[Mathematics/Linear Algebra/Vector Spaces#^f4b63e|vector space]],
 >
-> such that $\pi$ is *locally trivialisable*. That is, for every point $p\in X$, there is an [[Closure, Interior and Boundary#^eda962|open neighbourhood]] $U\subseteq X$ of $p$, a [[Number Systems#^b4eff7|natural number]] $k$, and a [[Isometries and Homeomorphisms#^85034b|homeomorphism]] $\newcommand{\R}{\mathbb{R}}\Phi \colon \pi^{-1}(U) \to U \times \R^{k}$ that for all $x\in U$, $\Phi\bigg|_{\pi^{-1}(\{x\})}$ is a linear isomorphism onto $\{x\}\times \R^{k}$.
+> such that $\pi$ is *locally trivialisable*. That is, for every point $p\in X$, there is an [[Closure, Interior and Boundary#^eda962|open neighbourhood]] $U\subseteq X$ of $p$, a [[Number Systems#^b4eff7|natural number]] $k$, and a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^85034b|homeomorphism]] $\newcommand{\R}{\mathbb{R}}\Phi \colon \pi^{-1}(U) \to U \times \R^{k}$ that for all $x\in U$, $\Phi\bigg|_{\pi^{-1}(\{x\})}$ is a linear isomorphism onto $\{x\}\times \R^{k}$.
 > In other words, the following diagram commutes: 
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/vector_bundle.svg" style="width:40%;"/>
 > ^9cb683

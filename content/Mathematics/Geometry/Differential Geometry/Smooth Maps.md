@@ -93,9 +93,7 @@ In calculus and real analysis, a large amount of information of a smooth functio
 
 > [!theorem] Inverse Function Theorem
 > A smooth map $F\colon M\to N$ is a local diffeomorphism at $p\in M$ if and only if $\d_{p}F\colon T_{p}M\to T_{F(p)}N$ is invertible.
-> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/inverse_function_theorem.svg" alt="sphere" style="width:54%;">
-
-^01294b
+> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/inverse_function_theorem.svg" alt="sphere" style="width:54%;"> ^01294b
 
 > [!proof]
 > One direction is obvious: if $F$ is a local diffeomorphism, then $\d_{p}F$ must be invertible. Conversely, let $(U,\varphi)$ be a chart around $p$ and $(V,\psi)$ be a chart around $F(p)$ with $F(U)\subset V$. Since $\d_{p}\varphi$ and $\d_{F(p)}\psi$ are isomorphisms, the differential $\d_{\varphi(p)}(\psi\circ F\circ \varphi^{-1})$ is invertible. By the [[Inverse Function Theorem#^d575f6|classical inverse function theorem]], there exists an open neighborhood $W$ of $\varphi(p)$ such that $\psi\circ F\circ \varphi^{-1}|_{W}$ is a diffeomorphism onto its image. Then $F|_{\varphi^{-1}(W)}$ is a diffeomorphism onto its image, so $F$ is a local diffeomorphism at $p$.

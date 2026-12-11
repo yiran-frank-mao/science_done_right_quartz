@@ -2,6 +2,8 @@
 created: 2024-05-22
 updated: 2026-12-06
 ---
+## Continuous Maps
+
 >[!definition] Continuous Function
 > Let $(X,\tau_{X})$ and $(Y,\tau_Y)$ be [[Topological Spaces#^concept-39ce12df888c|topological spaces]] and $f \colon X \to Y$ a function. $f$ is called *continuous* if for every open set $V$ in $Y$, $f^{−1}(V)$ is open in $X$. 
 >$f$ is called *continuous at $x \in X$* if, for any [[Closure, Interior and Boundary#^eda962|open neighborhood]] $V$ of $f(x)$ in $Y$, the set $f^{−1}(V)$ is a (not necessarily open) [[Closure, Interior and Boundary#^eda962| neighborhood]] of $x$ in $X$. ^33ee5a
@@ -30,3 +32,19 @@ updated: 2026-12-06
 > [!definition] Open and Closed Map
 > A map $f\colon X\to Y$ is *open* if for every open set $U\subset X$, $f(U)$ is open in $Y$. Similarly, it is *closed* if for every closed set $C\subset X$, $f(C)$ is closed in $Y$. ^cd295d
 
+## Homeomorphisms and Embeddings
+
+>[!definition] Homeomorphism
+> Suppose $X$ and $Y$ are [[Topological Spaces#^concept-39ce12df888c|topological spaces]]. If $f \colon X \to Y$ is a [[Relations and Functions#^042daf|bijection]] and both $f$ and $f^{-1}$ are continuous we say that $f$ is a *homeomorphism* and that $X$ and $Y$ are *homeomorphic*. ^85034b
+>
+
+<u><b>e.g.</b></u>
+- $[0,1]$ and $(0,1)$ are not homeomorphic because $[0,1]$ is compact but $(0,1)$ is not.
+- $\R$ and $\R^{2}$ are not homeomorphic. Otherwise, if $f \colon \R → \R^{2}$ is a homeomorphism, then it also gives a homeomorphism from $R \setminus \{0\} → \R^{2} \setminus \{f (0)\}$. This is impossible, because $\R \setminus \{0\}$ is not connected while $\R^{2} \setminus \{f (0)\}$ is connected.
+ 
+
+>[!proposition]
+> If $f$ is a homeomorphism then $U$ is open in $X$ if and only if $f(U)$ is open in $Y$.
+> 
+
+*Proof*  $U$ is open in $X$ implies that $f(U)$ is open in $Y$ as $f^{-1}$ is continuous; $V$ is open in $Y$ implies that $f^{-1}(V)$ is open in $X$ as $f$ is continuous.

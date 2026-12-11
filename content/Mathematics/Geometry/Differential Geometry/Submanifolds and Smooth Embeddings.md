@@ -11,16 +11,31 @@ updated: 2026-12-09
 > - F is closed;
 > - $F$ is proper;
 > - $M$ is compact.
-> 
-
-
 
 ## Submanifolds
 
 There are two notions of submanifolds that we will encounter consistently in our lives. One is called an *embedded submanifold*, and the other is called an *immersed submanifold*. We will see that the first one is more restrictive.
 
 > [!definition] Embedded Submanifold
-> Suppose $M$ is a smooth manifold with or without boundary. An *embedded (or regular) submanifold* of $M$ is a subset $S \subset M$ that is a manifold (without boundary) in the subspace topology, endowed with a smooth structure with respect to which the inclusion map $S\hookrightarrow M$ is a [[Mathematics/Geometry/Differential Geometry/Submanifolds and Smooth Embeddings#^9d6e60|smooth embedding]]. ^632f7d
+> Suppose $M$ is a [[Mathematics/Geometry/Differential Geometry/Manifolds, Atlases and Smooth Structures#^6ef2ef|smooth manifold with or without boundary]]. An *embedded (or regular) submanifold* of $M$ is a subset $S \subset M$ that is a [[Manifolds, Atlases and Smooth Structures#^3407e4|manifold (without boundary)]] in the [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|subspace topology]], endowed with a smooth structure with respect to which the inclusion map $S\hookrightarrow M$ is a [[Mathematics/Geometry/Differential Geometry/Submanifolds and Smooth Embeddings#^9d6e60|smooth embedding]]. ^632f7d
+
+So to be an embedded submanifold, it has to be a subset first. This is actually too restrictive. But fortunately, they are the same as an arbitrary smooth emebedding through the following propostion:
+
+> [!proposition]
+> Let $F\colon M\hookrightarrow N$ be a smooth embedding. Then the image $F(M)\subset N$ is a topological manifold, and there exists a unique smooth structure on $F(M)$ such that $F\colon M\to F(M)$ is a diffeomorphism. In particular, $F(M)$ is an embedded submanifold of $N$.
+> 
+
+The fact that $F$ is a topological embedding means $F$ restricts to a homeomorphism $\tilde{F}\colon M\to F(M)$
+
+There is clearly a unique smooth structure on S for
+
+whish F : M →S is a diffeomorphism, namely consisting of charts
+
+(F(U), φ ◦F−1) where (U, φ) is a chart on M. The inclusion is now
+
+a smooth immersion since it is the composition ι = F ◦F−1 of a
+
+diffeomorphism and a smooth immersion.
 
 > [!lemma] Open Submanifold Lemma
 > An open subset of a manifold is an embedded submanifold of the same dimension.

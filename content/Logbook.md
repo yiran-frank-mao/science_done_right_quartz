@@ -443,7 +443,7 @@ Updates: [[Constructions on Categories]].
 - New page: [[Spin]].
 
 ## 30 May 2024
-- Updates: [[Convex Sets]], [[Connectedness and Paths]], [[Compactness of Metric Space]], [[Isometries and Homeomorphisms]], [[Preorder, Partial Order and Posets]], [[Morphisms]].
+- Updates: [[Convex Sets]], [[Connectedness and Paths]], [[Compactness of Metric Space]], [[Topologies of Metric Spaces]], [[Preorder, Partial Order and Posets]], [[Morphisms]].
 
 ## 29 May 2024
 - New pages: [[Multiple View Geometry]]

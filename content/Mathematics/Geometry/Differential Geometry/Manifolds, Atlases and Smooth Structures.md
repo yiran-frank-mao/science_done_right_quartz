@@ -65,7 +65,7 @@ Now we see some examples of manifolds and constructions of new manifolds from ol
 Note that [[Manifolds, Atlases and Smooth Structures#^concept-ce681672e441|local Euclideanness]] only requires existence of neighbourhoods that look like $\R^{n}$, and on a manifold, there might be different collections of homeomorphisms that makes it locally Euclidean. So we introduce:
 
 >[!definition] Chart and Atlas
-> A *chart* or *coordinate* for a manifold $M$ at some point $p\in M$ is a [[Isometries and Homeomorphisms#^85034b|homeomorphism]] $\varphi\colon U \to V$ where $U$ is an open neighbourhood of $p$ and $V$ is open in $\R^{n}$. We usually write it as a tuple $(U,\varphi)$.
+> A *chart* or *coordinate* for a manifold $M$ at some point $p\in M$ is a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^85034b|homeomorphism]] $\varphi\colon U \to V$ where $U$ is an open neighbourhood of $p$ and $V$ is open in $\R^{n}$. We usually write it as a tuple $(U,\varphi)$.
 > A collection of charts $\mathcal{A}=\{\varphi_{\alpha}\colon U_{\alpha}\to V_{\alpha}|\alpha\in I\}$ is called an *atlas* for $M$ if $\cup_{\alpha\in I}U_{\alpha}=M$. ^441ce2
 
 <b><u>e.g.</u></b>
@@ -113,7 +113,7 @@ A manifold can have many different atlases, this is against our spirit of geomet
 - If $M_{1}, \cdots, M_{k}$ are smooth manifolds, then their product $M_{1} \times \cdots \times M_{k}$ is a smooth manifold with the product smooth structure. This is because transition maps of the product of charts are the product of the transition maps of the charts, and the product of smooth maps is smooth. Thus the torus $T^{2}=S^{1}\times S^{1}$ is a smooth 2-manifold;
 - Suppose $V$ is a finite dimensional real vector space. Then any norm on $V$ induces a topology. Since all norms on a finite dimensional vector space are equivalent, the topology is independent of the choice of norm. It is clear that any choice of a basis $\{e_{1},\dots,e_{n}\}$ of $V$ gives a homeomorphism $\varphi\colon V\to \R^{n}$ defined by $\varphi(\sum_{i=1}^{n}x_{i}e_{i})=(x_{1},\dots,x_{n})$. If we choose another basis $\{f_{1},\dots,f_{n}\}$, then the transition map is given by a linear transformation, which is smooth. Thus we can define a smooth structure on $V$ by taking the maximal atlas of choices of basis. This is the *standard smooth structure* on $V$. ^aaa88b
 
-Dimension 4 is particularly special and exotic in the theory of smooth manifolds, there are smooth 4-manifolds which are [[Isometries and Homeomorphisms#^85034b|homeomorphic]] but not [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^39ce42|diffeomorphic]]. We have the following theorem:
+Dimension 4 is particularly special and exotic in the theory of smooth manifolds, there are smooth 4-manifolds which are [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^85034b|homeomorphic]] but not [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^39ce42|diffeomorphic]]. We have the following theorem:
 
 > [!theorem]
 > $\R^{n}$ for all $n\neq 4$ has a unique smooth structure up to [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^39ce42|diffeomorphism]]. $\R^{4}$ has uncountably many smooth structures.

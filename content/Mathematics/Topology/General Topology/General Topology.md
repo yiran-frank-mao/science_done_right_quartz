@@ -24,11 +24,11 @@ The fundamental concepts in point-set topology are **continuity**, **compactness
 [[Continuity on Metric Spaces]]
 [[Convergence of Functions]]
 [[Totally Bounbdedness]]
+[[Topologies of Metric Spaces]]
 
 ### Topological Spaces
 [[Topological Spaces]]
 [[Continuous Maps on Topological Spaces]]
-[[Isometries and Homeomorphisms]]
 [[Closure, Interior and Boundary]]
 [[Separation and Hausdorff Spaces]]
 [[Constructions on Topological Spaces]]
