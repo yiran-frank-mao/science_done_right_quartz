@@ -48,3 +48,6 @@ updated: 2026-12-06
 > 
 
 *Proof*  $U$ is open in $X$ implies that $f(U)$ is open in $Y$ as $f^{-1}$ is continuous; $V$ is open in $Y$ implies that $f^{-1}(V)$ is open in $X$ as $f$ is continuous.
+
+> [!definition] Topological Embedding
+> A continuous map $f\colon X\to Y$ is a *topological embedding* if it is [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^85034b|homeomorphism]] onto its image. ^concept-c0351b82f3b0

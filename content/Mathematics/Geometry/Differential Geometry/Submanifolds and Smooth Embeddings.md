@@ -3,7 +3,7 @@ created: 2026-12-06
 updated: 2026-12-09
 ---
 > [!definition] Smooth Embedding
-> A smooth map $F\colon M \to N$ is a *smooth embedding* if $F$ is both a topological embedding and an immersion.  ^9d6e60
+> A smooth map $F\colon M \to N$ is a *smooth embedding* if $F$ is both a topological embedding and an immersion. ^concept-3bd6e63d9727
 
 > [!remark]
 > Recall that if a continuous injection is open (or closed), then it is a topological embedding. Thus, any of the following imply that an injective smooth immersion $F \colon M \to N$ is a smooth embedding^[Here, we used [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^concept-ba358a4796cc|closed map lemma]], [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-72a02e644c4a|proper closed map lemma]], and the fact that manifolds are compactly generated because they are locally compact (See [[Compactness of Topological Space#^4e7720|example]]) ]: 
@@ -22,20 +22,11 @@ There are two notions of submanifolds that we will encounter consistently in our
 So to be an embedded submanifold, it has to be a subset first. This is actually too restrictive. But fortunately, they are the same as an arbitrary smooth emebedding through the following propostion:
 
 > [!proposition]
-> Let $F\colon M\hookrightarrow N$ be a smooth embedding. Then the image $F(M)\subset N$ is a topological manifold, and there exists a unique smooth structure on $F(M)$ such that $F\colon M\to F(M)$ is a diffeomorphism. In particular, $F(M)$ is an embedded submanifold of $N$.
+> Let $F\colon M\hookrightarrow N$ be a [[Mathematics/Geometry/Differential Geometry/Submanifolds and Smooth Embeddings#^concept-3bd6e63d9727|smooth embedding]]. Then the image $F(M)\subset N$ is a topological manifold, and there exists a unique smooth structure on $F(M)$ such that $F\colon M\to F(M)$ is a diffeomorphism. In particular, $F(M)$ is an [[Mathematics/Geometry/Differential Geometry/Submanifolds and Smooth Embeddings#^632f7d|embedded submanifold]] of $N$.
 > 
 
-The fact that $F$ is a topological embedding means $F$ restricts to a homeomorphism $\tilde{F}\colon M\to F(M)$
-
-There is clearly a unique smooth structure on S for
-
-whish F : M →S is a diffeomorphism, namely consisting of charts
-
-(F(U), φ ◦F−1) where (U, φ) is a chart on M. The inclusion is now
-
-a smooth immersion since it is the composition ι = F ◦F−1 of a
-
-diffeomorphism and a smooth immersion.
+> [!proof]
+> The fact that $F$ is a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^concept-c0351b82f3b0|topological embedding]] means $F$ restricts to a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^85034b|homeomorphism]] $\tilde{F}\colon M\to F(M)$, so $F(M)$ is also a topological manifold. There is clearly a unique smooth structure on $F(M)$ for which $F \colon M \to F(M)$ is a diffeomorphism, namely, consisting of charts $(F(U), \varphi\circ F^{−1})$ where $(U, \varphi)$ is a chart on $M$ (i.e., we push the smooth structure on $M$ to a smooth structure on $F(M)$ along $F$). The inclusion is now a smooth immersion since it is the composition $\iota = F \circ \tilde{F}^{−1}$ of a diffeomorphism and a smooth immersion.
 
 > [!lemma] Open Submanifold Lemma
 > An open subset of a manifold is an embedded submanifold of the same dimension.
