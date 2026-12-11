@@ -8,8 +8,7 @@
 > If we do not specify $k$, it is infinitely times differentiable (smooth) by default. General definitions of diffeomorphism and local diffeomorphism are given [[Smooth Maps#^39ce42|here]].
 
 > [!theorem] Classical Inverse Function Theorem
-> If $f$ is a continuously differentiable function from an open subset $A$ of $\R^{n}$ into $\R^{n}$, and the the Jacobian matrix of $f$ at $a$, denoted $J_{f}(a)$, is invertible, then there exist open neighborhoods $U\subset A$ of $a$ and $V$ of $b=f(a)$ such that $f(U)=V$ and $f\colon U\to V$ has a continuously differentiable inverse.
-> 
+> If $f$ is a continuously differentiable function from an open subset $A$ of $\R^{n}$ into $\R^{n}$, and the the Jacobian matrix of $f$ at $a$, denoted $J_{f}(a)$, is invertible, then there exist open neighborhoods $U\subset A$ of $a$ and $V$ of $b=f(a)$ such that $f(U)=V$ and $f\colon U\to V$ has a continuously differentiable inverse. ^d575f6
 
 Without loss of generality, we can assume $a=0\in A$.
 

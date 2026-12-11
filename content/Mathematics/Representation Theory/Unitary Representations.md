@@ -3,14 +3,15 @@ created: 2026-12-02
 updated: 2026-12-04
 ---
 > [!definition] Unitary Representation
-> A *unitary representation* of a [[Mathematics/Group Theory/Groups, Order and Subgroups#^6e0960|group]] $G$ on a (complex) Hilbert space $\newcommand{\H}{\mathcal{H}}\H$ is a group homomorphism $\rho\colon G \to U(\H)$, where $U(\H)$ denotes the group of unitary operators on $\H$. ^concept-a4eb5576f3a4
+> A *unitary representation* of a [[Mathematics/Group Theory/Groups, Order and Subgroups#^6e0960|group]] $G$ on a [[Mathematics/Functional Analysis/Hilbert Spaces#^concept-309eb44da4da|(complex) Hilbert space]] $\newcommand{\H}{\mathcal{H}}\H$ is a [[Mathematics/Group Theory/Homomorphisms, Normal Subgroup & Conjugation#^concept-99cd09958525|group homomorphism]] $\rho\colon G \to U(\H)$, where $U(\H)$ denotes the group of unitary operators on $\H$. ^concept-a4eb5576f3a4
+> 
 
 <u><b>e.g.</b></u>  Every group has at least the following two unitary representations:
 - The *trivial representation* $\rho\colon G \to U(\H)$, defined by $\rho(g) = \operatorname{id}$ for all $g \in G$;
 - The *regular representation* $\rho\colon G \to U(\ell^2(G))$, defined by $\rho(g)(f)(h) = f(g^{-1}h)$ for all $f \in \ell^2(G)$ and $h \in G$.
 
 > [!definition] Positive Definite Function
-> Let $G$ be a group. A function $\varphi\colon G\to \C$ is *positive definite* if the matrix $[\varphi(g_{j}^{-1}g_{i})]_{i,j=1}^n$ is positive semidefinite for any finite set of elements $g_1, g_2, \ldots, g_n \in G$.
+> Let $G$ be a [[Mathematics/Group Theory/Groups, Order and Subgroups#^6e0960|group]]. A function $\varphi\colon G\to \C$ is *positive definite* if the matrix $[\varphi(g_{j}^{-1}g_{i})]_{i,j=1}^n$ is positive semidefinite for any finite set of elements $g_1, g_2, \ldots, g_n \in G$.
 > 
 
 <u><b>e.g.</b></u>  Suppose $\rho\colon G \to U(\H)$ is a unitary representation and fix some $\xi\in\H$. Consider the function $\varphi_\xi\colon G \to \C$ defined by $\varphi_\xi(g) = \langle \rho(g)\xi, \xi\rangle$. Then $\varphi_\xi$ is positive definite. To see this, let $g_1, g_2, \ldots, g_n \in G$ and $\lambda_{1}, \lambda_{2}, \ldots, \lambda_{n} \in \C$. Then we have $$\sum_{i,j=1}^{n} \lambda_i \overline{\lambda_j} \varphi_\xi(g_{j}^{-1}g_{i}) = \sum_{i,j=1}^{n} \lambda_i \overline{\lambda_j} \langle \rho(g_{j}^{-1}g_{i})\xi, \xi\rangle = \left\langle \sum_{i=1}^{n}\lambda_{i}\rho_{i}(g_{i}) \xi, \sum_{j=1}^{n}\lambda_{j}\rho(g_{j})\xi \right\rangle =\left\| \sum_{i=1}^{n}\lambda_{i}\rho_{i}(g_{i}) \xi \right\|^{2}\geq 0.$$
@@ -25,8 +26,8 @@ This shows that unitary representations give rise to positive definite functions
 
 > [!proposition] 
 > Let $\varphi\colon G\to \C$ be a positive definite function. Then there exists a cyclic unitary representation $\rho\colon G\to U(\H)$ with a cyclic vector $\xi\in \H$ such that $\varphi(g)=\langle \rho(g)\xi, \xi\rangle$ for all $g\in G$. Moreover, 
-> 1. if $G$ is countable, $\H$ is separable;
-> 2. the cyclic representation is unique up to unique unitary equivalence preserving the distinguished vector.
+> 1. if $G$ is [[Mathematics/Set Theory/Equinumerous and Countability#^79eb6c|countable]], $\H$ is [[Mathematics/Topology/General Topology/Closure, Interior and Boundary#^acb78f|separable]];
+> 2. the cyclic representation is unique up to unique unitary equivalence preserving the distinguished cyclic vector.
 >
 
 > [!proof]
@@ -54,4 +55,7 @@ This shows that unitary representations give rise to positive definite functions
 > [!proof]
 > Assume that $\rho_{\varphi}$ is reducible, $\newcommand{\K}{\mathcal{K}}\rho_{\pi}\K=\K$ for some proper closed subspace $\K\subset\H$. We show that $\varphi$ is not an extreme point of $\operatorname{PD}_{1}(G)$. Denote $P_{\K}$ the orthogonal projection onto $\K$. Then $P_{\K}\rho_{\varphi}(g)=\rho_{\varphi}(g)P_{\K}$ for all $g\in G$. Let $\varphi_{1}(g):=\langle \rho_{\varphi}(g)P_{\K}\xi_{\varphi}, \xi_{\varphi}\rangle$ and $\varphi_{2}(g):=\langle \rho_{\varphi}(g)(\operatorname{id}-P_{\K})\xi_{\varphi},\xi_{\varphi}\rangle$. Then $\varphi_{1}(g)=\langle \rho_{\varphi}(g)P_{\K}\xi_{\varphi},\xi_{\varphi} \rangle=\langle P_{\K}\rho_{\varphi}(g)P_{\K} \xi_{\varphi},\xi_{\varphi}\rangle=\langle \rho_{\varphi}(g)P_{\K}\xi_{\varphi},P_{\K}\xi_{\varphi}\rangle$, and similarly $\varphi_{2}(g):=\langle \rho_{\varphi}(g)(\operatorname{id}-P_{\K})\xi_{\varphi},(\operatorname{id}-P_{\K})\xi_{\varphi}\rangle$, so $\varphi_{1},\varphi_{2}$ are positive definite functions, and $\varphi=\varphi_{1}+\varphi_{2}$. But note that they are not normalized yet, i.e., $\varphi_{1}(e)$ can not be $1$ in general! To address this, let $\alpha=\varphi_{1}(e)$, then automatically $\varphi_{2}(e)=1-\alpha$. If $\alpha=0$ or $\alpha=1$, then either $P_{\K}\xi_{\varphi}=0$ or $(\operatorname{id}-P_{\K})\xi_{\varphi}=0$, which implies that $\xi_{\varphi}\in \K$ or $\xi_{\varphi}\in \K^{\perp}$, contradicting the cyclicity of $\xi_{\varphi}$ (since $\K$ is a proper subspace). Therefore, we must have $0<\alpha<1$. Now we can define normalized positive definite functions by $\tilde{\varphi}_{1}:=\frac{1}{\alpha}\varphi_{1}$ and $\tilde{\varphi}_{2}:=\frac{1}{1-\alpha}\varphi_{2}$. Then we have $$\varphi=\alpha \tilde{\varphi}_{1}+(1-\alpha)\tilde{\varphi}_{2},$$with $0<\alpha<1$, so $\varphi$ is not an extreme point of $\operatorname{PD}_{1}(G)$.
 > 
+
+> [!theorem]
+> Let $G$ be a group and $g,h\in G$ two distinct elements in $G$. There exists an irreducible unitary representation $(\rho,\H)$ of $G$ satisfying $\rho(g)\neq \rho(h)$. In other words, a countable group admits sufficiently many irreducible representations to separate the group elements.
 

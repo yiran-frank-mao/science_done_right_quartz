@@ -52,12 +52,12 @@ updated: 2026-12-09
 In calculus and real analysis, a large amount of information of a smooth function is included in its derivative. Similarly, we can classify smooth maps between smooth manifolds through their differentials.
 
 > [!definition] Rank
-> Suppose $F\colon M\to N$ is a [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^4fb5f6|smooth map]] between smooth manifolds, and $x\in M$. The *rank* of $F$ at $x$, denoted $\operatorname{rank}_{x}(F)$, is the rank of the differential $\newcommand{\d}{\mathrm{d}}\d_{x} F \colon T_{x}M \to T_{F(x)}N$. If $\operatorname{rank}_{x}(F)$ is constant for all $x\in M$, we say that $F$ has *constant rank*.
+> Suppose $F\colon M\to N$ is a [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^4fb5f6|smooth map]] between smooth manifolds, and $x\in M$. The *rank* of $F$ at $x$, denoted $\operatorname{rank}_{x}(F)$, is the rank of the differential $\newcommand{\d}{\mathrm{d}}\d_{x} F \colon T_{x}M \to T_{F(x)}N$. If $\operatorname{rank}_{x}(F)$ is constant for all $x\in M$, we say that $F$ has *constant rank*. ^concept-3bf7c5ca0df4
 
 > [!definition] Immersion & Submersion
 > A smooth map $F\colon M\to N$ is an *immersion* if $\d_{x} F$ is [[Mathematics/Set Theory/Relations and Functions#^042daf|injective]] for all $x\in M$, and a *submersion* if $\d_{x} F$ is [[Mathematics/Set Theory/Relations and Functions#^042daf|surjective]] for all $x\in M$. Equivalently, $F$ is an immersion if it is full rank and $\dim M\leq \dim N$, and a submersion if it is full rank and $\dim M\geq \dim N$. ^9d6e60
 
-> [!proposition] Constant Rank Theorem
+> [!proposition] Local Persistence of Rank
 > If $F\colon M\to N$ has rank $k$ at $x\in M$, then there exist an open neighborhood $U$ of $x$ such  that $F|_{U}$ has rank at least $k$ for all $y\in U$.
 > 
 
@@ -82,7 +82,7 @@ In calculus and real analysis, a large amount of information of a smooth functio
 ### Local Diffeomorphisms
 
 > [!definition] Local Diffeomorphism
-> $F$ is a *local diffeomorphism* about $x\in M$ if there is an open neighborhood $U$ of $x$ such that $F|_{U}$ is a diffeomorphism to an open subset of $N$. ^4980d9
+> $F$ is a *local diffeomorphism about $x\in M$* if there is an open neighborhood $U$ of $x$ such that $F|_{U}$ is a diffeomorphism to an open subset of $N$. $F$ is simply a *local diffeomorphism (everywhere)* if it is a local diffeomorphism about $x$ for all $x\in M$. ^4980d9
 > 
 
 > [!remark]
@@ -93,10 +93,20 @@ In calculus and real analysis, a large amount of information of a smooth functio
 
 > [!theorem] Inverse Function Theorem
 > A smooth map $F\colon M\to N$ is a local diffeomorphism at $p\in M$ if and only if $\d_{p}F\colon T_{p}M\to T_{F(p)}N$ is invertible.
-> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/inverse_function_theorem.svg" alt="sphere" style="width:72%;">
+> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/inverse_function_theorem.svg" alt="sphere" style="width:54%;">
 
 > [!proof]
-> One direction is obvious: if $F$ is a local diffeomorphism, then $\d_{p}F$ must be invertible. Conversely, let $(U,\varphi)$ be a chart around $p$ and $(V,\psi)$ be a chart around $F(p)$ with $F(U)\subset V$. Since $\d_{p}\varphi$ and $\d_{F(p)}\psi$ are isomorphisms, the differential $\d_{\varphi(p)}(\psi\circ F\circ \varphi^{-1})$ is invertible. By the classical inverse function theorem, there exists an open neighborhood $W$ of $\varphi(p)$ such that $\psi\circ F\circ \varphi^{-1}|_{W}$ is a diffeomorphism onto its image. Then $F|_{\varphi^{-1}(W)}$ is a diffeomorphism onto its image, so $F$ is a local diffeomorphism at $p$. $\square$
+> One direction is obvious: if $F$ is a local diffeomorphism, then $\d_{p}F$ must be invertible. Conversely, let $(U,\varphi)$ be a chart around $p$ and $(V,\psi)$ be a chart around $F(p)$ with $F(U)\subset V$. Since $\d_{p}\varphi$ and $\d_{F(p)}\psi$ are isomorphisms, the differential $\d_{\varphi(p)}(\psi\circ F\circ \varphi^{-1})$ is invertible. By the [[Inverse Function Theorem#^d575f6|classical inverse function theorem]], there exists an open neighborhood $W$ of $\varphi(p)$ such that $\psi\circ F\circ \varphi^{-1}|_{W}$ is a diffeomorphism onto its image. Then $F|_{\varphi^{-1}(W)}$ is a diffeomorphism onto its image, so $F$ is a local diffeomorphism at $p$.
 > 
 
+> [!corollary]
+> Suppose $f\colon M\to N$ is smooth. Then $f$ is a local diffeomorphism (every where) if and only if $f$ is both an immersion and a submersion.
+> 
+
+<u><b>e.g.</b></u>  The map $\varepsilon \colon \R \to S^{1}$, $t\mapsto e^{2\pi it}$ is a local diffeomorphism, however it is not a global diffeomorphism because it is not injective. Similarly the quotient $\varepsilon^{n} \colon \R^{n} \to T^{n}$ is a local diffeomorphism because it is a product of local diffeomorphisms.
+
+## Local Behaviour of Smooth Maps
+
+> [!theorem] Constant Rank Theorem
+> Let $F\colon M\to N$ be a smooth map between smooth manifolds of dimensions $m$ and $n$, respectively. Suppose $F$ has constant rank $k$ in an open neighborhood of $p\in M$. Then there exist smooth charts $(U,\varphi)$ centered at $p$ and $(V,\psi)$ centered at $F(p)$, with $F(U)\subseteq V$, such that the coordinate representation $\widehat F=\psi\circ F\circ\varphi^{-1}$ takes the form $$\widehat F(x_1,\ldots,x_m) =(x_1,\ldots,x_k,0,\ldots,0).$$
 
