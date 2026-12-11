@@ -110,3 +110,6 @@ In calculus and real analysis, a large amount of information of a smooth functio
 > [!theorem] Constant Rank Theorem
 > Let $F\colon M\to N$ be a smooth map between smooth manifolds of dimensions $m$ and $n$, respectively. Suppose $F$ has constant rank $k$ in an open neighborhood of $p\in M$. Then there exist smooth charts $(U,\varphi)$ centered at $p$ and $(V,\psi)$ centered at $F(p)$, with $F(U)\subseteq V$, such that the coordinate representation $\widehat F=\psi\circ F\circ\varphi^{-1}$ takes the form $$\widehat F(x_1,\ldots,x_m) =(x_1,\ldots,x_k,0,\ldots,0).$$
 
+
+> [! corollary] Local Immersion and Submersion Theorem
+> Suppose $f\colon M\to N$ is an immersion, then locally, 
