@@ -64,7 +64,9 @@ completed: true
 >[!theorem] 
 > A path connected topological space is connected. In general, connected space is not necessarily path-connected. ^709875
 
-*Proof*  If $X$ is not connected, then there exist disjoint nonempty open sets $U$,$V$ in $X$ with $X =U∪V$. Let $x ∈U$ and $y ∈V$. Since $X$ is path-connected, there is a path $f \colon [0,1]→X$ joining $x$ to $y$. By the continuity of $f$, $f^{−1}(U)$ and $f^{−1}(V)$ are disjoint nonempty open sets in $[0,1]$ with $$[0,1]=f^{-1}(X)=f^{-1}(U\cup V)=f^{-1}(U)\cup f^{-1}(V).$$Therefore $[0,1]$ is not connected, which is a contradiction. $\square$
+> [!proof]
+> If $X$ is not connected, then there exist disjoint nonempty open sets $U$,$V$ in $X$ with $X =U∪V$. Let $x ∈U$ and $y ∈V$. Since $X$ is path-connected, there is a path $f \colon [0,1]→X$ joining $x$ to $y$. By the continuity of $f$, $f^{−1}(U)$ and $f^{−1}(V)$ are disjoint nonempty open sets in $[0,1]$ with $$[0,1]=f^{-1}(X)=f^{-1}(U\cup V)=f^{-1}(U)\cup f^{-1}(V).$$Therefore $[0,1]$ is not connected, which is a contradiction.
+> 
 
 <u><b>e.g.</b></u>  
 - Any convex set in a [[Topological Vector Spaces#^dd5802|topological vector space]] in $\R^{n}$ is path connected; 
@@ -77,16 +79,19 @@ completed: true
 > Continuous image of a path-connected space is also path-connected.
 > 
 
-*Proof*  This is clear because of the following diagram:
-<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/continuous_image_of_path_connected_space.svg" style="width:45%;"/>
-$\square$
+> [!proof]
+> This is clear because of the following diagram: 
+> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/continuous_image_of_path_connected_space.svg" style="width:45%;"/>
+> 
 
 > [!proposition]
 > If $U$ is an open set in $\R^{n}$, then $U$ is [[Connectedness and Paths#^946cc4|connected]] if and only if $U$ is [[Connectedness and Paths#^630354|path connected]]. ^a850f2
 
-*Proof*  It suffices to show that if $U$ is nonempty connected, then it is path connected. Fix some $x\in U$, we define $V:=\{y\in U: \text{there is a path joining }x \text{ and } y\}$. Clearly $V\neq \emptyset$ because $x\in V$. By the [[Connectedness and Paths#^7a08b9|proposition]], it is enough to show that $V$ is both open and closed in $U$, which implies that $V=U$, hence $U$ is path connected. For any $y\in V$, since $U$ is open, there is a open ball $B_{r}(y)$ contained in $U$. Let $\gamma\colon [0,1]\to U$ be the path from $x$ to $y$. Note that for all $z\in B_{r}(y)$, we can define a path $\gamma_{z}\colon [0,1]\to U$ from $x$ to $z$ by $$\gamma_{z}(t)=\begin{cases} \gamma(2t),\quad& t\in[0,1/2],\\ (2t-1)z+(2-2t)y,\quad& t\in[1/2,1], \end{cases}$$connecting $x$ and $z$, so $z\in V$, which shows that $V$ is open in $U$.
-<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/connectedness_in_R%5En.svg" alt="connectedness_in_R^n" style="width:35%;"/>
-Now we show that $V$ is closed in $U$. Let $\{y_{n}\}\subset V$ be a sequence converging to $y\in U$. As $U$ is open, there is some open ball $B_{\varepsilon}(y)\subset U$, and $y_{n}\in B_{\varepsilon}(y)$ for all sufficiently large $n$. Similarly by concatenation of paths, we can define a path joining $x$ to $y_{n}$ and then to $y$, hence $y\in V$. This shows that $V$ is closed in $U$. Therefore, $U$ is path connected. $\square$
+> [!proof]
+> It suffices to show that if $U$ is nonempty connected, then it is path connected. Fix some $x\in U$, we define $V:=\{y\in U: \text{there is a path joining }x \text{ and } y\}$. Clearly $V\neq \emptyset$ because $x\in V$. By the [[Connectedness and Paths#^7a08b9|proposition]], it is enough to show that $V$ is both open and closed in $U$, which implies that $V=U$, hence $U$ is path connected. For any $y\in V$, since $U$ is open, there is a open ball $B_{r}(y)$ contained in $U$. Let $\gamma\colon [0,1]\to U$ be the path from $x$ to $y$. Note that for all $z\in B_{r}(y)$, we can define a path $\gamma_{z}\colon [0,1]\to U$ from $x$ to $z$ by $$\gamma_{z}(t)=\begin{cases} \gamma(2t),\quad& t\in[0,1/2],\\ (2t-1)z+(2-2t)y,\quad& t\in[1/2,1], \end{cases}$$connecting $x$ and $z$, so $z\in V$, which shows that $V$ is open in $U$.
+> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/connectedness_in_R%5En.svg" alt="connectedness_in_R^n" style="width:35%;"/>
+> Now we show that $V$ is closed in $U$. Let $\{y_{n}\}\subset V$ be a sequence converging to $y\in U$. As $U$ is open, there is some open ball $B_{\varepsilon}(y)\subset U$, and $y_{n}\in B_{\varepsilon}(y)$ for all sufficiently large $n$. Similarly by concatenation of paths, we can define a path joining $x$ to $y_{n}$ and then to $y$, hence $y\in V$. This shows that $V$ is closed in $U$. Therefore, $U$ is path connected.
+> 
 
 > [!proposition]
 > The following holds:
@@ -95,8 +100,10 @@ Now we show that $V$ is closed in $U$. Let $\{y_{n}\}\subset V$ be a sequence co
 > 3. Any product of (path) connected spaces is (path) connected.
 >   ^a6707d
 
-*Proof*  (1) is immediate from [[Connectedness and Paths#^affaf2|the theorem]]; For (2), path connectedness is clear, and we will only prove that it is connectedness here. Suppose $\{A_{i}\}_{i\in I}$ is a family of connected subspaces of $X$ with a point $a\in \cap_{i\in I} A_{i}$. Suppose $U\sqcup V$ separates $\cup_{i\in I}A_{i}$, without loss of generality, we assume that $a\in U$, then $A_{i}\subset U$ for all $i\in I$, which implies that $\cup_{i\in I}A_{i}\subset U$, and $V=\emptyset$. 
-For (3), path connectedness is clear by [[Constructions on Topological Spaces#^f133c4|the universal property]], and we will only prove connectedness. We will first show that the product of two thus any finite connected spaces is connected, and then extend the result to the infinite case. In fact, fix some $x_{0}\in X$, we have $$X\times Y=\bigcup_{y\in Y} (X\times \{y\} \cup \{x_{0}\}\times Y ),$$so by (2), $X\times Y$ is connected if both $X$ and $Y$ are connected. 
+> [!proof]
+> (1) is immediate from [[Connectedness and Paths#^affaf2|the theorem]]; For (2), path connectedness is clear, and we will only prove that it is connectedness here. Suppose $\{A_{i}\}_{i\in I}$ is a family of connected subspaces of $X$ with a point $a\in \cap_{i\in I} A_{i}$. Suppose $U\sqcup V$ separates $\cup_{i\in I}A_{i}$, without loss of generality, we assume that $a\in U$, then $A_{i}\subset U$ for all $i\in I$, which implies that $\cup_{i\in I}A_{i}\subset U$, and $V=\emptyset$. 
+> For (3), path connectedness is clear by [[Constructions on Topological Spaces#^f133c4|the universal property]], and we will only prove connectedness. We will first show that the product of two thus any finite connected spaces is connected, and then extend the result to the infinite case. In fact, fix some $x_{0}\in X$, we have $$X\times Y=\bigcup_{y\in Y} (X\times \{y\} \cup \{x_{0}\}\times Y ),$$so by (2), $X\times Y$ is connected if both $X$ and $Y$ are connected. 
+> 
 
 ## Components
 
@@ -110,13 +117,17 @@ For (3), path connectedness is clear by [[Constructions on Topological Spaces#^f
 > 3. Each path component is contained in a single component and each component is a disjoint union of path components.
 >  
 
-*Proof*  By [[Connectedness and Paths#^a6707d|(2) of the proposition]], we know that whenever (path) components $U$ and $V$ share a point, then $U ∪V$ is also (path) connected, so by maximality, the components must be disjoint; Additionally, the components cover $X$ because every singleton is connected. (2) is obvious. (3) is because each component is a topological space and hence partitioned into path components.  $\square$
+> [!proof]
+> By [[Connectedness and Paths#^a6707d|(2) of the proposition]], we know that whenever (path) components $U$ and $V$ share a point, then $U ∪V$ is also (path) connected, so by maximality, the components must be disjoint; Additionally, the components cover $X$ because every singleton is connected. (2) is obvious. (3) is because each component is a topological space and hence partitioned into path components.
+> 
 
 > [!proposition]
 > Components of a topological space are always closed.
 > 
 
- *Proof*  This is a direct consequence of [[Connectedness and Paths#^a3fdd1|the lemma]], because the [[Closure, Interior and Boundary#^cf4e59|closure]] of a component is also connected, so the maximality implies that the component itself has to be closed. $\square$
+> [!proof]
+> This is a direct consequence of [[Connectedness and Paths#^a3fdd1|the lemma]], because the [[Closure, Interior and Boundary#^cf4e59|closure]] of a component is also connected, so the maximality implies that the component itself has to be closed.
+> 
 
 > [!remark]+
 > Note that in general components need not be open. For example, the components of $\Q$ (with the subspace topology from $\R$) are singleton sets, which are not open.
