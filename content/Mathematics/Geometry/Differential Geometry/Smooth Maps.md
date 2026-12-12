@@ -128,3 +128,5 @@ An immediate result of the constant rank theorem is the following:
 > Suppose $F\colon M\to N$ is an immersion at $p\in M$, then locally, there exists charts such that its coordinate representation reads $$\widehat{F}(x_{1},x_{2},\cdots,x_{m})=(x_{1},\cdots,x_{m},0,\cdots, 0).$$
 > If $F$ is a submersion at $p$, then locally, there exists charts such that its coordinate representation reads $$\widehat{F}(x_{1},x_{2},\cdots,x_{m})=(x_{1},\cdots,x_{n}).$$
 > More generally, every constant-rank smooth map locally factors as a submersion followed by a smooth embedding.
+
+^concept-cf11797a0d9b

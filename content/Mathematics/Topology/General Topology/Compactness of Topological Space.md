@@ -95,7 +95,9 @@ There is a slightly weaker notion of compactness called Lindelöf spaces, which 
 > [!lemma]
 > Every [[Compactness of Topological Space#^da2511|compact]] space is limit point compact.
 
-*Proof*  Suppose $X$ is compact, and $A\subset X$ is infinite, and has no limit points. Then for each $x\in A$, there exists an open neighborhood $U_x$ of $x$ such that $U_{x}\cap A=\{x\}$, and for each $x\in X\setminus A$, there exists an open neighborhood $U_x$ of $x$ such that $U_{x}\cap A=\emptyset$. Then $\{U_{x}\}_{x\in X}$ is an open cover of $X$, but it does not have a finite subcover because every $U_{x}$ for $x\in A$ is needed to cover $A$. This contradicts the compactness of $X$. $\square$
+> [!proof]
+> Suppose $X$ is compact, and $A\subset X$ is infinite, and has no limit points. Then for each $x\in A$, there exists an open neighborhood $U_x$ of $x$ such that $U_{x}\cap A=\{x\}$, and for each $x\in X\setminus A$, there exists an open neighborhood $U_x$ of $x$ such that $U_{x}\cap A=\emptyset$. Then $\{U_{x}\}_{x\in X}$ is an open cover of $X$, but it does not have a finite subcover because every $U_{x}$ for $x\in A$ is needed to cover $A$. This contradicts the compactness of $X$.
+> 
 
 >[!definition] Sequential Compactness
 >Let $X$ be a topological space and $A\subset X$. We say that $A$ is *sequentially compact* if every sequence in $A$ has a subsequence converges to a point in $A$. ^concept-61051ddd6c98
@@ -104,7 +106,9 @@ There is a slightly weaker notion of compactness called Lindelöf spaces, which 
 > Suppose $X$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-c564d7124948|limit point compact]], [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-b7c77a3b39fa|first-countable]] and [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]], then $X$ is sequentially compact.
 > 
 
-*Proof*  Suppose $(x_{n})_{n=1}^{\infty}$ is a sequence in $X$. If $(x_{n})_{n=1}^{\infty}$ is eventually constant, then it converges to the constant value. Otherwise, it is an infinite set in $X$, and it has a limit point $x\in X$. Since $X$ is first-countable, we can pick a nested countable neighborhood basis at $x$, say, $N_{1}\supset N_{2} \supset \cdots$. Then we can define a convergent subsequence $(x_{{k_{n}}})_{n=1}^{\infty}$ recursively as follows: pick $x_{k_{1}}$ as the point in $N_{1}\cap (x_{n})_{n=1}^{\infty} \setminus \{x\}$; assume all $\{x_{k_{1}},\dots,x_{k_{n}}\}$ have been chosen, then by the [[Separation and Hausdorff Spaces#^98cd3e|super Hausdorff lemma]], there exists an open neighbourhood $W_{n}$ of $x$ not intersecting $\{x_{1},\dots,x_{k_{n}}\}$. As $N_{1}\supset N_{2} \supset \cdots$ is a neighborhood basis, $N_{m_{n}}\subset W_{n}$ for some $m_{n}$, then we pick $x_{k_{n+1}}$ as the point in $N_{m_{n}}\cap (x_{n})_{n=1}^{\infty} \setminus \{x\}$. Then by our construction, we have $x_{k_{n}}\to x$ as $n\to \infty$. $\square$
+> [!proof]
+> Suppose $(x_{n})_{n=1}^{\infty}$ is a sequence in $X$. If $(x_{n})_{n=1}^{\infty}$ is eventually constant, then it converges to the constant value. Otherwise, it is an infinite set in $X$, and it has a limit point $x\in X$. Since $X$ is first-countable, we can pick a nested countable neighborhood basis at $x$, say, $N_{1}\supset N_{2} \supset \cdots$. Then we can define a convergent subsequence $(x_{{k_{n}}})_{n=1}^{\infty}$ recursively as follows: pick $x_{k_{1}}$ as the point in $N_{1}\cap (x_{n})_{n=1}^{\infty} \setminus \{x\}$; assume all $\{x_{k_{1}},\dots,x_{k_{n}}\}$ have been chosen, then by the [[Separation and Hausdorff Spaces#^98cd3e|super Hausdorff lemma]], there exists an open neighbourhood $W_{n}$ of $x$ not intersecting $\{x_{1},\dots,x_{k_{n}}\}$. As $N_{1}\supset N_{2} \supset \cdots$ is a neighborhood basis, $N_{m_{n}}\subset W_{n}$ for some $m_{n}$, then we pick $x_{k_{n+1}}$ as the point in $N_{m_{n}}\cap (x_{n})_{n=1}^{\infty} \setminus \{x\}$. Then by our construction, we have $x_{k_{n}}\to x$ as $n\to \infty$.
+> 
 
 > [!remark]-
 > Here, we utilized Hausdorffness to construct a subsequence (i.e., we need to ensure that the subindex $k_{n+1}>k_{n}$ for all $n$), and first-countability to ensure the subsequence converges.
@@ -165,10 +169,7 @@ So every locally compact Hausdorff space has a basis of precompact open sets. It
 Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every compact $K$. For the sake of contradiction, assume $A$ is not closed in $X$ and $x$ is a limit point of $A$ that is not in $A$. Consider a compact neighbourhood $K$ of $x$, then $K\cap A$ is closed in $K$, say $K\cap A=C\cap K$ for some closed set $C\subset X$. Then $K^{\circ}\setminus C=K^{\circ} \setminus (K\cap A)$ is some open neighborhood containing $x$, but not any point in $a$, contradicting the fact that $x$ is a limit point. ^4e7720
 
 > [!lemma] Proper Closed Map Lemma
-> If $f \colon X \to Y$ is a [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|proper map]] and $Y$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|compactly generated]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]], then $f$ is a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^cd295d|closed map]].
-> 
-
-^concept-72a02e644c4a
+> If $f \colon X \to Y$ is a [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|proper map]] and $Y$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|compactly generated]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]], then $f$ is a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^cd295d|closed map]]. ^concept-72a02e644c4a
 
 > [!proof]
 > For any closed set $C\subset X$, if $K ⊂Y$ is compact, then $C\cap f^{-1}(K)$ is compact, so $f (C \cap f^{−1}(K)) = f (C) \cap K$ is compact and therefore closed in $K$ (because $Y$ is Hausdorff). Since this holds for every compact $K$, we conclude $f(C)$ is closed by compact generation of $Y$.
