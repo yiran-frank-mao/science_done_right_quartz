@@ -22,7 +22,6 @@ tags:
 - Zariski Topology on $\R^{n}$: A set is open if it is $\R^n$, $\emptyset$, or its complement is the set of zeros of a polynomial with real coefficients.
 - A topology is *cofinite* if all open subsets are $T$, $\emptyset$, or the set whose complement is finite.
 - A topology is *cocountable* if all open subsets are $T$, $\emptyset$, or the set whose complement is [[Equinumerous and Countability#^79eb6c|countable]].
- 
 
 > [!definition] Closedness
 > In a [[Mathematics/Topology/General Topology/Topological Spaces#^concept-39ce12df888c|topological space]] $(X, \mathcal{T})$, a set $C$ is called *closed* if $X\setminus C$ is open. i.e. $T\setminus C\in \mathcal{T}$. ^0849a0

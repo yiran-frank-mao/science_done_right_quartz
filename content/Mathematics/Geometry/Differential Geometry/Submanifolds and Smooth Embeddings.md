@@ -7,10 +7,10 @@ updated: 2026-12-09
 
 > [!remark]
 > Recall that if a continuous injection is open (or closed), then it is a topological embedding. Thus, any of the following imply that an injective smooth immersion $F \colon M \to N$ is a smooth embedding^[Here, we used [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^concept-ba358a4796cc|closed map lemma]], [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-72a02e644c4a|proper closed map lemma]], and the fact that manifolds are compactly generated because they are locally compact (See [[Compactness of Topological Space#^4e7720|example]]) ]: 
-> - F is open; 
-> - F is closed;
-> - $F$ is proper;
-> - $M$ is compact.
+> - F is [[Continuous Maps on Topological Spaces#^cd295d|open]]; 
+> - F is [[Continuous Maps on Topological Spaces#^cd295d|closed]];
+> - $F$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|proper]];
+> - $M$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact]].
 
 ## Submanifolds
 
@@ -34,7 +34,7 @@ So to be an embedded submanifold, it has to be a subset first. This is actually 
 - *Figure-eight curve*: The map $\beta \colon (−π, π) \to \R^{2}$ given by $\beta(t) =(\sin(2t), \sin(t))$ is an injective smooth immersion, but not a smooth embedding. The problem is that it’s not a topological embedding! Every neighbourhood $U$ of $\beta(0)$ in the image contains a "cross'' with four arms, while a small interval around $0$ gives only two. Equivalently, $\beta(t_n)\to\beta(0)$ although $t_n\to\pi$ does not converge to $0$, so $\beta^{-1}\colon \beta(-\pi,\pi)\to(-\pi,\pi)$ is not continuous;
   <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/figure_eight_not_embedding.svg" style="width:50%;"/>
 - *Dense curve on the torus*: The quotient $q \colon \R^{2} \to \R^{2}/\Z^{2} T^{2}$ onto the torus is a smooth immersion. Let $\alpha$ be an irrational number and consider the line $\gamma\colon \R\to \R^{2}$ of irrational slope $\gamma(t)=(t,\alpha t)$. Then the composition $q \circ \gamma \colon \R \to T^{2}$ is a smooth, injective immersion. However, it is not a topological embedding (the map is not [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|proper]], and the subspace topology is not homeomorphic to $\R$; in fact the image is dense!);
-  <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/dense_curve_on_the_torus.png" style="width:80%;"/>
+  <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/dense_curve_on_the_torus.png" style="width:85%;"/>
 - If $U \subset M$ is open and $f \colon U \to N$ is a smooth map, then we get a map $\theta \colon U \to M \times N$ given by $\theta(x) = (x, f (x))$. We have seen this is a topological embedding. In fact, it’s also smooth and an immersion: the composition $U \xrightarrow{\theta} M \times N \xrightarrow{\pi} M$ is the identity, so the chain rule implies $\d_{x}\theta$ is injective for all $x\in U$. Hence it’s a smooth embedding and the image (i.e., the graph of $f$) is a smooth submanifold of $M \times N$;
 - The map $\gamma \colon \R \to \R^{2}$ given by $\gamma(t) = (0, t^{3})$ is smooth and a topological embedding, but it is not a smooth embedding because $\gamma'(0) = 0$. However, the map $t \mapsto (t, t^{3})$ is a smooth embedding since its a graph;
 - The sphere $S^{n}$ is embedded in $\R^{n+1}$: It is not hard to show the inclusion $\iota \colon S^{n} \to \R^{n+1}$ is a smooth immersion and hence a smooth embedding.
@@ -58,4 +58,24 @@ So to be an embedded submanifold, it has to be a subset first. This is actually 
 
 > [!remark]
 > We can also see this from the local slice theorem (that's why I put it as a corollary here!). If $S$ is an embedded submanifold of the same dimension as $M$, then for each $p\in S$, there exists a chart $(U,\varphi)$ around $p$ such that $\varphi(U\cap S)=\varphi(U)\cap (\R^{n}\times\{0\}^{0})=\varphi(U)$. Thus $U\cap S=U$, which means that $U\subset S$, and $S$ is open in $M$.
+> 
+
+## Level Sets and Regular Values
+
+> [!definition] Regular, Critical Points and Values
+> Let $F\colon M\to N$ be [[Smooth Maps#^4fb5f6|smooth]]. Then we call
+> - $p\in M$ a *regular point* of $F$ if $\d_{p}F\colon T_{p}M\to T_{F(p)}N$ is surjective; otherwise, it is a *critical point*.
+> - $q\in N$ a *regular value* of $F$ if all points in the preimage $F^{-1}(q)$ are regular points; otherwise, it is a *critical value*.
+> 
+
+> [!theorem] Regular Value Theorem
+> If $q\in N$ is a regular value of $F\colon M\to N$, then the preimage $F^{-1}(q)$ is either empty or an embedded submanifold of $M$ of dimension $\dim M-\dim N$.
+> 
+
+> [!proof]
+> Since $\d_{p}F$ is surjective for all $p\in F^{-1}(q)$, the [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^concept-cf11797a0d9b|local submersion theorem]] says that there are charts $(U,\varphi)$ at $p$ and $(V,\psi)$ at $q$ with $\psi(q)=0$ such that the local coordinate representation of $F$ looks like $$ \widehat{F}(x_{1},\cdots, x_{n},x_{n+1},\cdots, x_{m})=(x_{1},\cdots, x_{n}). $$Thus in these coordinates, $\varphi(U\cap F^{-1}(q))= \{ 0,\cdots,0,\varphi_{n+1}(x),\cdots, \varphi_{m}(x)) \mid x\in U \ \}=\varphi(U)\cap (\{0\}^{n}\times\R^{m-n})$. Therefore, $F^{-1}(q)$ satisfies the $m-n$ local slice condition, and hence is an embedded submanifold of $M$ of dimension $m-n$ by the [[Mathematics/Geometry/Differential Geometry/Submanifolds and Smooth Embeddings#^concept-07283e52294a|local slice theorem]].
+> 
+
+> [!corollary]
+> If $F \colon M \to N$ is a submersion, then every (nonempty) level set $F^{−1}(q)$ is an embedded submanifold of codimension $\dim(N)$.
 > 
