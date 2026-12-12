@@ -7,7 +7,9 @@ Claim that the set of all linear operators together with operation of ordinary m
 > Claim that the set of all linear operators such that determinant is $1$ is a group. Write it as $\mathrm{SL}_n(\mathbb{F})$where $n$ denotes the dimension of the corresponding square matrix. ^e54947
 
 > [!definition] Orthogonal Group
-> The orthogonal group, often denoted $\mathrm{O}_{n}$, is the [[Groups, Order and Subgroups#^6e0960|group]] of all [[Inner Products#^f76c1a|orthogonal transformations]] of $n$-dimensional real space $\R^{n}$ under the operation of composition.
+> The orthogonal group, often denoted $\mathrm{O}_{n}$, is the [[Groups, Order and Subgroups#^6e0960|group]] of all [[Inner Products#^f76c1a|orthogonal transformations]] of $n$-dimensional real space $\R^{n}$ under the operation of composition. That is, $$\mathrm{O}_{n}=\{A\in \text{GL}_{n}(\R)\mid A^{\top}A=I_{n}\}.$$
+
+^880665
 
 >[!definition] Rotation Group
 >The rotation group, often denoted $\mathrm{SO}_{n}$, is the [[Groups, Order and Subgroups#^6e0960|group]] of all rotations about the origin of $n$-dimensional Euclidean space $\R^{n}$ under the operation of composition.  ^2ce0d2

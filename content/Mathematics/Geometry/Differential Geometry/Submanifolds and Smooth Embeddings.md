@@ -34,7 +34,7 @@ So to be an embedded submanifold, it has to be a subset first. This is actually 
 - *Figure-eight curve*: The map $\beta \colon (−π, π) \to \R^{2}$ given by $\beta(t) =(\sin(2t), \sin(t))$ is an injective smooth immersion, but not a smooth embedding. The problem is that it’s not a topological embedding! Every neighbourhood $U$ of $\beta(0)$ in the image contains a "cross'' with four arms, while a small interval around $0$ gives only two. Equivalently, $\beta(t_n)\to\beta(0)$ although $t_n\to\pi$ does not converge to $0$, so $\beta^{-1}\colon \beta(-\pi,\pi)\to(-\pi,\pi)$ is not continuous;
   <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/figure_eight_not_embedding.svg" style="width:50%;"/>
 - *Dense curve on the torus*: The quotient $q \colon \R^{2} \to \R^{2}/\Z^{2} T^{2}$ onto the torus is a smooth immersion. Let $\alpha$ be an irrational number and consider the line $\gamma\colon \R\to \R^{2}$ of irrational slope $\gamma(t)=(t,\alpha t)$. Then the composition $q \circ \gamma \colon \R \to T^{2}$ is a smooth, injective immersion. However, it is not a topological embedding (the map is not [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|proper]], and the subspace topology is not homeomorphic to $\R$; in fact the image is dense!);
-  <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/dense_curve_on_the_torus.png" style="width:85%;"/>
+  <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/dense_curve_on_the_torus.svg" style="width:85%;"/>
 - If $U \subset M$ is open and $f \colon U \to N$ is a smooth map, then we get a map $\theta \colon U \to M \times N$ given by $\theta(x) = (x, f (x))$. We have seen this is a topological embedding. In fact, it’s also smooth and an immersion: the composition $U \xrightarrow{\theta} M \times N \xrightarrow{\pi} M$ is the identity, so the chain rule implies $\d_{x}\theta$ is injective for all $x\in U$. Hence it’s a smooth embedding and the image (i.e., the graph of $f$) is a smooth submanifold of $M \times N$;
 - The map $\gamma \colon \R \to \R^{2}$ given by $\gamma(t) = (0, t^{3})$ is smooth and a topological embedding, but it is not a smooth embedding because $\gamma'(0) = 0$. However, the map $t \mapsto (t, t^{3})$ is a smooth embedding since its a graph;
 - The sphere $S^{n}$ is embedded in $\R^{n+1}$: It is not hard to show the inclusion $\iota \colon S^{n} \to \R^{n+1}$ is a smooth immersion and hence a smooth embedding.
@@ -79,3 +79,24 @@ So to be an embedded submanifold, it has to be a subset first. This is actually 
 > [!corollary]
 > If $F \colon M \to N$ is a submersion, then every (nonempty) level set $F^{−1}(q)$ is an embedded submanifold of codimension $\dim(N)$.
 > 
+
+<u><b>e.g.</b></u>
+- This makes it easy to prove that $S^{n}$ is embedded in $\R^{n+1}$. Actually, $S^{n}$ is a level set of the smooth map $F\colon \R^{n+1}\to \R$ defined by $F(x)=\|x\|^{2}$, and $1$ is a regular value of $F$ since $\d_{x}F=2\begin{pmatrix}x_{1},x_{2},\cdots,x_{n+1}\end{pmatrix}$, which is surjective whenever $x\neq 0$. Hence $S^{n}$ is an embedded submanifold of $\R^{n+1}$ of dimension $n$;
+- Consider the smooth map $f\colon\R^{2}\to\R$ given by $f(x,y)=x^{2}-y^{2}$. The differential is $\d_{(x,y)}f=\begin{pmatrix}2x -2y\end{pmatrix}$, which is surjective except at the origin. Thus $f^{-1}(c)$ is a submanifold provided $c\neq 0$;
+  <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/level_sets_of_x^2-y^2.svg" style="width:75%;"/>
+
+If $S \subset M$ is an embedded submanifold, then the inclusion $\iota \colon S \hookrightarrow M$ is an immersion. Hence $\d_{p}\iota \colon T_{p}S \to T_{p}M$ is an injection for each $p \in S$, which means we can identify the tangent space $T_{p}S$ of the submanifold with its image $\d_{p}\iota(T_{p}S) \leq T_{p} M$ in the ambient tangent space. This subspace has a particularly nice description in the case of the level set of a regular value:
+
+> [!proposition]
+> Suppose $F\colon M\to N$ is a smooth map and $q\in N$ is a regular value. Then for each $p\in S:=F^{-1}(q)$, the tangent space $T_{p}S$ of the embedded submanifold $S\subset M$ is given by $$ T_{p}S=\ker(\d_{p}F). $$
+> 
+
+> [!proof]
+> Note that $S\xrightarrow{\iota}M \xrightarrow{F}N$ is the constant map sending everything to $q$, so $\d_{p}(F\circ \iota)=\d_{p}F\circ\d_{p}\iota=0$. Hence $\d_{p}\iota(T_{p}S)\subseteq \ker(\d_{p}F)$. Since $\dim T_{p}S=\dim M-\dim N$ and $\dim \ker(\d_{p}F)=\dim M-\dim N$, we conclude that $\d_{p}\iota(T_{p}S)=\ker(\d_{p}F)$.
+> 
+
+<u><b>e.g.</b></u>  
+- As we mentioned earlier, the sphere $S^{n}\subset\R^{n+1}$ is a level set of $f(x) = \|x\|^2$. So the tangent space at some $a=(a_{1},\cdots, a_{n+1})\in S^{n}$ is $$\ker(\d_{a}f)=\left\{v\in T_{a}\R^{n+1} \mid \begin{pmatrix}2a_{1},\cdots, 2a_{n}\end{pmatrix} \begin{pmatrix}v_{1} \\ \vdots \\ v_{n}\end{pmatrix} = 0 \right\},$$namely, the set of vectors that are orthogonal to $a$ (in $\R^{n+1}$), which is exactly what we expect for the tangent space of the sphere at $a$. 
+  <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/tangent_space_of_sphere.svg" style="width:38%;"/>
+- Now we show that the [[Linear Groups#^880665|orthogonal group]] $\newcommand{\O}{\mathrm{O}}\O_{n}(\R)$ is an embedded submanifold of $M_{n}(\R)$. Recall that $\O_{n}(\R)=\{X\in M_{n}(\R) \mid X^{\top} X= I_{n}\}$. Define $f\colon M_{n}(\R)\to M_{n}(\R)$, $X\mapsto X^{\top}X$. 
+
