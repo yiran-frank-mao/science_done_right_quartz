@@ -12,7 +12,7 @@ updated: 2026-12-09
 > - $F$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|proper]];
 > - $M$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact]].
 
-## Submanifolds
+## Embedded Submanifolds
 
 There are two notions of submanifolds that we will encounter consistently in our lives. One is called an *embedded submanifold*, and the other is called an *immersed submanifold*. We will see that the first one is more restrictive.
 
