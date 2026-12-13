@@ -187,7 +187,9 @@ Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every com
 > Compact spaces are paracompact.
 > 
 
-*Proof*  A finite open subcover is always a locally finite refinement of any open cover. $\square$
+> [!proof]
+> A finite open subcover is always a locally finite refinement of any open cover.
+> 
 
 > [!definition] Compact Exhaustion
 > A *compact exhaustion* of a topological space $X$ is a sequence of compact subsets $\{K_n\}_{n=1}^{\infty}$ such that $K_n \subseteq K_{n+1}^{\circ}$ for all $n$ and $\bigcup_{n=1}^{\infty} K_n = X$. ^concept-9b8f7c3e0c5e

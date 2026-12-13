@@ -96,8 +96,32 @@ The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. 
 
 ## Regular Space $(T_{3})$
 
+> [!definition] Regular Space
+> A topological space $X$ is *regular* if for any closed set $A\subset X$ and a point $x\in X\setminus A$, there exist disjoint open sets $U,V\subset X$ such that $x\in U$ and $A\subset V$. ^concept-0e3f4
+> 
+
 
 ## Normal Space $(T_{4})$
+
+> [!definition] Normal Space
+> A topological space is *normal* if for any two disjoint closed sets $A,B\subset X$, there exist disjoint open sets $U,V\subset X$ such that $A\subset U$ and $B\subset V$. ^concept-e6c260ed89a6
+> 
+
+> [!proposition]
+> A topological space $X$ is normal if and only if for any open neighbourhood $U$ of a closed set $A$, there exists an open neighbourhood $V$ of $A$ such that $\overline{V}\subset U$.
+> 
+
+> [!proof]
+> Suppose $X$ is normal, and $A\subset X$ is a closed set, $U$ is an open neighbourhood of $A$. Then $X\setminus U$ is also a closed set, by normality, there exist disjoint open sets $V$ and $W$ such that $A\subset V$ and $X\setminus U\subset W$, in particular, $V\subset X\setminus W$. Then $\overline{V}\subset \overline{X\setminus W}=X\setminus W\subset U$.
+> Conversely, suppose $A,B\subset X$ are disjoint closed sets, then $X\setminus B$ is an open neighbourhood of $A$, so there exists an open neighbourhood $U$ of $A$ such that $\overline{U}\subset X\setminus B$, in particular, $U\cap B=\emptyset$. Similarly, there exists an open neighbourhood $V$ of $B$ such that $\overline{V}\subset X\setminus \overline{U}$, then $U$ and $V$ are disjoint open sets containing $A$ and $B$ respectively.
+
+> [!proposition]
+> [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0e2c3a1243de|Paracompact]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]] spaces are [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^concept-e6c260ed89a6|normal]]. In particular, all compact Hausdorff spaces are normal.
+> 
+
+> [!proof]
+> Suppose $X$ is paracompact Hausdorff. We first prove that $X$ is regular. Let $A$ be a closed set, and $\{x_{0}\}$ be a singleton set with $x_{0}\notin A$. For each $a\in A$, by Hausdorffness, we can pick open neighbourhoods $U_{a}$ of $a$ so that $x_{0}\notin \overline{U_{a}}$, then $\{X\setminus A\}\cup\{U_{a}\mid a\in A\}$ covers $X$. Since $X$ is paracompact, this cover has a locally finite refinement, say $\{W_{i}\}_{i\in I}$. We can throw out all the $W_{i}$'s that are contained in $X\setminus A$, and get a locally finite cover of $A$, say $\{W_{i}\}_{i\in J}$. Let $W:=\bigcup_{i\in J} W_{i}$. Note that $\overline{W_{i}}\subset \overline{U_{a}}$ for some $a$ for all $i\in J$, so $x_{0}\notin \overline{W_{i}}$ for all $i\in J$, thus $x_{0}\notin \overline{W}=\bigcup_{i\in J}\overline{W_{i}}$^[By local finiteness, the closure of the union is the union of closure.]. Thus, $W$ is a open neighbourhood of $A$ that is disjoint from the open neighbourhood $X\setminus \overline{W}$ of $x_{0}$, so $X$ is regular. 
+> Now, if $A,B\subset X$ are general disjoint closed sets, we can simply apply the same argument to each point $b\in B$ and the closed set $A$ using regularity.
 
 > [!lemma] Urysohn's Lemma
 > A topological space $X$ is normal if and only if for any two disjoint closed sets $A,B\subset X$, there exists a continuous function $f\colon X\to [0,1]$ such that $f(A)=\{0\}$ and $f(B)=\{1\}$. ^d8e2c
@@ -105,15 +129,9 @@ The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. 
 > [!corollary] Bump Functions
 > Suppose $X$ is a normal Hausdorff space, and $A\subset X$ is closed. Then for any open neighborhood $U$ of $A$, there exists a continuous function $f\colon X\to \R$ such that $f(A)=\{1\}$ and $\supp f \subset U$.
 
-*Proof*
 
-<u><b>e.g.</b></u>  If $0 < r_1 < r_2$, then there exists $H_{r_1, r_2} \in C^{\infty}(\mathbb{R}^n)$ such that  
-> - $H(x) = 1$ for $x \in \overline{B_{r_1}(0)}$,  
-> - $0 < H(x) < 1$ for $x \in B_{r_2}(0) \setminus B_{r_1}(0)$, and  
-> - $H(x) = 0$ for $x \notin B_{r_2}(0)$.
->  
 
-*Proof*  Let $f\colon \R\to \R$ satisfy $$f(t)=\begin{cases}e^{-1/t}, \quad & t>0, \\ 0, \quad & t\leq 0.\end{cases}$$Then the function $H\colon \R^{n} \to \R$ such that $$H(x):=\frac{f(r_{2}-|x|)}{f(r_{2}-|x|)+f(|x|-r_{1})}$$will do the job. $\square$
+
 
 > [!definition] Continuous Partition of Unity
 > Suppose $\mathcal{A} = \{U_{\alpha}\}_{\alpha \in A}$ is an open cover of $X$. A *(continuous) partition of unity* subordinate to the cover $\mathcal{A}$ is a collection of continuous functions $\{\rho_{\alpha}\colon X\to \R\}_{\alpha \in A}$ satisfying:
