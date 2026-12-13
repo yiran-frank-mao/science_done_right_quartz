@@ -35,7 +35,7 @@ The fundamental concepts in point-set topology are **continuity**, **compactness
 [[Connectedness and Paths]]
 [[Compactness of Topological Space]]
 [[The Baire Category Theorem]]
-[[The Mapping Spaces]]
+[[Mapping Spaces]]
 [[Countability Axioms and Nets]]
 [[Topological Groups]]
 [[Topological Vector Spaces]]
