@@ -135,13 +135,10 @@ In summary, the above lemmas tell us immediately that
 > [!definition] Local Compactness
 > A topological space $X$ is *locally compact* if every point $x\in X$ has a compact neighbourhood. ^concept-0adb622702af
 
-<u><b>e.g.</b></u>  Any discrete topology is locally compact.
-
-> [!proposition]
-> Every [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact space]] is locally compact.
-> 
-
-*Proof*  This is clear because the whole space is a compact neighbourhood of every point. $\square$
+<u><b>e.g.</b></u>  
+- Any discrete topology is locally compact, because any singleton is a compact neighbourhood of each point itself.
+- It is clear that any compact space is locally compact, because the whole space is a compact neighbourhood of every point.
+- $\R^{n}$ is locally compact, because any closed ball is a compact neighbourhood of its center.
 
 > [!proposition]
 > For a [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff space]], the followings are equivalent:
@@ -197,4 +194,4 @@ Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every com
 > If $X$ admits a compact exhaustion, then $X$ is paracompact. In particular, any second countable locally compact Hausdorff space is paracompact. ^60e960
 
 ## References and Other Resources
-- [Morphocular, The Concept So Much of Modern Math is Built On](https://www.youtube.com/watch?v=td7Nz9ATyWY)
+[Morphocular, The Concept So Much of Modern Math is Built On](https://www.youtube.com/watch?v=td7Nz9ATyWY)

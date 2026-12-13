@@ -40,8 +40,8 @@ So to be an embedded submanifold, it has to be a subset first. This is actually 
 - The sphere $S^{n}$ is embedded in $\R^{n+1}$: It is not hard to show the inclusion $\iota \colon S^{n} \to \R^{n+1}$ is a smooth immersion and hence a smooth embedding.
 
 > [!theorem] Local Slice Theorem
-> Let $M$ be a smooth $m$–manifold. A subset $S \subset M$ satisfies the *$k$–local slice condition*, where $0\leq k\leq m$, if for each $p \in S$ there is a smooth chart $(U, \varphi)$ around $p$ so that $\varphi(U\cap S)=\varphi(U)\cap (\R^{k}\times\{0\}^{m-k})$.
-> A subset $S \subset M$ is an embedded $k$–dimensional submanifold (with an appropriately chosen smooth structure) if and only if it satisfies the $k$–local slice condition.
+> Let $M$ be a [[Mathematics/Geometry/Differential Geometry/Manifolds, Atlases and Smooth Structures#^6ef2ef|smooth $m$-manifold]]. A subset $S \subset M$ satisfies the *$k$–local slice condition*, where $0\leq k\leq m$, if for each $p \in S$ there is a smooth chart $(U, \varphi)$ around $p$ so that $\varphi(U\cap S)=\varphi(U)\cap (\R^{k}\times\{0\}^{m-k})$.
+> A subset $S \subset M$ is a $k$–dimensional [[Mathematics/Geometry/Differential Geometry/Submanifolds and Smooth Embeddings#^632f7d|embedded submanifold]] (with an appropriately chosen smooth structure) if and only if it satisfies the $k$–local slice condition.
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/local_slice_theorem.svg" style="width:80%;"/>
 > ^concept-07283e52294a
 
