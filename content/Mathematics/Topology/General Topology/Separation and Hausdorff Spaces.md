@@ -38,34 +38,46 @@ The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. 
 >[!proposition] 
 > In Hausdorff spaces, [[Closure, Interior and Boundary#^72dffe|limits]] of sequences are unique if they exist.
 
-*Proof*  Assume a sequence $(x_{n})$ in a Hausdorff space has two distinct limits $x$ and $y$. Then there exist neighborhoods $U$ of $x$ and $V$ of $y$ such that $U ∩V = \emptyset$. However, since $x_{n} → x$ and $x_{n} → y$ , there exists an integer $N$ such that $x_{n} ∈ U$ and $x_{n} ∈V$ for $n≥N$. Thus $U∩V \neq \emptyset$, which is a contradiction. $\square$
+> [!proof]
+> Assume a sequence $(x_{n})$ in a Hausdorff space has two distinct limits $x$ and $y$. Then there exist neighborhoods $U$ of $x$ and $V$ of $y$ such that $U \cap V = \emptyset$. However, since $x_{n} \to x$ and $x_{n} \to y$ , there exists an integer $N$ such that $x_{n} ∈ U$ and $x_{n} ∈V$ for $n≥N$. Thus $U\cap V \neq \emptyset$, which is a contradiction.
+> 
 
 > [!lemma] Super Hausdorff Lemma
 > A [[Mathematics/Topology/General Topology/Topological Spaces#^concept-39ce12df888c|topological space]] $X$ is [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]] if and only if for any disjoint [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact]] sets $K_{1},K_{2}\subset X$, there are disjoint open sets $U_{1},U_{2}\subset X$ such that $K_{1}\subset U_{1}$ and $K_{2}\subset U_{2}$. ^98cd3e
 
-*Proof*  $(\Leftarrow)$ direction is immediate because any singleton is compact. Conversely, suppose $X$ is Hausdorff, we first show that any compact set $K$ and singleton set $\{x\}$ can be separated by disjoint open neighborhoods. For any $y\in K$, we can pick an open neighbourhood $V_{y}$ of $y$ and an open neighborhood $U_{x}$ of $x$ such that $V_{y} \cap U_{y}=\emptyset$. Then $\{Y_{y}\}_{y\in K}$ forms an open cover of $K$, so it has a finite subcover $\{V_{y_{i}}\}_{i=1}^{n}$. Let $U:=\cap_{i=1}^{n} U_{y_{i}}$, then $U$ and $\cup_{i=1}^{n}V_{y_{i}}$ are disjoint open neighborhoods of $x$ and $K$. 
-<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/super_Hausdorff_lemma.svg" style="width:43%;"/>
-Now for any two disjoint compact sets $K_{1}$ and $K_{2}$, for any $x\in K_{1}$, we can find open neighborhoods $U_{x}$ of $x$ and $V_{x}$ of $K_{2}$ such that $U_{x}\cap V_{x}=\emptyset$. Then similar to the previous case, $\{U_{x}\}_{x\in K_{1}}$ forms an open cover of $K_{1}$, so it has a finite subcover $\{U_{x_{i}}\}_{i=1}^{n}$. Let $U:=\cup_{i=1}^{n} U_{x_{i}}$, then $U$ and $\cap_{i=1}^{n}V_{x_{i}}$ are disjoint open neighborhoods of $K_{1}$ and $K_{2}$. $\square$
+> [!proof]
+> $(\Leftarrow)$ direction is immediate because any singleton is compact. Conversely, suppose $X$ is Hausdorff, we first show that any compact set $K$ and singleton set $\{x\}$ can be separated by disjoint open neighborhoods. For any $y\in K$, we can pick an open neighbourhood $V_{y}$ of $y$ and an open neighborhood $U_{x}$ of $x$ such that $V_{y} \cap U_{y}=\emptyset$. Then $\{Y_{y}\}_{y\in K}$ forms an open cover of $K$, so it has a finite subcover $\{V_{y_{i}}\}_{i=1}^{n}$. Let $U:=\cap_{i=1}^{n} U_{y_{i}}$, then $U$ and $\cup_{i=1}^{n}V_{y_{i}}$ are disjoint open neighborhoods of $x$ and $K$. 
+> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/super_Hausdorff_lemma.svg" style="width:43%;"/>
+> Now for any two disjoint compact sets $K_{1}$ and $K_{2}$, for any $x\in K_{1}$, we can find open neighborhoods $U_{x}$ of $x$ and $V_{x}$ of $K_{2}$ such that $U_{x}\cap V_{x}=\emptyset$. Then similar to the previous case, $\{U_{x}\}_{x\in K_{1}}$ forms an open cover of $K_{1}$, so it has a finite subcover $\{U_{x_{i}}\}_{i=1}^{n}$. Let $U:=\cup_{i=1}^{n} U_{x_{i}}$, then $U$ and $\cap_{i=1}^{n}V_{x_{i}}$ are disjoint open neighborhoods of $K_{1}$ and $K_{2}$.
+> 
 
 >[!proposition] 
 > Every finite set in a [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff space]] $X$ is [[Topological Spaces#^0849a0|closed]]. More generally, any [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact]] set in a Hausdorff space is closed. ^dd7357
 
-*Proof*  It suffices to show for any $x\in X$ the set $\{x\}$ is closed. For any $z\in X\setminus \{x\}$, by the Hausdorff property we can find an open set $U_{z}$ containing $z$ but $x \notin U_{z}$. Thus $X \setminus\{x\} = \bigcup_{z∈X\setminus\{x\}} U_{z}$ and hence it is open. Consequently $\{x\}$ is closed. To show this is true for a compact set $K$, note that super Hausdorff lemma shows every $x\in K^{c}$ has an open neighborhood that is disjoint from $K$, so $K^{c}$ is open. $\square$
+> [!proof]
+> It suffices to show for any $x\in X$ the set $\{x\}$ is closed. For any $z\in X\setminus \{x\}$, by the Hausdorff property we can find an open set $U_{z}$ containing $z$ but $x \notin U_{z}$. Thus $X \setminus\{x\} = \bigcup_{z∈X\setminus\{x\}} U_{z}$ and hence it is open. Consequently $\{x\}$ is closed. To show this is true for a compact set $K$, note that super Hausdorff lemma shows every $x\in K^{c}$ has an open neighborhood that is disjoint from $K$, so $K^{c}$ is open.
+> 
 
 > [!corollary]
 > Any [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact]] set $K$ in a [[Metric Spaces#^concept-e26011bc6f0a|metric space]] $X$ is closed and bounded.
 
-*Proof*  Any metric space is Hausdorff, so $K$ is closed. Without loss of generality, we can assume that $K$ is nonempty, so we can fix some $x\in K$. Note that the open balls $\{B_{r}(x)\}_{r\in \mathbb{N}}$ forms an open cover of $X$ (thus an open cover of $K$), so it has a finite subcover $\{B_{r_{i}}(x)\}_{i=1}^{n}$. Let $R=\max\{r_{i}\mid i=1,\dots,n\}$, then $K\subset B_{R}(x)$, so $K$ is bounded. $\square$ 
+> [!proof]
+> Any metric space is Hausdorff, so $K$ is closed. Without loss of generality, we can assume that $K$ is nonempty, so we can fix some $x\in K$. Note that the open balls $\{B_{r}(x)\}_{r\in \mathbb{N}}$ forms an open cover of $X$ (thus an open cover of $K$), so it has a finite subcover $\{B_{r_{i}}(x)\}_{i=1}^{n}$. Let $R=\max\{r_{i}\mid i=1,\dots,n\}$, then $K\subset B_{R}(x)$, so $K$ is bounded.
+> 
 
 >[!proposition] 
 > Let $(X,\mathcal{T})$ be a Hausdorff space. If $\mathcal{T}^{\prime}$ is a [[Topological Spaces#^149286|finer]] topology on $X$, then $(X,\mathcal{T}^{\prime})$ is also a Hausdorff space.
 
-*Proof*  Let $x,y\in X$ with $x\neq y$. Since $\mathcal{T}\subset \mathcal{T}^{\prime}$, the open sets in $\mathcal{T}$ are also open in $\mathcal{T}^{\prime}$. Thus there exist open sets $U,V\in \mathcal{T}\subset\mathcal{T}^{\prime}$ such that $x\in U$, $y\in V$ and $U\cap V=\emptyset$, that is $X$ is a Hausdorff space under $\mathcal{T}^{\prime}$. $\square$
+> [!proof]
+> Let $x,y\in X$ with $x\neq y$. Since $\mathcal{T}\subset \mathcal{T}^{\prime}$, the open sets in $\mathcal{T}$ are also open in $\mathcal{T}^{\prime}$. Thus there exist open sets $U,V\in \mathcal{T}\subset\mathcal{T}^{\prime}$ such that $x\in U$, $y\in V$ and $U\cap V=\emptyset$, that is $X$ is a Hausdorff space under $\mathcal{T}^{\prime}$.
+> 
 
 > [!theorem]
 > A [[Topological Spaces#^concept-39ce12df888c|topological space]] $X$ is Hausdorff if and only if the diagonal $\Delta = \{(x,x) \mid x \in X\}$ is closed in the [[Constructions on Topological Spaces#^fbf303|product space]] $X \times X$. ^0496cf
 
-*Proof*  Suppose $X$ is Hausdorff, then for every distinct $x,y\in X$, there are disjoint open neighborhoods $U$, $V$ of $x$ and $y$ respectively. Then $U\times V\subset \Delta^{c}$ is an open neighborhood of $(x,y)$, hence $X\setminus\Delta$ is open and $\Delta$ is closed. The converse is exactly the same argument in reverse. $\square$
+> [!proof]
+> Suppose $X$ is Hausdorff, then for every distinct $x,y\in X$, there are disjoint open neighborhoods $U$, $V$ of $x$ and $y$ respectively. Then $U\times V\subset \Delta^{c}$ is an open neighborhood of $(x,y)$, hence $X\setminus\Delta$ is open and $\Delta$ is closed. The converse is exactly the same argument in reverse.
+> 
 
 ## Closed Map Lemma
 
@@ -79,7 +91,8 @@ Now for any two disjoint compact sets $K_{1}$ and $K_{2}$, for any $x\in K_{1}$,
 > [!remark]+ Closed Map Lemma is Useful
 > Knowing a map is closed is extremely useful. For closed maps, if it is surjective, then it is a quotient map; if it is injective, then it is a topological embedding; if it is bijective, then it is a homeomorphism.
 
-<u><b>e.g.</b></u>  We can now easily see that the map $f\colon I \to S^{1}$ such that $t\mapsto e^{2\pi i t}$ is a quotient map because $I$ is compact and $S^{1}$ is Hausdorff.
+<u><b>e.g.</b></u>  
+- We can now easily see that the map $f\colon I \to S^{1}$ such that $t\mapsto e^{2\pi i t}$ is a [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^d57887|quotient map]] because $I$ is compact and $S^{1}$ is Hausdorff. More generally, the map $q\colon \R^{n} \to \R^{n}/\mathbb{Z}^{n} \cong T^{n}$ is a quotient map. Without the closed map lemma, it would be hard to check whether it is a quotient map because $I^{n}=[0,1]^{n}\subset \R^{n}$ is not saturated.
 
 ## Regular Space $(T_{3})$
 
@@ -103,7 +116,7 @@ Now for any two disjoint compact sets $K_{1}$ and $K_{2}$, for any $x\in K_{1}$,
 *Proof*  Let $f\colon \R\to \R$ satisfy $$f(t)=\begin{cases}e^{-1/t}, \quad & t>0, \\ 0, \quad & t\leq 0.\end{cases}$$Then the function $H\colon \R^{n} \to \R$ such that $$H(x):=\frac{f(r_{2}-|x|)}{f(r_{2}-|x|)+f(|x|-r_{1})}$$will do the job. $\square$
 
 > [!definition] Continuous Partition of Unity
-> Suppose $\mathcal{A} = \{U_{\alpha}\}_{\alpha \in A}$ is an open cover of $X$. A *partition of unity* subordinate to the cover $\mathcal{A}$ is a collection of continuous functions $\{\rho_{\alpha}\colon X\to \R\}_{\alpha \in A}$ satisfying:
+> Suppose $\mathcal{A} = \{U_{\alpha}\}_{\alpha \in A}$ is an open cover of $X$. A *(continuous) partition of unity* subordinate to the cover $\mathcal{A}$ is a collection of continuous functions $\{\rho_{\alpha}\colon X\to \R\}_{\alpha \in A}$ satisfying:
 > 
 > 1. For every $x \in X$ and every $\alpha \in A$, $0 \leq \rho_{\alpha}(x) \leq 1$;
 > 2. The support $\operatorname{supp}(\rho_{\alpha}) = \{x \in X : \rho_{\alpha}(x) \neq 0\}$ is contained in $U_{\alpha}$ for each $\alpha \in A$;

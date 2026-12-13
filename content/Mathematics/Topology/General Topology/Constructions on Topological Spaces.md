@@ -84,11 +84,13 @@ completed: true
 > [!corollary]
 > If the two quotient maps $q_{1}\colon X\to Y_{1}$ and $q_{2}\colon X\to Y_{2}$ have the same identification, that is, $q_{1}(x)=q_{2}(x)$ for all $x\in X$, then there is a unique homeomorphism $f\colon Y_{1}\to Y_{2}$ such that $f\circ q_{1}=q_{2}$.
 
-*Proof*  This is obvious from the universal property. In fact, [[Equalizers and Coequalizers#^06c338|coequalizers are unique up to isomorphism in any category]]. $\square$
+> [!proof]
+> This is obvious from the universal property. In fact, [[Equalizers and Coequalizers#^06c338|coequalizers are unique up to isomorphism in any category]].
+> 
 
 <u><b>e.g.</b></u>
 - Consider the unit interval $I=[0,1]$, then $\partial I=\{0,1\}$, and $I/\partial I \cong S^{1}$;
-- The torus $\mathbb{R}/\Z\cong T^{2}=S^{1}\times S^{1}$;
+- The torus $\mathbb{R}/\mathbb{Z}\cong T^{2}=S^{1}\times S^{1}$;
 - Real projective space $\newcommand{\RP}{\mathbb{R}\mathrm{P}}\RP^{n}$ is the set of one dimensional subspaces in $\mathbb{R}^{n}$ equipped with the quotient topology induced by the map sending any $x\in \mathbb{R}^{n}$ to its [[Mathematics/Linear Algebra/Vector Spaces#^concept-4e452455341d|span]].
 - For topological space $X$ and $A ⊂X$, we can collapse $A$ to a point to build space $X/A$. i.e., introduce an equivalence relation $x\sim y$ iff $x=y$ or $x,y\in A$.
 - The *cone* of a topological space $X$ is the quotient space $CX:=(X\times I)/(X\times\{0\})$, where $I=[0,1]$ is the unit interval. The cone of $S^{n}$ is homeomorphic to $D^{n+1}$.

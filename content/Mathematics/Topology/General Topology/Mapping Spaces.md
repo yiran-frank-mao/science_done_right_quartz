@@ -18,7 +18,9 @@ The name is due to the following fact:
 > Conversely, suppose $f_{n}(x)\to f(x)$ for all $x\in X$. Let $\prod_{x\in X} U_{x}$ be a basic open neighbourhood of $f$ in the product topology. Then there exists a finite subset $\{x_{1},\dots , x_{k}\}\subset X$ such that $U_{x}=Y$ for all $x\notin \{x_{1},\dots , x_{k}\}$. Since $f_{n}(x_{i})\to f(x_{i})$ for each $i=1,\dots , k$, there exists $N$ such that $f_{n}(x_i)\in U_{x_i}$ for all $i=1,\dots , k$ and all $n>N$. Therefore, we have $$f_n \in \prod_{i=1}^{k} U_{x_i} \times \prod_{x\notin \{x_1,\dots , x_k\}} Y = \prod_{x\in X} U_x$$for all $n>N$, which shows that $f_n \to f$ in the product topology.
 > 
 
-It is worth mentioning that when $X$ is a topological space, the set of continuous maps $C(X,Y)\subset Y^{X}$ is not closed in general under the pointwise convergence topology. Consider $f_{n}\colon [0,1]\to \R$ given by $f_{n}(x)=x^{1/n}$ for $n\in\mathbb{N}$. These are continuous functions, but the pointwise limit $f(x)=\lim_{n\to\infty} f_{n}(x)$ is given by $f(0)=0$ and $f(x)=1$ for $x\in (0,1]$, which is not continuous.
+> [!remark]
+> It is worth mentioning that when $X$ is a topological space, the set of continuous maps $C(X,Y)\subset Y^{X}$ is not closed in general under the pointwise convergence topology. Consider $f_{n}\colon [0,1]\to \R$ given by $f_{n}(x)=x^{1/n}$ for $n\in\mathbb{N}$. These are continuous functions, but the pointwise limit $f(x)=\lim_{n\to\infty} f_{n}(x)$ is given by $f(0)=0$ and $f(x)=1$ for $x\in (0,1]$, which is not continuous.
+> 
 
 ## Compact Open Topology
 
@@ -42,12 +44,7 @@ One of the key features of the compact-open topology is that it plays nice with 
 > $$ \mu\colon C(X,Y)\times C(Y,Z) \to C(X,Z),\qquad (f,g)\mapsto g\circ f $$
 > is continuous when $C(X,Y)$, $C(Y,Z)$, and $C(X,Z)$ are equipped with the compact-open topology.
 
-It suffices to show $\mu^{-1}(S(K,U))$ is open in $C(X,Y) \times C(Y,Z)$ for any compact $K \subset X$ and open $U \subset Z$. In fact, $$\mu^{-1}(S(K,U)) = \{(f,g) \mid (g\circ f)(K) \subset U\} = \{(f,g) \mid f(K) \subset g^{-1}(U)\}.$$Since $Y$ is locally compact Hausdorff, it admits a precompact basis (ref. [[Compactness of Topological Space#^99bdc9|proposition]]). For each $g \in C(Y,Z)$, suppose $g^{-1}(U) = \bigcup_{i \in I_g} C_g^{(i)}$, where $C_g^{(i)}$ are precompact open for every $i \in I_g$. We claim that $$\mu^{-1}(S(K,U)) = \bigcup_{g \in C(Y,Z)} \bigcup_{F \subset I_g} S\Big(K, \bigcup_{i \in F} C_g^{(i)}\Big) \times S\left(\overline{\bigcup_{i \in F} C_g^{(i)}}, U\right)=:A,$$where the second union runs over any finite subset $F \subset I_g$, so $\overline{\bigcup_{i \in F} C_g^{(i)}}=\bigcup_{i\in F}\overline{C_g^{(i)}}$ is a finite union of compact sets, thus is compact.
-For any $(f,g) \in A$, it is clear that
-$$(g \circ f)(K) \subset g\Big(\bigcup_{i \in F} C_g^{(i)}\Big) \subset g\Big(\overline{\bigcup_{i \in F} C_g^{(i)}}\Big) \subset U.$$
+> [!proof]
+> It suffices to show $\mu^{-1}(S(K,U))$ is open in $C(X,Y) \times C(Y,Z)$ for any compact $K \subset X$ and open $U \subset Z$. Without loss of generality, we can assume that $U$ is nonempty. Note that, $$\mu^{-1}(S(K,U)) = \{(f,g) \mid (g\circ f)(K) \subset U\} = \{(f,g) \mid f(K) \subset g^{-1}(U)\}.$$Pick some $(f,g) \in \mu^{-1}(S(K,U))$, then $f(K) \subset g^{-1}(U)$, and $g^{-1}(U)$ is open in $Y$. Since $Y$ is locally compact Hausdorff, by the [[Compactness of Topological Space#^c41752|compact neighbourhood lemma]], for any $y\in f(K)$, there exists a precompact open neighbourhood $W_{y}$ of $y$ such that $\overline{W_{y}}\subset g^{-1}(U)$. Note that $\{W_{y}\}_{y\in f(K)}$ covers the compact set $f(K)$, so there exists a finite subcover $\{W_{y_{1}},\dots , W_{y_{n}}\}$, and we can take $W=\bigcup_{i=1}^{n} W_{y_{i}}$, which is precompact open and satisfies $\overline{W}=\bigcup_{i=1}^{n}\overline{W_{y_{i}}}\subset g^{-1}(U)$. Thus, we have $(f,g)\in S(K,W)\times S(\overline{W}, U)\subset \mu^{-1}(S(K,U))$, so $\mu^{-1}(S(K,U))$ is open in $C(X,Y) \times C(Y,Z)$.
+> 
 
-Conversely, for any $(f,g) \in \mu^{-1}(S(K,U))$, since $f(K) \subset g^{-1}(U) = \bigcup_{i \in I_g} C_g^{(i)}$, and $f(K) \subset Y$ is compact, $f(K)$ is covered by some finite subcover, say $f(K) \subset \bigcup_{i \in F} C_g^{(i)}$ for finite $F \subset I_g$. Therefore,
-$$(g \circ f)(K) \subset g\Big(\bigcup_{i \in F} C_g^{(i)}\Big) \subset g\Big(\overline{\bigcup_{i \in F} C_g^{(i)}}\Big) \subset U,$$
-so $(f,g) \in \bigcup_{g \in C(Y,Z)} \bigcup_{F \subset I_g} S\big(K, \bigcup_{i \in F} C_g^{(i)}\big) \times S\big(\overline{\bigcup_{i \in F} C_g^{(i)}}, U\big)$.
-
-Thus, $\mu^{-1}(S(K,U))$ is a union of open sets, thus is open in $C(X,Y) \times C(Y,Z)$.
