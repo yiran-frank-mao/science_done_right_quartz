@@ -86,7 +86,9 @@ There is a slightly weaker notion of compactness called Lindelöf spaces, which 
 > A [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-5144b7350d14|second-countable]] space is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-871f5f6137af|Lindelöf]].
 > 
 
-*Proof*  Let $\mathcal{B}$ be a countable basis for the topology of $X$. Let $\mathcal{U}=\{U_{\alpha}\}_{\alpha\in \Lambda}$ be an open cover of $X$. For each $x \in X$, there exists $U_x \in \mathcal{U}$ such that $x \in U_x$. Since $\mathcal{B}$ is a basis, there exists $B_x \in \mathcal{B}$ such that $x \in B_x \subseteq U_x$. The collection $\{B_{x} : x \in X\}$ is an open cover of $X$ consisting of elements from the countable basis $\mathcal{B}$. Since $\mathcal{B}$ is countable, $\{B_{x} : x \in X\}$ is countable. Now, for each $B_x$, we can choose the corresponding $U_x \in \mathcal{U}$ such that $B_x \subseteq U_x$. The collection $\{U_x : x \in X\}$ is a countable subcollection of $\mathcal{U}$ that covers $X$. Therefore, $X$ is Lindelöf. $\square$ ^40d004
+> [!proof]
+> Let $\mathcal{B}$ be a countable basis for the topology of $X$. Let $\mathcal{U}=\{U_{\alpha}\}_{\alpha\in \Lambda}$ be an open cover of $X$. For each $x \in X$, there exists $U_x \in \mathcal{U}$ such that $x \in U_x$. Since $\mathcal{B}$ is a basis, there exists $B_x \in \mathcal{B}$ such that $x \in B_x \subseteq U_x$. The collection $\{B_{x} : x \in X\}$ is an open cover of $X$ consisting of elements from the countable basis $\mathcal{B}$. Since $\mathcal{B}$ is countable, $\{B_{x} : x \in X\}$ is countable. Now, for each $B_x$, we can choose the corresponding $U_x \in \mathcal{U}$ such that $B_x \subseteq U_x$. The collection $\{U_x : x \in X\}$ is a countable subcollection of $\mathcal{U}$ that covers $X$. Therefore, $X$ is Lindelöf. ^40d004
+> 
 
 > [!remark]
 > The proof above utilized countable axiom of choice.
@@ -122,7 +124,9 @@ There is a slightly weaker notion of compactness called Lindelöf spaces, which 
 > If $X$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-61051ddd6c98|sequentially compact]], and [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-5144b7350d14|second-countable]], then $X$ is compact.
 > 
 
-*Proof*  Since $X$ is second-countable, it is Lindelöf, so it suffices to show that any countable open cover $\{U_{i}\}_{i\in\mathbb{N}}$ of $X$ admits a finite cover. For the sake of contradiction, suppose $X$ is not compact, then any finite subcollection does not cover the whole space, so we can pick $x_{i}\in X\setminus \bigcup_{j=1}^{i}U_{j}$ for each $i$, and $(x_{i})_{i=1}^{\infty}$ is a sequence in $X$, which has convergent subsequence, say, $x_{k_{i}} \to x$ as $i\to \infty$. Suppose $x\in U_{m}$ for some $m\in \mathbb{N}$, then there exists an integer $N$ such that $x_{k_{i}}\in U_{m}$ for all $i\geq N$. However, for sufficiently large $i$ such that $k_{i}>m$, we have $x_{k_{i}}\in X\setminus U_{m}$, which is a contradiction. $\square$
+> [!proof]
+> Since $X$ is second-countable, it is Lindelöf, so it suffices to show that any countable open cover $\{U_{i}\}_{i\in\mathbb{N}}$ of $X$ admits a finite cover. For the sake of contradiction, suppose $X$ is not compact, then any finite subcollection does not cover the whole space, so we can pick $x_{i}\in X\setminus \bigcup_{j=1}^{i}U_{j}$ for each $i$, and $(x_{i})_{i=1}^{\infty}$ is a sequence in $X$, which has convergent subsequence, say, $x_{k_{i}} \to x$ as $i\to \infty$. Suppose $x\in U_{m}$ for some $m\in \mathbb{N}$, then there exists an integer $N$ such that $x_{k_{i}}\in U_{m}$ for all $i\geq N$. However, for sufficiently large $i$ such that $k_{i}>m$, we have $x_{k_{i}}\in X\setminus U_{m}$, which is a contradiction.
+> 
 
 In summary, the above lemmas tell us immediately that
 

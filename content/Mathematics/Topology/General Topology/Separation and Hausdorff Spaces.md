@@ -147,9 +147,7 @@ The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. 
 > 2. The support $\operatorname{supp}(\rho_{\alpha}) = \overline{\{x \in X : \rho_{\alpha}(x) \neq 0\}}$ is contained in $U_{\alpha}$ for each $\alpha \in A$;
 > 3. The set of supports $\{\operatorname{supp}(\rho_{\alpha}) : \alpha \in A\}$ is locally finite;
 > 4. For each $x \in X$, $\sum_{\alpha \in A} \rho_{\alpha}(x) = 1$.
-> 
-
-^concept-bdf17b96d672
+> ^concept-bdf17b96d672
 
 > [!lemma]
 > Suppose $X$ is a topological space. Then $X$ is paracompact and normal, iff any indexed open cover $\{U_{\alpha}\}_{\alpha\in A}$ admits a locally finite open refinement $\{V_{\alpha}\}_{\alpha\in A}$, indexed by the same set $A$, such that $\overline{V_{\alpha}}\subset U_{\alpha}$ for all $\alpha\in A$.

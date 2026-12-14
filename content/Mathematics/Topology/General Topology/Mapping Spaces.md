@@ -56,11 +56,9 @@ One of the key features of the compact-open topology is that it plays nice with 
 > [!proof]
 > For 1, we note that $f\mapsto g\circ f \circ h$ is the following composition: $$ C(X,Y) \xrightarrow{\cong} \{g\} \times C(X,Y) \times \{h\}\hookrightarrow C(Y,Z) \times C(X,Y)\times C(W,X) \xrightarrow{\mu\times \id} C(X,Z)\times C(W,X) \xrightarrow{\mu} C(W,Z) $$For 2, observe that $C(\{*\},X)\cong X$ by the homeomorphism $f\mapsto f(*)$, and $\ev$ is the composition $$C(X,Y)\times X \xrightarrow{\cong}C(X,Y)\times C(\{*\},X) \xrightarrow{\mu} C(\{*\},Y)\xrightarrow{\cong} Y.$$
 
-
 > [!proposition]
 > If $h\colon X \times Z \to Y$ is continuous, then the induced map $\tilde{h}\colon Z \to C(X,Y)$ is continuous. The converse is true if $X$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0adb622702af|locally compact]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]].
 > 
-
 
 ## Uniform and Compact Convergence Topology
 
