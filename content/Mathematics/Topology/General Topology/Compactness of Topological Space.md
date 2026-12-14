@@ -42,7 +42,9 @@ updated: 2026-12-09
 > [!corollary]
 > Any intersection of a compact set with a closed set is compact. ^20b0cb
 
-*Proof*  Suppose $C$ is closed and $K$ is compact. Then $C\cap K$ is closed in $K$ (w.r.t [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace topology]]), and hence compact by the previous theorem and lemma. $\square$
+> [!proof]
+> Suppose $C$ is closed and $K$ is compact. Then $C\cap K$ is closed in $K$ (w.r.t [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace topology]]), and hence compact by the previous theorem and lemma.
+> 
 
 > [!lemma] Tube Lemma
 > Let $X$ be any [[Mathematics/Topology/General Topology/Topological Spaces#^concept-39ce12df888c|topological space]] and $Y$ be a [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact space]]. If $x\in X$ and $U \subset X \times Y$ is an open set containing $\{x\}\times Y$, then there is an open neighborhood $V ⊂X$ of $x$ so that $V \times Y \subset U$.
@@ -55,7 +57,9 @@ updated: 2026-12-09
 > [!corollary]
 > Any finite [[Constructions on Topological Spaces#^e08e6f|disjoint union]], [[Constructions on Topological Spaces#^d57887|quotient]], or finite [[Constructions on Topological Spaces#^fbf303|product]] of [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact spaces]] is compact.
 
-*Proof*  Finite disjoint unions of compact spaces are compact since any open cover of the union is an open cover of each component; The quotient of a compact space is compact since [[Compactness of Topological Space#^1075ec|the continuous image of any compact space is compact]]; To show finite product of compact spaces is compact, it suffices to only consider the product of two compact spaces, say $X\times Y$. Suppose $\{U_{i}\}_{i\in I}$ is an open cover of $X\times Y$, then for any $x\in X$, there is a subcover $\{U_{i}\}_{i\in I_{x}}$ that covers $\{x\}\times Y$, which is compact. So we can pick a finite subcover, $\{U_{i}\}_{i\in J_{x}}$ where $J_{x}\subset I_{x}$ is a finite index set. By the tube lemma, we can enlarge $\{x\}\times Y$ to a tube $V_{x}\times Y$ that is also covered by $\{U_{i}\}_{i\in J_{x}}$. Now $\{V_{x}\}_{x\in X}$ is an open cover of $X$, so we can pick a finite subcover $\{V_{x_{i}}\}_{i=1}^{n}$, then $\{U_{i}\mid i\in \cup_{k=1}^{n} J_{x_{k}}\}$ is a finite subcover of $X\times Y$. $\square$
+> [!proof]
+> Finite disjoint unions of compact spaces are compact since any open cover of the union is an open cover of each component; The quotient of a compact space is compact since [[Compactness of Topological Space#^1075ec|the continuous image of any compact space is compact]]; To show finite product of compact spaces is compact, it suffices to only consider the product of two compact spaces, say $X\times Y$. Suppose $\{U_{i}\}_{i\in I}$ is an open cover of $X\times Y$, then for any $x\in X$, there is a subcover $\{U_{i}\}_{i\in I_{x}}$ that covers $\{x\}\times Y$, which is compact. So we can pick a finite subcover, $\{U_{i}\}_{i\in J_{x}}$ where $J_{x}\subset I_{x}$ is a finite index set. By the tube lemma, we can enlarge $\{x\}\times Y$ to a tube $V_{x}\times Y$ that is also covered by $\{U_{i}\}_{i\in J_{x}}$. Now $\{V_{x}\}_{x\in X}$ is an open cover of $X$, so we can pick a finite subcover $\{V_{x_{i}}\}_{i=1}^{n}$, then $\{U_{i}\mid i\in \cup_{k=1}^{n} J_{x_{k}}\}$ is a finite subcover of $X\times Y$.
+> 
 
 ## Tychonoff's Theorem
 
@@ -73,7 +77,9 @@ To prove this theorem, we need an alternative characterization of compactness in
 > [!proposition]
 > A [[Mathematics/Topology/General Topology/Topological Spaces#^concept-39ce12df888c|topological space]] $X$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^da2511|compact]] if and only if every collection of closed subsets of $X$ with the finite intersection property has a nonempty intersection.
 
-*Proof*  We prove that $X$ is compact iff any collection of closed sets with empty intersection has a finite subcollection with empty intersection. Note that if $\{U_{i}\}_{i\in I}$ is an open cover of $X$, then it has a finite subcover if and only if $\{U_{i}^{c}\}_{i\in I}$ has a finite subcollection with empty intersection. This finishes the proof. $\square$
+> [!proof]
+> We prove that $X$ is compact iff any collection of closed sets with empty intersection has a finite subcollection with empty intersection. Note that if $\{U_{i}\}_{i\in I}$ is an open cover of $X$, then it has a finite subcover if and only if $\{U_{i}^{c}\}_{i\in I}$ has a finite subcollection with empty intersection. This finishes the proof.
+> 
 
 ## Lindelöf Spaces
 
@@ -173,8 +179,13 @@ So every locally compact Hausdorff space has a basis of precompact open sets. It
 > A topological space $X$ is *compactly generated* if 
 > $$A\subset X \text{ is closed} \iff A\cap K \text{ is closed in } K \text{ for all compact } K\subset X. $$ ^concept-f338be9bfa88
 
-<u><b>e.g.</b></u>  [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-b7c77a3b39fa|First countable]] spaces and [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0adb622702af|locally compact]] spaces are compactly generated. Note that $\Rightarrow$ is straightforward by definition of the [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace topology]]. For each of the cases, we only need to show the converse. Suppose $X$ is first countable, and $A\cap K$ is closed in $K$ for every compact $K$. As $X$ is first countable, to show $A$ is closed in $X$, we show that any convergent sequence in $A$ has its limit in $A$. Note that any convergent sequence in $A$ together its limit $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is a compact set in $X$, so its intersection with $A$ is closed in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$. But the only nonempty closed subset in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is the whole $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$, it follows that $x\in A$, so $A$ is closed.
-Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every compact $K$. For the sake of contradiction, assume $A$ is not closed in $X$ and $x$ is a limit point of $A$ that is not in $A$. Consider a compact neighbourhood $K$ of $x$, then $K\cap A$ is closed in $K$, say $K\cap A=C\cap K$ for some closed set $C\subset X$. Then $K^{\circ}\setminus C=K^{\circ} \setminus (K\cap A)$ is some open neighborhood containing $x$, but not any point in $a$, contradicting the fact that $x$ is a limit point. ^4e7720
+> [!proposition]
+> [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-b7c77a3b39fa|First countable]] spaces and [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0adb622702af|locally compact]] spaces are [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|compactly generated]].
+> 
+
+> [!proof]
+> Note that $\Rightarrow$ is straightforward by definition of the [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace topology]]. For each of the cases, we only need to show the converse. Suppose $X$ is first countable, and $A\cap K$ is closed in $K$ for every compact $K$. As $X$ is first countable, to show $A$ is closed in $X$, we show that any convergent sequence in $A$ has its limit in $A$. Note that any convergent sequence in $A$ together its limit $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is a compact set in $X$, so its intersection with $A$ is closed in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$. But the only nonempty closed subset in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is the whole $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$, it follows that $x\in A$, so $A$ is closed.
+> Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every compact $K$. For the sake of contradiction, assume $A$ is not closed in $X$ and $x$ is a limit point of $A$ that is not in $A$. Consider a compact neighbourhood $K$ of $x$, then $K\cap A$ is closed in $K$, say $K\cap A=C\cap K$ for some closed set $C\subset X$. Then $K^{\circ}\setminus C=K^{\circ} \setminus (K\cap A)$ is some open neighborhood containing $x$, but not any point in $a$, contradicting the fact that $x$ is a limit point. ^4e7720
 
 > [!lemma] Proper Closed Map Lemma
 > If $f \colon X \to Y$ is a [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|proper map]] and $Y$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-f338be9bfa88|compactly generated]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]], then $f$ is a [[Mathematics/Topology/General Topology/Continuous Maps on Topological Spaces#^cd295d|closed map]]. ^concept-72a02e644c4a
