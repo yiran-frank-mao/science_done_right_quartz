@@ -44,7 +44,9 @@ Lagrange found another useful expression in the roots, one that is special to qu
 > Let $f(x)$ be an irreducible quartic polynomial over $F$. Then the discriminant of $f$ equals to the discriminant of its solvent polynomial $g$
 > 
 
-*Proof*  Note that $\beta_{1}-\beta_{2}=(\alpha_{1}\alpha_{2}+\alpha_{3}\alpha_{4})-(\alpha_{1}\alpha_{3}+\alpha_{2}\alpha_{4})=(\alpha_{1}-\alpha_{4})(\alpha_{2}-\alpha_{3})$, so by symmetry, the discriminant of the solvent polynomial $(\beta_{1}-\beta_{2})(\beta_{1}-\beta_{3})(\beta_{2}-\beta_{3})$ is exactly the discriminant of $f$. $\square$
+> [!proof]
+> Note that $\beta_{1}-\beta_{2}=(\alpha_{1}\alpha_{2}+\alpha_{3}\alpha_{4})-(\alpha_{1}\alpha_{3}+\alpha_{2}\alpha_{4})=(\alpha_{1}-\alpha_{4})(\alpha_{2}-\alpha_{3})$, so by symmetry, the discriminant of the solvent polynomial $(\beta_{1}-\beta_{2})(\beta_{1}-\beta_{3})(\beta_{2}-\beta_{3})$ is exactly the discriminant of $f$.
+> 
 
 > [!proposition]
 > Let $G$ be the Galois group of an irreducible quartic polynomial $f$ over $F$, and let $g$ be the resolvent cubic of $f$. Then $g$ is irreducible if and only if the [[Groups, Order and Subgroups#^3bce31|order]] of $G$ is divisible by $3$. Specifically,
@@ -53,10 +55,13 @@ Lagrange found another useful expression in the roots, one that is special to qu
 > - If $g$ is irreducible, then $G=S_{4}$ or $A_{4}$.
 >  
 
-*Proof*  First note that the three elements $\beta_{1}$, $\beta_{2}$ and $\beta_{3}$ are distinct. In fact, since $f$ is irreducible quartic polynomial, its four roots cannot be multiple roots (otherwise the it shares a root with its derivative, contradicting the irreducibility). Thus $$\beta_{1}-\beta_{2}=(\alpha_{1}\alpha_{2}+\alpha_{3}\alpha_{4})-(\alpha_{1}\alpha_{3}+\alpha_{2}\alpha_{4})=(\alpha_{1}-\alpha_{4})(\alpha_{2}-\alpha_{3})\neq 0, $$and similarly for $\beta_{1}-\beta_{3}$ and $\beta_{2}-\beta_{3}$. 
-Let $B=\{\beta_{1},\beta_{2},\beta_{3}\}$. The operation in $S_{4}$ on the roots of $f$ induces an action on $B$. If $g$ splits completely in $F$, then $B$ is fixed by $G$, so $G=D_{2}=\{(),(12)(34),(13)(24),(14)(23)\}$.
-If $g$ has one root in $F$, say $\beta_{1}\in F$. Let $L=F(\beta_{1},\beta_{2},\beta_{3}),$ then $\Gal(L/F)=C_{2}\cong \Z_{2}$ is a normal subgroup of $G$ by [[Fixed Fields and Galois Extensions#^632791|the theorem]]. So $G$ has to be $C_{4}$ or $D_{4}$.
-If $g$ is irreducible, then $3\mid |G|$, we can conclude that $G$ is either $S_{4}$ or $A_{4}$. The converse is also true because $g$ can only be irreducible if $G$ is either $S_{4}$ or $A_{4}$, as we've already showed all other cases above. $\square$
+> [!proof]
+> First note that the three elements $\beta_{1}$, $\beta_{2}$ and $\beta_{3}$ are distinct. In fact, since $f$ is irreducible quartic polynomial, its four roots cannot be multiple roots (otherwise the it shares a root with its derivative, contradicting the irreducibility). Thus $$\beta_{1}-\beta_{2}=(\alpha_{1}\alpha_{2}+\alpha_{3}\alpha_{4})-(\alpha_{1}\alpha_{3}+\alpha_{2}\alpha_{4})=(\alpha_{1}-\alpha_{4})(\alpha_{2}-\alpha_{3})\neq 0, $$and similarly for $\beta_{1}-\beta_{3}$ and $\beta_{2}-\beta_{3}$. 
+> Let $B=\{\beta_{1},\beta_{2},\beta_{3}\}$. The operation in $S_{4}$ on the roots of $f$ induces an action on $B$. If $g$ splits completely in $F$, then $B$ is fixed by $G$, so $G=D_{2}=\{(1),(12)(34),(13)(24),(14)(23)\}$.
+> If $g$ has one root in $F$, say $\beta_{1}\in F$. Let $L=F(\beta_{1},\beta_{2},\beta_{3}),$ then $\Gal(L/F)=C_{2}\cong \Z_{2}$ is a normal subgroup of $G$ by [[Fixed Fields and Galois Extensions#^632791|the theorem]]. So $G$ has to be $C_{4}$ or $D_{4}$.
+> If $g$ is irreducible, then $3\mid |G|$, we can conclude that $G$ is either $S_{4}$ or $A_{4}$. The converse is also true because $g$ can only be irreducible if $G$ is either $S_{4}$ or $A_{4}$, as we've already showed all other cases above.
+> 
+
 
 To summarize, we can use the following table to classify the Galois group of a quartic polynomial $f$ (and also the order of the Galois group of $g$, denoted by $m$) based on the the resolvent cubic $g$ and the discriminant $\Delta$ of the resolvent cubic:
 
