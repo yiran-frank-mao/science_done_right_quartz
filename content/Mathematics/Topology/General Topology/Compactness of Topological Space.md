@@ -196,7 +196,7 @@ Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every com
 > 
 
 > [!proposition]
-> If $X$ is second countable and locally compact Hausdorff, then $X$ admits a compact exhaustion.
+> If $X$ is [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-5144b7350d14|second countable]] and [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0adb622702af|locally compact]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]], then $X$ admits a compact exhaustion.
 > 
 
 > [!proof]

@@ -6,7 +6,7 @@ completed: true
 ## Smoothness
 
 >[!definition] Smooth Map
->Let $M$ be a smooth $n$-manifold with dimension $n$, an atlas $\mathcal{A}$ representing the differentiable structure on $M$. Let $N$ be another smooth $k$-manifold, and differentiable atlas $\mathcal{B}$. Let $f$ be a map from $M$ to $N$. Then $f$ is *smooth* if it is continuous, and for all $x\in M$, and every chart $\varphi\colon U\to V$ in $\mathcal{A}$ with $x\in U$ and $\eta\colon W\to Z$ in $\mathcal{B}$ with $f(x)\in W$, the map $\eta \circ f \circ \varphi^{-1}$ is smooth on $\newcommand{\R}{\mathbb{R}}Z \subset \R^{k}$.
+>Let $M$ be a [[Mathematics/Geometry/Differential Geometry/Manifolds, Atlases and Smooth Structures#^6ef2ef|smooth $n$-manifold]], an atlas $\mathcal{A}$ representing the differentiable structure on $M$. Let $N$ be another smooth $k$-manifold, and differentiable atlas $\mathcal{B}$. Let $f$ be a map from $M$ to $N$. Then $f$ is *smooth* if it is continuous, and for all $x\in M$, and every chart $\varphi\colon U\to V$ in $\mathcal{A}$ with $x\in U$ and $\eta\colon W\to Z$ in $\mathcal{B}$ with $f(x)\in W$, the map $\widehat{f}:=\eta \circ f \circ \varphi^{-1}$ (this is called the *coordinate representation of $f$*) is smooth on $\newcommand{\R}{\mathbb{R}}Z \subset \R^{k}$.
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/smooth_maps_between_smooth_manifolds.svg" style="width:45%;"/>
 > The collection of all such smooth maps are denoted as $C^{\infty}(M,N)$, and we usually write $C^{\infty}(M)$ for $C^{\infty}(M,\R)$. ^4fb5f6
 
@@ -19,8 +19,9 @@ completed: true
 - The identity map $\text{id}_{M}\colon M\to M$ is smooth;
 - The inclusion map $i\colon U\hookrightarrow M$ is smooth for every open subset $U\subset M$;
 - The composition of smooth maps is smooth;
-- The inclusion map $S^{n}\hookrightarrow \R^{n+1}$ is smooth. We can take 
-- The quotient map $\pi\colon \newcommand{\P}{\mathbb{P}}\R^{n+1}\setminus \{0\}\to\R\P^{n}$ is smooth. Note that $\R\P^{n}\cong S^{n}/(-x\sim x)$
+- The map $\varepsilon\colon \R \to S^{1}$ given by $\varepsilon(t)=e^{2\pi i t}$ is smooth, because fix any $t_{0}\in \R$, we can take the chart $\varphi\colon S^{1}\setminus \{-e^{2\pi i t_{0}}\}\to (-1,1)$ given by $\varphi(z)=\log (ze^{-2\pi i t_{0}})$, then for all $t\in\varepsilon^{-1}(S^{1}\setminus \{-e^{2\pi i t_{0}}\})$, $\varphi \circ \varepsilon(t)=t-t_{0}$ is smooth;
+- The inclusion map $\iota\colon S^{n}\hookrightarrow \R^{n+1}$ is smooth: its its coordinate representation with respect to our favourite chart $(U_{i}^{\pm},\varphi_{i}^{\pm})$ is $$\widehat{\iota}(x_{1},\cdots,x_{n})=\varphi_{i}^{\pm}\circ \iota (x_{1},\cdots,x_{n})=\left(x_{1},\cdots,x_{i-1},\pm \sqrt{1-\sum_{j=1}^{n}x_{j}^{2}},x_{i},\cdots,x_{n}\right),$$which is smooth on its domain.
+- The quotient map $\newcommand{\RP}{\mathbb{R}\mathrm{P}}\pi\colon \R^{n+1}\setminus \{0\}\to\RP^{n}$ is smooth: its coordinate representation with respect to our favourite chart $(U_{i},\varphi_{i})$ is $$\widehat{\pi}(x_{0},x_{1},\cdots,x_{n})=\varphi_{i}\circ \pi (x_{0},x_{1},\cdots,x_{n})=\left(\frac{x_{0}}{x_{i}}, \frac{x_{1}}{x_{i}},\cdots,\frac{x_{n}}{x_{i}}\right).$$
 
 > [!lemma] Gluing Lemma for Smooth Maps (Smoothness is Local)
 > Let $f\colon M\to N$ be a function between smooth manifolds. Then $f$ is smooth iff each $p\in M$ has an open neighbourhood $U_{p}$ such that $f|_{U_{p}}$ is smooth^[Note that we have shown that [[Manifolds, Atlases and Smooth Structures#^2794bb|any open subset of a smoot manifold is a smooth submanifold]].].
@@ -31,12 +32,16 @@ completed: true
 > [!proposition]
 > A map $f\colon M\to \R^{n}$ is smooth if and only if each component function $f_{i}$ is smooth.
 
-*Proof*  If $f$ is smooth, then $f_{i}\circ \varphi^{-1}$ is smooth for every chart $\varphi\colon U\to V$. Conversely, if each $f_{i}$ is smooth, then $f\circ \varphi^{-1}=(f_{1}\circ \varphi^{-1},f_{2}\circ \varphi^{-1},\dots, f_{n}\circ \varphi^{-1})$ is smooth. $\square$
+> [!proof]
+> If $f$ is smooth, then $f_{i}\circ \varphi^{-1}$ is smooth for every chart $\varphi\colon U\to V$. Conversely, if each $f_{i}$ is smooth, then $f\circ \varphi^{-1}=(f_{1}\circ \varphi^{-1},f_{2}\circ \varphi^{-1},\dots, f_{n}\circ \varphi^{-1})$ is smooth.
+> 
 
 > [!proposition]
 > A map $g$ between smooth manifolds $M$ and $N$ is smooth if and only if $f \circ g$ is a smooth function on $M$ whenever $f$ is a smooth function on $N$.
 
-*Proof*  Clearly if $\chi$ is smooth, then $f\circ \chi$ is smooth. Conversely, if $f\circ \chi$ is smooth on $M$, then for every chart $\varphi\colon U\to V$ in the atlas of $M$, the composition $f\circ \chi \circ \varphi^{-1}$ is smooth on $V$. Hence $\chi$ is smooth by definition. $\square$
+> [!proof]
+> Clearly if $\chi$ is smooth, then $f\circ \chi$ is smooth. Conversely, if $f\circ \chi$ is smooth on $M$, then for every chart $\varphi\colon U\to V$ in the atlas of $M$, the composition $f\circ \chi \circ \varphi^{-1}$ is smooth on $V$. Hence $\chi$ is smooth by definition.
+> 
 
 > [!proposition]
 > A map $F\colon M\to N$ between smooth manifolds is smooth if and only if for every smooth function $f\colon N\to \R$, the precomposition $f\circ F$ is a smooth function on $M$. Equivalently, the pullback satisfies $F^{*}(C^{\infty}(N)) \subset C^{\infty}(M)$.

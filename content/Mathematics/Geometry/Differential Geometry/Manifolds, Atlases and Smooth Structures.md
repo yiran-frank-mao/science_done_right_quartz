@@ -8,7 +8,7 @@ completed: true
 ---
 A *manifold* itself is a purely topological object, but it is the most basic object in differential geometry. To do calculus on a manifold, we need to equip it with a *smooth structure,* which is given by an atlas of compatible charts. So the data of a *smooth manifold* is a manifold together with a smooth structure. We will discuss these concepts in detail in the following sections.
 
-## Topological Manifolds
+## Locally Euclidean Spaces
 
 > [!definition] Locally Euclidean Space
 > A [[Mathematics/Topology/General Topology/Topological Spaces#^concept-39ce12df888c|topological space]] $X$ is said to be *locally Euclidean of dimension $n$* if each point $x\in X$ has an open neighbourhood that is homeomorphic to an open subset of $\newcommand{\R}{\mathbb{R}}\R^{n}$. ^concept-ce681672e441
@@ -18,6 +18,23 @@ A *manifold* itself is a purely topological object, but it is the most basic obj
 > 
 
 <u><b>e.g.</b></u>  A [[Mathematics/Topology/General Topology/Topological Spaces#^concept-39ce12df888c|topological space]] is locally Euclidean of dimension $0$ iff it is discrete.
+
+> [!proposition]
+> Locally Euclidean spaces are [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0adb622702af|locally compact]], [[Mathematics/Topology/General Topology/Connectedness and Paths#^ba4f32|locally connected]], and [[Mathematics/Topology/General Topology/Connectedness and Paths#^ba4f32|locally path-connected]].
+> 
+
+> [!proof]
+> This is immediate from the fact that $\R^{n}$ is locally compact, locally connected, and locally path-connected for all $n\in \mathbb{N}$.
+> 
+
+> [!proposition] Invariance of Dimension
+> A locally Euclidean space of dimension $m$ cannot be homeomorphic to a locally Euclidean space of dimension $n$ if $m\neq n$.
+> Thus, the dimension of a locally Euclidean space is a topological invariant!
+> 
+
+This seems obvious but is surprisingly hard to prove! We will prove this using homology in algebraic topology.
+
+## Topological Manifolds
 
 >[!definition] Manifold & Manifold with Boundary
 > An *$n$-dimensional topological manifold*, or *$n$-manifold* (without boundary) for short, is a [[Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]] and [[Mathematics/Topology/General Topology/Countability Axioms and Nets#^concept-5144b7350d14|second-countable]] [[Mathematics/Geometry/Differential Geometry/Manifolds, Atlases and Smooth Structures#^concept-ce681672e441|locally Euclidean space]] of dimension $n$.
@@ -29,7 +46,9 @@ A *manifold* itself is a purely topological object, but it is the most basic obj
 > A *closed manifold* is a [[Compactness of Topological Space#^da2511|compact]] manifold without boundary. ^3407e4
 
 > [!remark]
-> Note that this notion of "interior" and "boundary" is totally different from the notion of [[Closure, Interior and Boundary#^871863|"interior"]] and [[Closure, Interior and Boundary#^d3c02b|"boundary"]] in general topology. In fact, as manifolds are topological spaces themselves, their boundaries are always empty in the sense of general topology.
+> One crucial reason why we require second countability in the definition of manifolds is that it guarantees the paracompactness and admit partitions of unity!
+> Note that even though $\R^{n}$'s are second countable and Hausdorff, there exist locally Euclidean spaces that are not Hausdorff or second countable. For example, the *line with two origins* is a locally Euclidean space that is not Hausdorff, and the a disjoint union of uncountably many copies of $\R^{n}$ is a locally Euclidean space that is not second countable.
+> Moreover, the notion of "interior" and "boundary" in the definition of a manifold with boundary is totally different from the notion of [[Closure, Interior and Boundary#^871863|"interior"]] and [[Closure, Interior and Boundary#^d3c02b|"boundary"]] in general topology. In fact, as manifolds are topological spaces themselves, their boundaries are always empty in the sense of general topology.
 
 > [!lemma]
 > If $p\in H^{n}$, then no open neighbourhood of  $p$ is homeomorphic to an open set in $\R^{n}$.
@@ -48,7 +67,9 @@ This lemma seems obvious, but it turns out to be nontrivial. We will need homoto
 > Every manifold, with or without boundary, is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0adb622702af|locally compact]], [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0e2c3a1243de|paracompact]], and [[Mathematics/Topology/General Topology/Connectedness and Paths#^ba4f32|locally path-connected]].
 > 
 
-*Proof*  It is locally path-connected because it is locally Euclidean. It is locally compact because it is second-countable and locally Euclidean, thus has a countable basis of precompact sets (ref. [[Compactness of Topological Space#^99bdc9|proposition]]). [[Compactness of Topological Space#^60e960|It is paracompact because it is locally compact, Hausdorff, and second-countable]]. $\square$
+> [!proof]
+> It is locally path-connected because it is locally Euclidean. It is locally compact because it is second-countable and locally Euclidean, thus has a countable basis of precompact sets (ref. [[Compactness of Topological Space#^99bdc9|proposition]]). [[Compactness of Topological Space#^60e960|It is paracompact because it is locally compact, Hausdorff, and second-countable]].
+> 
 
 Now we see some examples of manifolds and constructions of new manifolds from old ones:
 
@@ -69,9 +90,9 @@ Note that [[Manifolds, Atlases and Smooth Structures#^concept-ce681672e441|local
 > A collection of charts $\mathcal{A}=\{\varphi_{\alpha}\colon U_{\alpha}\to V_{\alpha}|\alpha\in I\}$ is called an *atlas* for $M$ if $\cup_{\alpha\in I}U_{\alpha}=M$. ^441ce2
 
 <b><u>e.g.</u></b>
-- The interval $[a,b]$ is a manifold with boundary. The inclusion $x\colon [a,b] \to \R$ serves as a chart, and $\{x\}$ is an atlas.
-- The sphere $S^{n}=\{ x\in \R^{n+1}:\|x \| =1\}$ is a closed subset of Euclidean space, thus the topological requirements are satisfied. For $1\leq i\leq n+1$, define charts $(U_{i}^{\pm}, \varphi_{i}^{\pm})$, where $U_{i}^{\pm} = \{x \in S^{n} \mid \pm x_i > 0\}$ and $\varphi_i^\pm(x_0, \ldots, x_n) = (x_0, \ldots, \widehat{x}_i, \ldots, x_n)$.
-- Define the following two maps: $$\varphi_{+}\colon S^{n}\setminus \{ N \}\to\R^{n}, \quad \varphi_{-}\colon S^{n}\setminus \{ S \} \to \R^{n}$$as follows: We write $x\in \R^{n+1}$ as $(y,z)$ where $y\in \R^{n}$ and $z\in \R$, we take $\varphi_{+}(y,z)=\frac{y}{1-z}$ and $\varphi_{-}(y,z)=\frac{y}{1+z}$. Then we have 
+- The interval $[a,b]$ is a manifold with boundary. The inclusion $x\colon [a,b] \to \R$ serves as a chart, and $\{x\}$ is an atlas;
+- The sphere $S^{n}=\{ x\in \R^{n+1}:\|x \| =1\}$ is a closed subset of Euclidean space, thus the topological requirements are satisfied. For $1\leq i\leq n+1$, define charts $(U_{i}^{\pm}, \varphi_{i}^{\pm})$, where $U_{i}^{\pm} = \{x \in S^{n} \mid \pm x_i > 0\}$ and $\varphi_i^\pm(x_0, \ldots, x_n) = (x_0, \ldots, \widehat{x}_i, \ldots, x_n)$. We will see that these charts are actually "smooth";
+- Define the following two maps: $$\varphi_{+}\colon S^{n}\setminus \{ N \}\to\R^{n}, \quad \varphi_{-}\colon S^{n}\setminus \{ S \} \to \R^{n}$$as follows: We write $x\in \R^{n+1}$ as $(y,z)$ where $y\in \R^{n}$ and $z\in \R$, we take $\varphi_{+}(y,z)=\frac{y}{1-z}$ and $\varphi_{-}(y,z)=\frac{y}{1+z}$.
 
 
 > [!warning] 

@@ -23,7 +23,7 @@ updated: 2026-12-08
 > Clear enough as '$=$' is an equivalence relation. 
 
 > [!definition] Smooth Path Space
-> The smooth path space to some manifold $M$ at point $p$, denoted $C_{p}M$, is the set of all tangent curves based at $p$ modulo the equivalence relation of first order agreement: $$\{ \gamma : \gamma \text{ is a tangent curve at } p \} / \sim$$And we introduce the vector operations on $M_{p}$ by selecting a chart $\varphi\colon U\to \R^{n}$ around $p$, and define $\pi_{p}^{\varphi}\colon C_{p}M\to \R^{n},[\gamma]\mapsto(\varphi\circ \gamma)^{\prime}(0)$. Clearly $\pi_{p}^{\varphi}$ is a bijection, and now we can define the vector space operations on $M_{p}$ by $$[\gamma_{1}]+[\gamma_{2}]:=\left(\pi_{p}^{\varphi}\right)^{-1}(\pi_{p}^{\varphi}([\gamma_{1}])+\pi_{p}^{\varphi}([\gamma_{2}]))$$
+> The smooth path space to some manifold $M$ at point $p$, denoted $C_{p}M$, is the set of all tangent curves based at $p$ modulo the equivalence relation of first order agreement: $$\{ \gamma : \gamma \text{ is a tangent curve at } p \} / \sim$$And we introduce the vector operations on $M_{p}$ by selecting a chart $\varphi\colon U\to \R^{n}$ around $p$, and define $\pi_{p}^{\varphi}\colon C_{p}M\to \R^{n},[\gamma]\mapsto(\varphi\circ \gamma)^{\prime}(0)$. Clearly $\pi_{p}^{\varphi}$ is a bijection, and now we can define the vector space operations on $M_{p}$ by $$[\gamma_{1}]+[\gamma_{2}]:=\left(\pi_{p}^{\varphi}\right)^{-1}(\pi_{p}^{\varphi}([\gamma_{1}])+\pi_{p}^{\varphi}([\gamma_{2}])).$$
 
 ## Definition by Vectors in $\R^{n}$
 
@@ -98,7 +98,14 @@ We shall check that the above is well-defined, and all three definitions are equ
 > Let $f\colon M\to \R$, $F\colon M\to N$, $G\colon N\to P$ be smooth maps. Then the following properties hold:
 > 1. $\d_{x}f\colon T_{x}M\to\R$ of $f$ at point $x\in M$ satisfies $(\d_{x}f)(v)=v(f)$;
 > 2. $\d_{x}F\colon T_{x}M\to T_{F(x)}M$ is linear;
-> 3. 
+> 3. $\d_{x}(G\circ F)=\d_{F(x)}G \circ \d_{x}F$ (chain rule);
+> 4. $\d_{x}\id_{M}=\id_{T_{x}M}$;
+> 5. If $F$ is a diffeomorphism, then $\d_{x}F$ is an isomorphism with inverse $\d_{F(x)}F^{-1}$.
+
+> [!proof]
+> For 1, suppose $h\colon \R \to \R$ is smooth 
+> For 2, we simply check $$ \d_{p}F(\lambda v+w)(f) = (\lambda v+w) (f\circ F) = \lambda v(f\circ F) + w(f\circ F) = (\lambda\d_{p}F(v)+\d_{p}F(w))(f). $$
+> 3 is similar by checking definition. Now, 4 is obvious and 5 follows from 2 and 3.
 > 
 
 
@@ -129,4 +136,4 @@ We shall check that the above is well-defined, and all three definitions are equ
 
 
 ## References and Useful Resources
-- [Intrinsic Geometry vs Extrinsic Geometry](https://www.youtube.com/watch?v=VHkL5HpL0HY&list=PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx&index=7)
+[Intrinsic Geometry vs Extrinsic Geometry](https://www.youtube.com/watch?v=VHkL5HpL0HY&list=PLJHszsWbB6hpk5h8lSfBkVrpjsqvUGTCx&index=7)
