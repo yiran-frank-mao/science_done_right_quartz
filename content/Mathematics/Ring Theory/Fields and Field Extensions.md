@@ -62,12 +62,16 @@ Here are the three most important classes of fields:
 > - More generally, let $\alpha_1, \dots, \alpha_k$ be elements of an extension field $K/F$, which are algebraic over $F$. The ring $F[\alpha_1, \dots, \alpha_k]$ is equal to the field $F(\alpha_1, \dots, \alpha_k)$.
 >  
 
-*Proof*  Let $\varphi\colon F[x]\to K$ be the map, as $f$ is irreducible, the ideal $(f)$ is maximal, and $(f)\subseteq \ker \varphi$ so $(f)=\ker\varphi$. Then by the first isomorphism theorem, $F[x]/(f)\cong F[\alpha]$, is a field. The second statement follows from induction: $$F[\alpha_1,\ldots,\alpha_k]=F[\alpha_1,\ldots,\alpha_{k-1}][\alpha_k]=F(\alpha_1,\ldots,\alpha_{k-1})\left[\alpha_k\right]=F(\alpha_1,\ldots,\alpha_n).$$$\square$
+> [!proof]
+> Let $\varphi\colon F[x]\to K$ be the map, as $f$ is irreducible, the ideal $(f)$ is maximal, and $(f)\subseteq \ker \varphi$ so $(f)=\ker\varphi$. Then by the first isomorphism theorem, $F[x]/(f)\cong F[\alpha]$, is a field. The second statement follows from induction: $$F[\alpha_1,\ldots,\alpha_k]=F[\alpha_1,\ldots,\alpha_{k-1}][\alpha_k]=F(\alpha_1,\ldots,\alpha_{k-1})\left[\alpha_k\right]=F(\alpha_1,\ldots,\alpha_n).$$
+> 
 
 > [!proposition] 
 > Let $\alpha$ be an algebraic element over $F$, and let $f(x)$ be the irreducible polynomial for $\alpha$ over $F$. If $f(x)$ has degree $n$, i.e., if $\alpha$ has degree $n$ over $F$, then $\{1, \alpha, \ldots, \alpha^{n-1}\}$ is a basis for $F(\alpha)$ as a vector space over $F$. ^e3b5a6
 
-*Proof*  Firstly, it is obvious to see that $F(\alpha)$ is a vector space over $F$, particularly, it is spanned by $\{1,\alpha,\ldots,\alpha^{n-1}\}$. Suppose there is a linear dependence relation $$a_{0}+a_{1}\alpha+\cdots+a_{n-1}\alpha^{n-1}=0,$$where not all $a_{i}$ are zero, then it contradicts the minimality of $f$ by division with remainder. $\square$
+> [!proof]
+> Firstly, it is obvious to see that $F(\alpha)$ is a vector space over $F$, particularly, it is spanned by $\{1,\alpha,\ldots,\alpha^{n-1}\}$. Suppose there is a linear dependence relation $$a_{0}+a_{1}\alpha+\cdots+a_{n-1}\alpha^{n-1}=0,$$where not all $a_{i}$ are zero, then it contradicts the minimality of $f$ by division with remainder.
+> 
 
 <u><b>e.g.</b></u>  Suppose $\omega=e^{2\pi i/3}$. Then $\{1,\omega\}$ is a basis for $\Q(\omega)$ over $\Q$.
 
@@ -77,12 +81,16 @@ Here are the three most important classes of fields:
 > [!proposition] 
 > Let $F$ be a field, and let $\alpha$ and $\beta$ be elements of field extensions $K/F$ and $L/F$. Suppose that $\alpha$ and $\beta$ are algebraic over $F$. There is an $F$-isomorphism of fields $\sigma\colon F(\alpha) \to F(\beta)$ that sends $\alpha \mapsto \beta$ if and only if the irreducible polynomials for $\alpha$ and $\beta$ over $F$ are equal.
 
-*Proof*  Let the shared irreducible polynomial be $f$, then $$F(\alpha)\cong F[x]/(f)\cong F(\beta)$$under the canonical isomorphisms. $\square$
+> [!proof]
+> Let the shared irreducible polynomial be $f$, then $$F(\alpha)\cong F[x]/(f)\cong F(\beta)$$under the canonical isomorphisms.
+> 
 
 > [!proposition] 
 > Let $\varphi\colon K \to K'$ be an $F$-isomorphism, and let $f\in F[x]$. Let $\alpha$ be a root of $f$ in $K$, and let $\alpha' = \varphi(\alpha)$ be its image in $K'$. Then $\alpha'$ is also a root of $f$.
 
-*Proof*  Suppose $f(x)=\sum_{i=0}^{n}a_{i}x^{i}$, then $$f(\alpha)=\sum_{i=0}^{n}a_{i}\alpha^{i}=0\implies \sum_{i=0}^{n}a_{i}\varphi(\alpha)^{i}=0.$$$\square$
+> [!proof]
+> Suppose $f(x)=\sum_{i=0}^{n}a_{i}x^{i}$, then $$f(\alpha)=\sum_{i=0}^{n}a_{i}\alpha^{i}=0\implies \sum_{i=0}^{n}a_{i}\varphi(\alpha)^{i}=0.$$
+> 
 
 ## Degrees of Field Extensions
 
@@ -100,14 +108,18 @@ Now we generalize the idea of [[Fields and Field Extensions#^e3b5a6|the proposit
 > - If $K/F$ is a finite extension, then every element of $K$ is algebraic over $F$.
 >   ^02e23e
 
-*Proof*  If $[K:F]=1$, then the set $\{1\}$ is a basis of $K$ over $F$, so $K=F$. If $\alpha\in K$ has degree $1$ over $F$, then its minimal polynomial must be $x-\alpha$, so $\alpha\in F$, and vice versa. 
-For a finite extension $K/F$, we can choose a basis $\{\alpha_{1}, \alpha_{2},\cdots, \alpha_{n}\}$, then $K=F(\alpha_{1},\alpha_{2},\cdots,\alpha_{n})$. 
-For the last one, assume there is a transcendental element $a\in K$. Then there holds $F\subset F[a]\subseteq K$. Note that $F[a]\cong F[x]$ has infinite degree, so $\deg_{F} K=\infty$, which is a contradiction. $\square$
+> [!proof]
+> If $[K:F]=1$, then the set $\{1\}$ is a basis of $K$ over $F$, so $K=F$. If $\alpha\in K$ has degree $1$ over $F$, then its minimal polynomial must be $x-\alpha$, so $\alpha\in F$, and vice versa. 
+> For a finite extension $K/F$, we can choose a basis $\{\alpha_{1}, \alpha_{2},\cdots, \alpha_{n}\}$, then $K=F(\alpha_{1},\alpha_{2},\cdots,\alpha_{n})$. 
+> For the last one, assume there is a transcendental element $a\in K$. Then there holds $F\subset F[a]\subseteq K$. Note that $F[a]\cong F[x]$ has infinite degree, so $\deg_{F} K=\infty$, which is a contradiction.
+> 
 
 > [!proposition]
 > $F\subset K$ are fields. Suppose $\alpha\in K$ is algebraic over $F$. Then $\deg_{F}(F(\alpha))=n$ if and only if the minimal polynomial of $\alpha$ is of degree $n$. 
 
-*Proof*  Let $f(x)$ be the minimal polynomial of $\alpha$ over $F$. Then $F[\alpha]\cong F[x]/(f(x))$, so $\deg_{F}(F[\alpha])=\deg f(x)=n$. $\square$
+> [!proof]
+> Let $f(x)$ be the minimal polynomial of $\alpha$ over $F$. Then $F[\alpha]\cong F[x]/(f(x))$, so $\deg_{F}(F[\alpha])=\deg f(x)=n$.
+> 
 
 > [!proposition]
 > Assume that the field $F$ does not have [[Ring Homomorphisms and Ideals#^2bfbd8|characteristic]] $2$, that is, $1 + 1 \ne 0$ in $F$. Then any extension $K$ of degree $2$ over $F$ can be obtained by adjoining a square root: $K = F(\delta)$, where $\delta^2 = d$ is an element of $F$. Conversely, if $\delta$ is an element of a field extension of $F$, and if $\delta^2$ is in $F$ but $\delta$ is not in $F$, then $F(\delta)$ is a quadratic extension of $F$.
@@ -116,11 +128,12 @@ For the last one, assume there is a transcendental element $a\in K$. Then there 
 > However, it is not true that all cubic extensions can be obtained by adjoining a cube root.
 > 
 
-
 > [!theorem] Multiplicative Property of the Degree
 > Suppose $F \subset K \subset A$, where $F$, $K$ are fields and $A$ is a ring. Then $$\deg_{F}A=\deg_{K}A \cdot \deg_{F} K.$$ ^ff28a3
 
-*Proof*  Suppose $\{a_{1},a_{2},\dots,a_{n}\}$ and $\{b_{1},b_{2},\dots,b_{m}\}$ are bases of $A$ over $K$ and $K$ over $F$ respectively. Then $\{a_{i}b_{j}:1\leq i\leq n, 1\leq j\leq m\}$ is a basis of $A$ over $F$. $\square$
+> [!proof]
+> Suppose $\{a_{1},a_{2},\dots,a_{n}\}$ and $\{b_{1},b_{2},\dots,b_{m}\}$ are bases of $A$ over $K$ and $K$ over $F$ respectively. Then $\{a_{i}b_{j}:1\leq i\leq n, 1\leq j\leq m\}$ is a basis of $A$ over $F$.
+> 
 
 One takeaway from the above theorem is that $\deg_{K}A$ has to divide $\deg_{F}A$. So we have the following corollaries:
 
@@ -130,13 +143,17 @@ One takeaway from the above theorem is that $\deg_{K}A$ has to divide $\deg_{F}A
 > [!corollary] 
 > Let $F\subset K\subset L$ be a sequence of field extensions. If an element $\alpha\in L$ is algebraic over $F$, then $\alpha$ is algebraic over $K$ and $\deg _{K}\alpha$ is at most $\deg_{F} \alpha$. ^69ac85
 
-*Proof*  Let $f$ be the minimal polynomial of $\alpha$ over $F$. Since $F\subset K$, $f$ is also a polynomial over $K$. Since $\alpha$ is a root of $f$, the minimal polynomial of $\alpha$ over $K$ divides $f$, so $\deg_{K}\alpha\leq \deg_{F}\alpha$. $\square$
+> [!proof]
+> Let $f$ be the minimal polynomial of $\alpha$ over $F$. Since $F\subset K$, $f$ is also a polynomial over $K$. Since $\alpha$ is a root of $f$, the minimal polynomial of $\alpha$ over $K$ divides $f$, so $\deg_{K}\alpha\leq \deg_{F}\alpha$.
+> 
 
 > [!corollary]
 > Let $K$ and $K'$ be finite extensions of $F$, and let $L$ denote the field generated by the two fields $K$ and $F'$ together. Let $[L : F] = k$, $[K : F] = m$ and $[K' : F] = n$. Then $m$ and $n$ divide $k$, and $k \leq mn$.
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/field_extensions.svg" style="width:25%;"/>
 
-*Proof*  The multiplicative property shows that $m$ and $n$ divides $k$. Now suppose $K'=F(\beta)$. Then [[Fields and Field Extensions#^69ac85|the corollary]] shows that $\deg_{K}L=\deg_{K}\beta \leq \deg_{F}\beta=n$, similarly $\deg_{K'}L\leq m$, so $k=\deg_{K}L\cdot \deg_{F}K\leq mn$. The general case follows by induction. $\square$
+> [!proof]
+> The multiplicative property shows that $m$ and $n$ divides $k$. Now suppose $K'=F(\beta)$. Then [[Fields and Field Extensions#^69ac85|the corollary]] shows that $\deg_{K}L=\deg_{K}\beta \leq \deg_{F}\beta=n$, similarly $\deg_{K'}L\leq m$, so $k=\deg_{K}L\cdot \deg_{F}K\leq mn$. The general case follows by induction.
+> 
 
 So one can apply the above proposition to help to find the minimal polynomial of an algebraic element over a field.
 
@@ -156,7 +173,11 @@ So one can apply the above proposition to help to find the minimal polynomial of
 > [!theorem]
 > Let $P$ be a constructible point in the plane. Then there is a chain of field extensions $\Q\subset F_1\subset F_2\subset \cdots \subset F_{n}=K\subset \R$ such that the coordinates of $P$ are in $K$, and each extension $F_{i+1}/F_{i}$ is a quadratic extension.
 
-*Proof Ideal*  The points gained from the ruler and compass constructions can be described by the intersection of lines and circles, which leads to quadratic equations. Thus, the coordinates of any constructible point can be expressed in terms of a sequence of quadratic extensions starting from $\Q$. For details of the proof, see [Artin's Sec. 15.5](https://www.pearson.com/en-us/subject-catalog/p/algebra-classic-version/P200000006078/9780134689609). $\square$
+> [!proof] Proof Ideal
+> The points gained from the ruler and compass constructions can be described by the intersection of lines and circles, which leads to quadratic equations. Thus, the coordinates of any constructible point can be expressed in terms of a sequence of quadratic extensions starting from $\Q$. For details of the proof, see [Artin's Sec. 15.5](https://www.pearson.com/en-us/subject-catalog/p/algebra-classic-version/P200000006078/9780134689609).
+> 
+
+The following is a direct consequence of the above theorem:
 
 > [!corollary]
 > Let $a$ be a constructible real number. Then $a$ is algebraic over $\Q$ and the degree of $a$ over $\Q$ is a power of $2$.

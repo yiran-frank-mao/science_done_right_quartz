@@ -87,7 +87,7 @@ Then the characterization of Galois extensions follows immediately:
 
 ## The Main Theorem
 
-> [!theorem] Main Theorem of Galois Theory
+> [!theorem] Fundamental Theorem of Galois Theory
 > Let $K\supset F$ be a Galois extension. Let $G$ be its Galois group. There is a one-to-one correspondence between the subgroups of $G$ and the intermediate fields $L$ such that $F\subset L\subset K$. The correspondence is given by $H\mapsto K^{H}$, where $K^{H}$ is the fixed field of $H$, or conversely $L\mapsto \Gal(K/L)$, sending an intermediate field $L$ to its Galois group.
 
 > [!theorem] 

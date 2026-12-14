@@ -32,12 +32,29 @@ updated: 2024-09-17
 - The order type of $(\Z,\leq)$ and $(\Q,\leq)$ are usually denoted as $\pi$ and $\eta$ respectively, and $\pi\neq \eta$, though both sets are countably infinite;
 - The order type of $\newcommand{\N}{\mathbb{N}}(\N,\leq)$ is denoted as $\omega$. Note that $(\N,\leq)$ is well ordered, so $\omega$ is an ordinal.
 
-> [!definition] Upper Bound
-> Let $X$ be a nonempty partially ordered set and $A ⊂ X$ is a totally ordered subset. An upper bound for $A⊂X$ is an element $z ∈X$ such that $x ≤z$ for all $x ∈A$. 
+> [!definition] Upper Bound, Join and Lower Bound, Meet
+> Let $X$ be a nonempty partially ordered set and $A \subset X$ is a subset. An *upper bound* for $A\subset X$ is an element $z \in X$ such that $x \leq z$ for all $x \in A$. A *join (or supremum)* of $A$ is an upper bound $z$ of $A$ such that for any other upper bound $z'$ of $A$, we have $z \leq z'$. The join of $A$ is denoted as $\bigvee A$.
+> Dually, a *lower bound* for $A\subset X$ is an element $z \in X$ such that $z \leq x$ for all $x \in A$. A *meet (or infimum)* of $A$ is a lower bound $z$ of $A$ such that for any other lower bound $z'$ of $A$, we have $z' \leq z$. The meet of $A$ is denoted as $\bigwedge A$.
+
+> [!proposition]
+> Join and meet are unique if they exist.
+> 
+
+> [!proof]
+> Suppose $z_1$ and $z_2$ are two joins of $A$. Then $z_1$ is an upper bound of $A$, so $z_2 \leq z_1$. Similarly, $z_1 \leq z_2$, so by antisymmetry, we have $z_1 = z_2$. The proof for meet is similar.
+> 
 
 > [!definition] Maximal Element
-> A maximal element in a partially ordered set $X$ is an element $x ∈X$ such that $y ≥x$ for some $y ∈X$ implies $y = x$.
+> A *maximal element* in a partially ordered set $X$ is an element $x ∈X$ such that $y ≥x$ for some $y \in X$ implies $y = x$.
 
+> [!definition] Lattice
+> A *lattice* is a poset $(X,\leq)$ such that every pair of elements has a join and a meet. Equivalently, a lattice is a poset in which every finite subset has both a join and a meet.
+> 
+
+<u><b>e.g.</b></u>  
+- If $S$ is a set, then the power set $\mathcal{P}(S)$ with the partial order of inclusion is a lattice. The join of two subsets $A,B\subset S$ is their union $A\cup B$, and the meet is their intersection $A\cap B$;
+- If $n$ is a positive integer, define $\newcommand{\Div}{\mathrm{Div}}\Div(n)$ to be the set of all the positive divisors of $n$. Then $\Div(n)$ is a partially ordered set if one defines $d\leq d'$ to mean $d \mid  d'$. Here, $d \wedge d' = \gcd(d, d')$ and $d \vee d' = \lcm(d, d')$;
+- 
 
 > [!theorem] Zorn's Lemma
 > Let $X$ be a nonempty partially ordered set. If every totally ordered subset of $X$ has an upper bound in $X$, then $X$ has a maximal element. ^11e467
