@@ -8,8 +8,9 @@ updated: 2026-12-06
 > In a category $\mathsf{C}$, an object $0$ is *initial* or *coterminal* if there is a unique morphism $0\to C$ for all $C\in \mathsf{C}_{0}$. An object $1$ is *terminal* if there is a unique morphism $C\to 1$ for all $C\in \mathsf{C}_{0}$.
 > If an object is both initial and terminal, it is called a *zero object* or *null object*. A *pointed category* is one with a zero object, or more generally, isomorphic initial and terminal objects. ^a7dd74
 
-<u><b>e.g.</b></u>   
-- In $\mathsf{Set}$ the empty set $\emptyset$ is initial, and any singleton set $\{*\}$ is terminal. 
+<u><b>e.g.</b></u> 
+- In $\mathsf{Set}$ the empty set $\emptyset$ is initial, and any singleton set $\{*\}$ is terminal.
+- In $\mathsf{Top}$ the empty space $\emptyset$ is initial, and any one-point space is $\{*\}$ terminal.
 - In $\mathsf{Cat}$ the category $\mathsf{0}$ (no objects and no arrows) is initial, and the category $\mathsf{1}$ (one object and identity arrow) is terminal.
 - In $\mathsf{Group}$, the one element group is both initial and terminal, hence a zero object.
 - In $\mathsf{UnitalRing}$, $\Z$ is the initial object, and the trivial ring $\{0\}$ is the terminal object.
