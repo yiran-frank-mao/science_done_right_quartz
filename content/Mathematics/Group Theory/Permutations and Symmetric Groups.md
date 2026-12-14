@@ -29,29 +29,39 @@ Every permutation is essentially a bijection on a finite set, so we can compose 
 > 2. If two cycles are disjoint, then they commute.
 > 
 
-*Proof*  (1) is clear by checking that $(i_{1}~i_{2}~\cdots~i_{r})(i_{r}~i_{r-1}~\cdots~i_{1})$ is the identity permutation. For (2), if two cycles are disjoint, then they do not affect each other's elements, hence they commute. $\square$
+> [!proof]
+> (1) is clear by checking that $(i_{1}~i_{2}~\cdots~i_{r})(i_{r}~i_{r-1}~\cdots~i_{1})$ is the identity permutation. For (2), if two cycles are disjoint, then they do not affect each other's elements, hence they commute.
+> 
 
 > [!proposition] Cycle Decomposition
 > The *cycle decomposition* of a permutation $\pi$ is the product of the disjoint cycles in which $\pi$ can be expressed. Any permutation has a unique cycle decomposition (up to identity cycles).
 
-*Proof by Example*  We will demonstrate an example of finding the cycle decomposition of a permutation. This algorithm will stop because we are working in a finite set. Consider the permutation $\rho = \begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 \\ 5 & 6 & 1 & 7 & 3 & 2 & 4 \end{pmatrix}$, we claim that the cycle decomposition for $\rho$ is $\begin{pmatrix}1 & 5 & 3\end{pmatrix} \begin{pmatrix}2 & 6 \end{pmatrix} \begin{pmatrix}4 & 7 \end{pmatrix}$. We can start with the first element $1$, we have $\rho(1) = 5$, $\rho(5) = 3$, and $\rho(3) = 1$. Thus we have a cycle $\begin{pmatrix}1 & 5 & 3\end{pmatrix}$. Next, we can take the next smallest element not in the previous cycle, which is $2$. We have $\rho(2) = 6$ and $\rho(6) = 2$. Thus we have a cycle $\begin{pmatrix}2 & 6 \end{pmatrix}$. Finally, we can take the next smallest element not in any previous cycles, which is $4$. We have $\rho(4) = 7$ and $\rho(7) = 4$. Thus we have a cycle $\begin{pmatrix}4 & 7 \end{pmatrix}$. Therefore, we have found the cycle decomposition of $\rho$ to be $\begin{pmatrix}1 & 5 & 3\end{pmatrix} \begin{pmatrix}2 & 6 \end{pmatrix} \begin{pmatrix}4 & 7 \end{pmatrix}$. Note that cycle decomposition is unique because we require the cycles to be disjoint. Indeed, if we have two different decompositions, then we can pick the cycle that contains the smallest element, and it must be the same in both decompositions. Eventually, we will have found that the two decompositions are the same. $\square$
+> [!proof] Proof by Example
+> We will demonstrate an example of finding the cycle decomposition of a permutation. This algorithm will stop because we are working in a finite set. Consider the permutation $\rho = \begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 \\ 5 & 6 & 1 & 7 & 3 & 2 & 4 \end{pmatrix}$, we claim that the cycle decomposition for $\rho$ is $\begin{pmatrix}1 & 5 & 3\end{pmatrix} \begin{pmatrix}2 & 6 \end{pmatrix} \begin{pmatrix}4 & 7 \end{pmatrix}$. We can start with the first element $1$, we have $\rho(1) = 5$, $\rho(5) = 3$, and $\rho(3) = 1$. Thus we have a cycle $\begin{pmatrix}1 & 5 & 3\end{pmatrix}$. Next, we can take the next smallest element not in the previous cycle, which is $2$. We have $\rho(2) = 6$ and $\rho(6) = 2$. Thus we have a cycle $\begin{pmatrix}2 & 6 \end{pmatrix}$. Finally, we can take the next smallest element not in any previous cycles, which is $4$. We have $\rho(4) = 7$ and $\rho(7) = 4$. Thus we have a cycle $\begin{pmatrix}4 & 7 \end{pmatrix}$. Therefore, we have found the cycle decomposition of $\rho$ to be $\begin{pmatrix}1 & 5 & 3\end{pmatrix} \begin{pmatrix}2 & 6 \end{pmatrix} \begin{pmatrix}4 & 7 \end{pmatrix}$. Note that cycle decomposition is unique because we require the cycles to be disjoint. Indeed, if we have two different decompositions, then we can pick the cycle that contains the smallest element, and it must be the same in both decompositions. Eventually, we will have found that the two decompositions are the same.
+> 
 
 > [!proposition]
 > Suppose $\pi$ and $\rho$ are permutations then the cycle decomposition of the permutation $\pi\rho\pi^{−1}$ can be obtained from that of $\rho$ by replacing each $𝑖$ in the cycle decomposition of $\rho$ with $\pi(i)​$, that is $$\sigma(a_{i_1}\dots a_{i_k})\sigma^{−1}=(a_{\sigma(i_1)}\dots a_{\sigma(i_k)}).$$
 
-*Proof*  For any arbitrary $i\in \{1,\dots,n\}$, consider the effect of $\pi \rho \pi^{-1}$ on $\pi(i)$: $$ \pi \rho \pi^{-1} \left( \pi(i) \right)=\pi \rho \left(i\right)=\pi \left( \rho (i) \right) $$Observe that in the cycle decomposition of $\rho$, $i$ lies to the left of $\rho(i)$, hence $\pi(i)$ lies to the left of $\pi(\rho(i))$ in the cycle decomposition of $\pi \rho \pi^{-1}$. $\square$
+> [!proof]
+> For any arbitrary $i\in \{1,\dots,n\}$, consider the effect of $\pi \rho \pi^{-1}$ on $\pi(i)$: $$ \pi \rho \pi^{-1} \left( \pi(i) \right)=\pi \rho \left(i\right)=\pi \left( \rho (i) \right) $$Observe that in the cycle decomposition of $\rho$, $i$ lies to the left of $\rho(i)$, hence $\pi(i)$ lies to the left of $\pi(\rho(i))$ in the cycle decomposition of $\pi \rho \pi^{-1}$.
+> 
 
 ## The Symmetric Group
 
 > [!proposition]
 > The [[Groups, Order and Subgroups#^3bce31|order]] of $S_n$ is $n!$
 
-*Proof*  Clearly, there are $n!$ permutations of $n$ elements. $\square$
+> [!proof]
+> Clearly, there are $n!$ permutations of $n$ elements.
+> 
 
 > [!theorem]
 > The symmetric group $S_n$ is generated by transpositions. In particular, it is generated by [[Permutations and Symmetric Groups#^f26004|adjacent transpositions]]. ^013f0e
 
-*Proof*  By the cycle decomposition, it suffices to only consider a single cycles. We shall approach this by induction on the length. In fact, we have $$(a_{1},a_{2},\cdots,a_{k+1})=(a_{2},\cdots, a_{k+1})(a_{1}, a_{k+1}).$$ $\square$ 
+> [!proof]
+> By the cycle decomposition, it suffices to only consider a single cycles. We shall approach this by induction on the length. In fact, we have $$(a_{1},a_{2},\cdots,a_{k+1})=(a_{2},\cdots, a_{k+1})(a_{1}, a_{k+1}).$$
+> 
 
 > [!definition] Even Permutation & Odd Permutation
 > A permutation is an even permutation if the number of cycles of even length is even. And it is an odd permutation if the number of cycles of even length is odd. ^c116d4
@@ -59,58 +69,60 @@ Every permutation is essentially a bijection on a finite set, so we can compose 
 > [!proposition]
 > The sign map $\newcommand{\sgn}{\mathrm{sgn}}\sgn\colon S_n \to \{-1,1\}$ that sends an even permutation to $1$, an odd permutation to $-1$ is a [[Homomorphisms, Normal Subgroup & Conjugation#^concept-99cd09958525|group homomorphism]]. We call $\sgn(\pi)$ the *parity* of $\pi$. ^8ed9de
 
-*Proof*  It is easy to see this by counting the number of transpositions. Even permutation has even number of transpositions, and odd permutation has odd number of transpositions. Thus, the product of two even permutations is even, the product of two odd permutations is even, and the product of an even and an odd permutation is odd. $\square$
+> [!proof]
+> It is easy to see this by counting the number of transpositions. Even permutation has even number of transpositions, and odd permutation has odd number of transpositions. Thus, the product of two even permutations is even, the product of two odd permutations is even, and the product of an even and an odd permutation is odd.
+> 
 
 ## Alternating Group
 
 > [!definition] Alternating Group
 > The *alternating group* $A_{n}$ is the [[Mathematics/Group Theory/Groups, Order and Subgroups#^1ccb07|subgroup]] of $S_{n}$ consisting of all even permutations. In other words, it is the kernel of $\sgn$. ^a33b58
 
-*Proof*  We shall see that 
-
 > [!proposition]
 > $A_{n}\triangleleft S_{n}$ for all $n\geq 1$.
 > 
 
-*Proof*  This is a direct consequence of the fact that conjugation preserves length of cycles, and hence the parity of a permutation (alternatively, kernel is always a normal subgroup). $\square$
+> [!proof]
+> This is a direct consequence of the fact that conjugation preserves length of cycles, and hence the parity of a permutation (alternatively, kernel is always a normal subgroup).
+> 
 
 > [!proposition]
 > The only normal subgroups of $S_{4}$ are $\{(1)\}$, $V$, $A_{4}$, and $S_{4}$, where $V=\{(1),(12)(34),(13)(24),(14)(23)\}\cong \Z/2 \times \Z/2$.
 > 
 
-*Proof*  Clearly, $\{(1)\}$ and $S_4$ are normal subgroups. $A_4$ is normal by the above proposition. As $S_4$ is generated by adjacent transpositions, we only need to check $(12)V(12)^{-1}$, $(23)V(23)^{-1}$, and $(34)V(34)^{-1}$. In fact, by computation:
-
-$$
-\begin{aligned}
-(12)(12)(34)(12)^{-1}&=(12)(34),\\
-(12)(13)(24)(12)^{-1}&=(14)(23),\\
-(12)(14)(23)(12)^{-1}&=(13)(24);\\
-(23)(12)(34)(23)^{-1}&=(13)(24),\\
-(23)(13)(24)(23)^{-1}&=(12)(34),\\
-(23)(14)(23)(23)^{-1}&=(14)(23);\\
-(34)(12)(34)(34)^{-1}&=(12)(34),\\
-(34)(13)(24)(34)^{-1}&=(14)(23),\\
-(34)(14)(23)(34)^{-1}&=(13)(24).
-\end{aligned}
-$$
-
-So $V\triangleleft S_4$. We now show that they are the only normal subgroups.
-Suppose $H$ is a proper normal subgroup of $S_4$. Observe that any permutation in $S_4$ can only have the following five types of cycle decomposition:
-
-| Type | Cycle decomposition | Parity |
-| --- | --- | --- |
-| I | Identity (four 1-cycles) | Even |
-| II | One 2-cycle | Odd |
-| III | Two 2-cycles | Even |
-| IV | One 3-cycle | Even |
-| V | One 4-cycle | Odd |
-
-Suppose $H$ contains an odd permutation $\tau$, which can only be of type II or V. 
-- If $\tau$ is of type II, since all cycles of the same length are conjugate, $H$ will contain all transpositions, so $H=S_4$, yielding a contradiction;
-- If $\tau$ is of type V, then $H$ contains all 4-cycles. Note that 4-cycles generate $V$ (e.g. $(1234)(1234)=(13)(24)$), and further generate transpositions (e.g. $(14)(23)(1324)=(12)$), so $H=S_4$, yielding a contradiction as well.
-
-Therefore, $H\leq A_4$. That is, all elements are of type I, III, or IV. Now, if $H$ contains a 3-cycle, then it contains all of $V$ (e.g. $(123)(234)=(12)(34)$). That is, $H$ contains all even elements, so $H=A_4$; otherwise, $H=V$ or $\{(1)\}$.
-Therefore, in conclusion, all normal subgroups of $S_4$ are $\{(1)\}$, $V$, $A_{4}$, $S_{4}$.  $\square$
+> [!proof]
+> Clearly, $\{(1)\}$ and $S_4$ are normal subgroups. $A_4$ is normal by the above proposition. As $S_4$ is generated by adjacent transpositions, we only need to check $(12)V(12)^{-1}$, $(23)V(23)^{-1}$, and $(34)V(34)^{-1}$. In fact, by computation:
+> $$
+> \begin{aligned}\\
+> (12)(12)(34)(12)^{-1}&=(12)(34),\\
+> (12)(13)(24)(12)^{-1}&=(14)(23),\\
+> (12)(14)(23)(12)^{-1}&=(13)(24);\\
+> (23)(12)(34)(23)^{-1}&=(13)(24),\\
+> (23)(13)(24)(23)^{-1}&=(12)(34),\\
+> (23)(14)(23)(23)^{-1}&=(14)(23);\\
+> (34)(12)(34)(34)^{-1}&=(12)(34),\\
+> (34)(13)(24)(34)^{-1}&=(14)(23),\\
+> (34)(14)(23)(34)^{-1}&=(13)(24).
+> \end{aligned}
+> $$
+> So $V\triangleleft S_4$. We now show that they are the only normal subgroups.
+> Suppose $H$ is a proper normal subgroup of $S_4$. Observe that any permutation in $S_4$ can only have the following five types of cycle decomposition:
+> 
+> | Type | Cycle decomposition | Parity |
+> | --- | --- | --- |
+> | I | Identity (four 1-cycles) | Even |
+> | II | One 2-cycle | Odd |
+> | III | Two 2-cycles | Even |
+> | IV | One 3-cycle | Even |
+> | V | One 4-cycle | Odd |
+> 
+> Suppose $H$ contains an odd permutation $\tau$, which can only be of type II or V. 
+> - If $\tau$ is of type II, since all cycles of the same length are conjugate, $H$ will contain all transpositions, so $H=S_4$, yielding a contradiction;
+> - If $\tau$ is of type V, then $H$ contains all 4-cycles. Note that 4-cycles generate $V$ (e.g. $(1234)(1234)=(13)(24)$), and further generate transpositions (e.g. $(14)(23)(1324)=(12)$), so $H=S_4$, yielding a contradiction as well.
+> 
+> Therefore, $H\leq A_4$. That is, all elements are of type I, III, or IV. Now, if $H$ contains a 3-cycle, then it contains all of $V$ (e.g. $(123)(234)=(12)(34)$). That is, $H$ contains all even elements, so $H=A_4$; otherwise, $H=V$ or $\{(1)\}$.
+> Therefore, in conclusion, all normal subgroups of $S_4$ are $\{(1)\}$, $V$, $A_{4}$, $S_{4}$.
+> 
 
 > [!lemma]
 > For $n\geq 5$, $A_{n}$ is generated by length 3 cycles.

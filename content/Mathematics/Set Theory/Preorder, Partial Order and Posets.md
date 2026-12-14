@@ -54,7 +54,7 @@ updated: 2024-09-17
 <u><b>e.g.</b></u>  
 - If $S$ is a set, then the power set $\mathcal{P}(S)$ with the partial order of inclusion is a lattice. The join of two subsets $A,B\subset S$ is their union $A\cup B$, and the meet is their intersection $A\cap B$;
 - If $n$ is a positive integer, define $\newcommand{\Div}{\mathrm{Div}}\Div(n)$ to be the set of all the positive divisors of $n$. Then $\Div(n)$ is a partially ordered set if one defines $d\leq d'$ to mean $d \mid  d'$. Here, $d \wedge d' = \gcd(d, d')$ and $d \vee d' = \lcm(d, d')$;
-- 
+- If $\newcommand{\H}{\mathcal{H}}\H$ is a [[Mathematics/Functional Analysis/Hilbert Spaces#^concept-309eb44da4da|Hilbert space]], then the set of orthogonal projections $P(\H)\subset B(\H)$ 
 
 > [!theorem] Zorn's Lemma
 > Let $X$ be a nonempty partially ordered set. If every totally ordered subset of $X$ has an upper bound in $X$, then $X$ has a maximal element. ^11e467
