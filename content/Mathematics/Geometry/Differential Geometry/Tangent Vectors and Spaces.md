@@ -5,10 +5,10 @@ updated: 2026-12-08
 ## Definition by Tangent Curves
 
 >[!definition] Tangent Curve
->Fix an $n$-manifold $M$ and a point $\newcommand{\d}{\mathrm{d}} \newcommand{\pddf}[2]{\frac{\partial#1}{\partial#2}} p \in M$. A tangent curve based at $p\in M$ is a smooth map $\gamma \colon I \to M$ sending $0 \mapsto p$, where $\newcommand{\R}{\mathbb{R}}I \subseteq \R$ is an open neighbourhood of $0$.
+> Fix an $n$-manifold $M$ and a point $\newcommand{\d}{\mathrm{d}} \newcommand{\pddf}[2]{\frac{\partial#1}{\partial#2}} p \in M$. A *tangent curve* based at $p\in M$ is a smooth map $\gamma \colon I \to M$ sending $0 \mapsto p$, where $\newcommand{\R}{\mathbb{R}}I \subseteq \R$ is an open neighbourhood of $0$.
+> Two tangent curves $\gamma_{1}$ and $\gamma_{2}$ based at $p$ are said to *agree to first order* if there exists a chart $\varphi$ around $p$ such that $$(\varphi\circ \gamma_{1})^{\prime}(0)=(\varphi\circ \gamma_{2})^{\prime}(0)$$We write $\pi_{p}^{\varphi}$ for the map $\gamma \mapsto (\varphi\circ\gamma)^{\prime}(0)$.
 
->[!definition] First Order Agreement
->On an $n$-manifold $M$, two tangent curves $\gamma_{1}$ and $\gamma_{2}$ based at $p$ are said to *agree to first order* if there exists a chart $\varphi$ around $p$ such that $$(\varphi\circ \gamma_{1})^{\prime}(0)=(\varphi\circ \gamma_{2})^{\prime}(0)$$We write $\pi_{p}^{\varphi}$ for the map $\gamma \mapsto (\varphi\circ\gamma)^{\prime}(0)$.
+^concept-9c6d98035253
 
 >[!lemma]
 >If $\gamma_{1}$ and $\gamma_{2}$ satisfy $\pi_{p}^{\varphi}(\gamma_{1})=\pi_{p}^{\varphi}(\gamma_{2})$, that is they agree to first order, then $\gamma_{1}$ and $\gamma_{2}$ agree to first order in any chart around $p$.
