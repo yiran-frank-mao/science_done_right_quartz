@@ -115,6 +115,11 @@ The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. 
 > Suppose $X$ is normal, and $A\subset X$ is a closed set, $U$ is an open neighbourhood of $A$. Then $X\setminus U$ is also a closed set, by normality, there exist disjoint open sets $V$ and $W$ such that $A\subset V$ and $X\setminus U\subset W$, in particular, $V\subset X\setminus W$. Then $\overline{V}\subset \overline{X\setminus W}=X\setminus W\subset U$.
 > Conversely, suppose $A,B\subset X$ are disjoint closed sets, then $X\setminus B$ is an open neighbourhood of $A$, so there exists an open neighbourhood $U$ of $A$ such that $\overline{U}\subset X\setminus B$, in particular, $U\cap B=\emptyset$. Similarly, there exists an open neighbourhood $V$ of $B$ such that $\overline{V}\subset X\setminus \overline{U}$, then $U$ and $V$ are disjoint open sets containing $A$ and $B$ respectively.
 
+> [!corollary] Shrinking Lemma
+> Let $X$ be a [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^concept-e6c260ed89a6|normal space]]. Then every indexed locally finite open cover $\{U_{\alpha}\}_{\alpha\in A}$ admits a locally finite open cover (of the same index set) $\{V_\alpha\}_{\alpha\in A}$ such that $\overline{V_{\alpha}}\subset U_{\alpha}$.
+> 
+
+
 > [!proposition]
 > [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0e2c3a1243de|Paracompact]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]] spaces are [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^concept-e6c260ed89a6|normal]]. In particular, all compact Hausdorff spaces are normal.
 > 
@@ -127,11 +132,13 @@ The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. 
 > A topological space $X$ is normal if and only if for any two disjoint closed sets $A,B\subset X$, there exists a continuous function $f\colon X\to [0,1]$ such that $f(A)=\{0\}$ and $f(B)=\{1\}$. ^d8e2c
 
 > [!corollary] Bump Functions
-> Suppose $X$ is a normal Hausdorff space, and $A\subset X$ is closed. Then for any open neighborhood $U$ of $A$, there exists a continuous function $f\colon X\to \R$ such that $f(A)=\{1\}$ and $\supp f \subset U$.
+> Suppose $X$ is a normal space, and $A\subset X$ is closed. Then for any open neighborhood $U$ of $A$, there exists a continuous function $f\colon X\to \R$ such that $f(A)=\{1\}$ and $\newcommand{\supp}{\operatorname{supp}}\supp f \subset U$.
 
+> [!proof]
+> Since $X$ is normal, we can choose an open set $V$ such that $A\subset V\subset \overline{V}\subset U$. By Urysohn's lemma, there exists a continuous function $f\colon X\to [0,1]$ such that $f(A)=\{1\}$ and $f(X\setminus V)=\{0\}$. Then $\{x\in X \mid f(x)\neq 0\}\subset V$, so $\supp f \subset \overline{V}\subset U$.
+> 
 
-
-
+### Continuous Partition of Unity
 
 > [!definition] Continuous Partition of Unity
 > Suppose $\mathcal{A} = \{U_{\alpha}\}_{\alpha \in A}$ is an open cover of $X$. A *(continuous) partition of unity* subordinate to the cover $\mathcal{A}$ is a collection of continuous functions $\{\rho_{\alpha}\colon X\to \R\}_{\alpha \in A}$ satisfying:
@@ -142,8 +149,14 @@ The $T_{n}$​ hierarchy is a way of classifying separation axioms in topology. 
 > 4. For each $x \in X$, $\sum_{\alpha \in A} \rho_{\alpha}(x) = 1$.
 > 
 
+> [!lemma]
+> Suppose $X$ is a topological space. Then $X$ is paracompact and normal, iff any indexed open cover $\{U_{\alpha}\}_{\alpha\in A}$ admits a locally finite open refinement $\{V_{\alpha}\}_{\alpha\in A}$, indexed by the same set $A$, such that $\overline{V_{\alpha}}\subset U_{\alpha}$ for all $\alpha\in A$.
+> 
+
+> [!proof]
+> Suppose $X$ is paracompact and normal. Then there exists a locally finite open refinement $\{W_{\beta}\}_{\beta\in B}$ of $\{U_{\alpha}\}_{\alpha\in A}$, together with an index function $f\colon B \to A$ so that $W_{\beta}\subset U_{f(\beta)}$. By normality and the shrinking lemma, there exists an open cover $\{Z_{\beta}\}_{\beta\in B}$ such that $\overline{Z_{\beta}}\subset W_{\beta}$ for all $\beta\in B$. Let $V_{\alpha}=\bigcup_{\beta\in f^{-1}(\alpha)} Z_{\beta}$, then $\overline{V_{\alpha}}=\overline{\bigcup_{\beta\in f^{-1}(\alpha)} Z_{\beta}}=\bigcup_{\beta\in f^{-1}(\alpha)} \overline{Z_{\beta}}\subset \bigcup_{\beta\in f^{-1}(\alpha)} W_{\beta} \subset U_{\alpha}$. 
+> Conversely, paracompactness follows immediately from the assumption. To establish normality, let $S$, $Y$ be disjoint closed sets in $X$. Consider the open cover $\{U_{1},U_{2}\}$ where $U_{1}=X\setminus S$ and $U_{2}=X\setminus Y$. By assumption, there exists a locally finite open refinement $\{V_{1},V_{2}\}$ of $\{U_{1},U_{2}\}$ such that $\overline{V_{1}}\subset U_{1}$ and $\overline{V_{2}}\subset U_{2}$. Then $X\setminus \overline{V_{1}}$ and $X\setminus \overline{V_{2}}$ are disjoint open sets containing $S$ and $Y$ respectively, so $X$ is normal.
+
 > [!theorem]
 > Let $X$ be paracompact Hausdorff space and $\mathcal{A} = \{U_{\alpha}\}_{\alpha \in A}$ an indexed open cover. Then there exists a continuous partition of unity subordinate to the cover $\mathcal{A}$.
 > 
-
-*Proof*  
