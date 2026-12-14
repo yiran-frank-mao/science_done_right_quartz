@@ -22,7 +22,7 @@ In this section, we develop bump functions and partitions of unity, which are to
 ## Applications of Partitions of Unity
 
 > [!corollary] Smooth Bump Functions
-> Let $M$ be a smooth manifold. For any closed subset $A\subseteq M$ and any open subset $U$ containing $A$, there exists a smooth bump function for $A$ supported in $U$. That is, a smooth function $\rho\colon M\to \R$ such that $\rho(x)=1$ for $x\in A$ and $\supp \rho \subset U$.
+> Let $M$ be a smooth manifold. For any closed subset $A\subseteq M$ and any open subset $U$ containing $A$, there exists a smooth bump function for $A$ supported in $U$. That is, a smooth function $\rho\colon M\to \R$ such that $\rho(x)=1$ for $x\in A$ and $\newcommand{\supp}{\operatorname{supp}}\supp \rho \subset U$.
 
 > [!proof]
 > Let $U_{0}=U$, $U_{1}=M\setminus A$, and $\mathcal{A}=\{U_{0},U_{1}\}$. Then we can find a partition of unity $\{\rho_{0},\rho_{1}\}$ subordinate to $\mathcal{A}$. Since $\rho_{1}(x)=0$ for $x\in A$, we have that $\rho_{0}(x)=1$ for $x\in A$. Moreover, the support of $\rho_{0}$ is contained in $U_{0}=U$.
