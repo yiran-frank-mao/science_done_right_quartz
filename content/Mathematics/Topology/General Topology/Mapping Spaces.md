@@ -48,3 +48,20 @@ One of the key features of the compact-open topology is that it plays nice with 
 > It suffices to show $\mu^{-1}(S(K,U))$ is open in $C(X,Y) \times C(Y,Z)$ for any compact $K \subset X$ and open $U \subset Z$. Without loss of generality, we can assume that $U$ is nonempty. Note that, $$\mu^{-1}(S(K,U)) = \{(f,g) \mid (g\circ f)(K) \subset U\} = \{(f,g) \mid f(K) \subset g^{-1}(U)\}.$$Pick some $(f,g) \in \mu^{-1}(S(K,U))$, then $f(K) \subset g^{-1}(U)$, and $g^{-1}(U)$ is open in $Y$. Since $Y$ is locally compact Hausdorff, by the [[Compactness of Topological Space#^c41752|compact neighbourhood lemma]], for any $y\in f(K)$, there exists a precompact open neighbourhood $W_{y}$ of $y$ such that $\overline{W_{y}}\subset g^{-1}(U)$. Note that $\{W_{y}\}_{y\in f(K)}$ covers the compact set $f(K)$, so there exists a finite subcover $\{W_{y_{1}},\dots , W_{y_{n}}\}$, and we can take $W=\bigcup_{i=1}^{n} W_{y_{i}}$, which is precompact open and satisfies $\overline{W}=\bigcup_{i=1}^{n}\overline{W_{y_{i}}}\subset g^{-1}(U)$. Thus, we have $(f,g)\in S(K,W)\times S(\overline{W}, U)\subset \mu^{-1}(S(K,U))$, so $\mu^{-1}(S(K,U))$ is open in $C(X,Y) \times C(Y,Z)$.
 > 
 
+> [!corollary]
+> Suppose $W,X,Y,Z$ are locally compact Hausdorff. 
+> 1. If $h\colon W\to X$ and $g\colon Y\to Z$ are continuous, then $f\mapsto g\circ f \circ h$ is continuous from $C(X,Y)$ to $C(W,Z)$;
+> 2. The evaluation map $\newcommand{\ev}{\operatorname{ev}}\ev\colon C(X,Y)\times X \to Y$, $(f,x)\mapsto f(x)$ is continuous.
+
+> [!proof]
+> For 1, we note that $f\mapsto g\circ f \circ h$ is the following composition: $$ C(X,Y) \xrightarrow{\cong} \{g\} \times C(X,Y) \times \{h\}\hookrightarrow C(Y,Z) \times C(X,Y)\times C(W,X) \xrightarrow{\mu\times \id} C(X,Z)\times C(W,X) \xrightarrow{\mu} C(W,Z) $$For 2, observe that $C(\{*\},X)\cong X$ by the homeomorphism $f\mapsto f(*)$, and $\ev$ is the composition $$C(X,Y)\times X \xrightarrow{\cong}C(X,Y)\times C(\{*\},X) \xrightarrow{\mu} C(\{*\},Y)\xrightarrow{\cong} Y.$$
+
+
+> [!proposition]
+> If $h\colon X \times Z \to Y$ is continuous, then the induced map $\tilde{h}\colon Z \to C(X,Y)$ is continuous. The converse is true if $X$ is [[Mathematics/Topology/General Topology/Compactness of Topological Space#^concept-0adb622702af|locally compact]] [[Mathematics/Topology/General Topology/Separation and Hausdorff Spaces#^f7bcc8|Hausdorff]].
+> 
+
+
+## Uniform and Compact Convergence Topology
+
+When the codomain $Y$ is a metric space, there are two other topologies on $Y^{X}$ that are useful in analysis.
