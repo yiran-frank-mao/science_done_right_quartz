@@ -59,16 +59,11 @@ Maybe the proof is not very clear, but the following example shows all the steps
 > [!definition] Splitting Field
 > A *splitting field* of a polynomial $f\in F[x]$ is a field extension $K$ of $F$ such that no proper subfields of $K$ can make $f$ split completely. ^concept-12eecb935785
 
-> [!proposition]
-> Splitting fields are unique up to isomorphism.
-> 
-
 <u><b>e.g.</b></u>  $f(x)=x^{p}-1\in F[x]$, 
 
-> [!theorem] Splitting Field Theorem
-> Suppose $K/F$ is a field extension. $K/F$ is a splitting field extension of a polynomial $f \in F[x]$ if and only if any irreducible polynomial $g\in F[x]$ has one root in $K$ implies that it splits completely in $K$.  ^232359
 
-*Proof*  We first show the forward direction, assuming that $K/F$ is a splitting field of $f\in F[x]$. 
+
+
 
 ### The Isomorphism Lifting Lemma
 
@@ -80,6 +75,22 @@ Given a field isomorphism $\varphi\colon F\to F'$, we can naturally lift it to a
 > 2. there exists one, but at most $n$, isomorphisms $\tilde{\varphi}\colon K\to K'$ such that $\tilde{\varphi}|_{F}=\varphi$.
 
 *Proof*  We prove by induction on $[K:F]$. The base case $[K:F]=1$ is equivalent to $K=F$, and the result is trivial. Now suppose that $[K:F]=n>1$. 
+
+
+> [!corollary]
+> Splitting fields are unique up to isomorphism.
+> 
+
+> [!corollary]
+> Suppose $K/F$ is a finite extension. Then there exists a polynomial $f\in F[x]$ such that $K$ is the splitting field of $f$ over $F$.
+
+
+> [!theorem] Splitting Field Theorem
+> Suppose $K/F$ is a field extension. $K/F$ is a splitting field extension of a polynomial $f \in F[x]$ if and only if any irreducible polynomial $g\in F[x]$ has one root in $K$ implies that it splits completely in $K$.  ^232359
+
+*Proof*  We first show the forward direction, assuming that $K/F$ is a splitting field of $f\in F[x]$. 
+
+
 
 ## Normal Extensions
 

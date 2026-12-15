@@ -32,32 +32,6 @@ So $\Gal(f)$ can be viewed as a [[Mathematics/Group Theory/Groups, Order and Sub
 > [!lemma]
 > Let $K\supset F$ be a finite field extension. If a polynomial $f\in F[x]$ is irreducible, then $\Gal(K/F)$ acts [[Group Actions#^065d30|transitively]] on its roots. 
 
-## Intermediate and Fixed Fields
-
-> [!definition] Fixed Field
-> Suppose $F$ is a field and $\newcommand{\Aut}{\operatorname{Aut}}G\leq \Aut(F)$ is a subgroup of the group of automorphisms of $F$. Then the *fixed field* of $G$, denoted $F^{G}$, is the set of elements in $F$ that are fixed by all automorphisms in $G$.
-> 
-
-It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the [[Mathematics/Ring Theory/Finite Fields#^concept-59c450b80dde|prime subfield]] of $F$.
-
-> [!lemma]
-> 
-
-
-> [!theorem] Fixed Field Theorem
-> Let $H$ be a finite group of automorphisms of a field $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its fixed field. Then $K/F$ is a Galois extension, and $H=\Gal(K/F)$
-> 
-
-It is clear that $K/F$ is a field extension. 
-
-<u><b>e.g.</b></u>  
-
-> [!theorem] Lüroth's theorem
-> Let $F$ be a subfield of the field $\C(t)$ of rational functions that contains $\C$ and is not $\C$ itself. Then $F$ is isomorphic to a field $\C(u)$ of rational functions.
-
-> [!definition] Intermediate Field
-> If $K$ is a field extension of $F$, an *intermediate field* $L$ is a field such that $F\subset L\subset K$. An intermediate field is *proper* if $L\neq F$ and $L\neq K$.
-
 ## Characterization of Galois Extensions
 
 Now we want to characterize Galois extensions. We will show that Galois extensions are precisely field extensions that are both [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^edfe0b|normal]] and [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^971fa1|separable]], and finally we will prove the main theorem of Galois theory, which gives a one-to-one correspondence between the intermediate fields and the subgroups of the Galois group.
@@ -65,7 +39,7 @@ Now we want to characterize Galois extensions. We will show that Galois extensio
 > [!lemma]
 > Suppose $K/F$ is a finite extension. Then 
 > $$ |\Gal(K/F)| \leq [K:F]_{\text{s}}\leq [K:F], $$
-> with the first equality holding iff $K/F$ is normal, the second equality holding iff $K/F$ is separable.
+> with the first equality holding iff $K/F$ is normal, the second equality holding iff $K/F$ is separable. ^e93146
 
 > [!proof]
 > Note that there is a canonical inclusion $\Phi\colon \Gal(K/F) \hookrightarrow \operatorname{Hom}(K/F,\overline{F}/F)$ given by composing an automorphism with the inclusion $\iota\colon K\hookrightarrow \overline{F}$. That is, $\Phi(\varphi)=\iota\circ \varphi$. $\Phi$ is clearly injective, so $|\Gal(K/F)| \leq [K:F]_{\text{s}}$. As both sets are finite, equality holds if and only if this $\Phi$ is surjective, if and only if every $F$-morphism $\sigma \colon K \hookrightarrow \overline{F}$ restricts to an $F$-automorphism of $K$, if and only if every $\sigma \colon K \hookrightarrow \overline{F}$ fixes $K$, if and only if $K/F$ is normal by [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^40da55|the corollary]]. 
@@ -78,26 +52,59 @@ Then the characterization of Galois extensions follows immediately:
 > A field extension $K/F$ is [[Fixed Fields and Galois Extensions#^0e5831|Galois]] if and only if it is [[Mathematics/Galois Theory/Symmetric Polynomial, Splitting Fields and Normal Extensions#^edfe0b|normal]] and [[Multiple Roots and Separable Extensions#^971fa1|separable]].
 > 
 
+> [!corollary]
+> Every finite extension $K\supset F$ is contained in a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]] iff it is [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^971fa1|separable]].
 
- 
-> [!theorem] Characterization of Galois Extensions
-> Let $K\supset F$ be a finite extension and let $G$ be its Galois group. The followings are equivalent:
-> - $K\supset F$ is a Galois extension;
-> - The fixed field $K^{G}$ is equal to $F$;
-> - $K$ is the splitting field over $F$.
+> [!proof]
+> Note that [[Multiple Roots and Separable Extensions#^a6e860|inseparable extensions cannot be contained in a separable extension]], so they cannot be contained in a Galois extension.
+> Conversely, every finite field extension is contained in a splitting field, so if $K/F$ is separable, then it is contained in a splitting field that is also separable, hence a Galois extension.
 > 
 
-> [!corollary]
-> One can deduce the following properties from the above theorem:
-> - Every finite extension $K\supset F$ is contained in a Galois extension.
+## Intermediate and Fixed Fields
+
+> [!definition] Fixed Field
+> Suppose $F$ is a field and $\newcommand{\Aut}{\operatorname{Aut}}G\leq \Aut(F)$ is a subgroup of the group of automorphisms of $F$. Then the *fixed field* of $G$, denoted $F^{G}$, is the set of elements in $F$ that are fixed by all automorphisms in $G$. ^concept-adc8799361e0
+
+It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the [[Mathematics/Ring Theory/Finite Fields#^concept-59c450b80dde|prime subfield]] of $F$.
+
+> [!proposition]
+> The following statements hold:
+> - 
 > - If $K\supset F$ is a Galois extension with Galois group $G$, and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $H$ of $K$ over $L$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $G$.
 > 
 
 > [!proof]
-> The first statement holds because every finite field extension is contained in a splitting field, which is a Galois extension. For the second statement, if $K\supset F$ is a Galois extension with Galois group $G$, then $K$ is a splitting field over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field over $L$, thus $K\supset L$ is also Galois. Let its Galois group be $H$, then $L=K^{H}$. So $K^{G}\subset K^{H}$, which means every automorphism in $H$ must fix every element in $K^{G}$, thus $H\subset G$, and furthermore, $H\leq G$.
+> For the second statement, if $K\supset F$ is a Galois extension with Galois group $G$, then $K$ is a splitting field over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field over $L$, thus $K\supset L$ is also Galois. Let its Galois group be $H$, then $L=K^{H}$. So $K^{G}\subset K^{H}$, which means every automorphism in $H$ must fix every element in $K^{G}$, thus $H\subset G$, and furthermore, $H\leq G$.
 > 
 
+
+> [!theorem] Fixed Field Theorem
+> Let $H$ be a finite group of automorphisms of a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-adc8799361e0|fixed field]]. Then $K/F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]], and $H=\Gal(K/F)$.
+> 
+
+> [!proof]
+> It is clear that $K/F$ is a field extension. We denote $|H|=n$, and $H=\{\sigma_{1},\sigma_{2},\cdots,\sigma_{n}\}$ such that $\sigma_{o}=\id$ for some $1\leq o\leq n$.
+> We first prove $[K:F]\leq n$ by contradiction. If $[K:F]>n$, then there exists a linearly independent set $\{\alpha_{1},\cdots,\alpha_{n+1}\}\subset K$ over $F$. Consider the following homogeneous system of equations of $n+1$ variables $x_{1},\cdots, x_{n+1}$: $$ \begin{cases} \sigma_{1}(\alpha_{1})x_{1}+ &\cdots + \sigma_{1}(\alpha_{n+1}) x_{n+1}=0, \\ \sigma_{2}(\alpha_{1})x_{1}+ &\cdots + \sigma_{2}(\alpha_{n+1}) x_{n+1}=0, \\ &\vdots \\ \sigma_{n}(\alpha_{1})x_{1}+ &\cdots + \sigma_{n}(\alpha_{n+1}) x_{n+1}=0.  \end{cases}  $$These are $n$ equations in $n+1$ unknowns, so there exists a nontrivial solution. We choose a nontrivial solution $\beta_{1},\cdots,\beta_{r},0\cdots,0$ with the smallest number $r$ of nonzero components. Without loss of generality, we may assume that $\beta_{1}=1$^[otherwise, we can always multiply them by $\beta_{1}^{-1}$]. Observe that if every $\beta_{i}$'s are in $F$, then the $o$th relation $$ \alpha_{1} \beta_{1} + \cdots +\alpha_{n+1} \beta_{n+1}=0 $$would contradict the linear independence of $\{\alpha_{1},\cdots,\alpha_{n+1}\}$ over $F$. So there is at least one $\beta_{k}\in K\setminus F$. Now, pick some $\tau\in H$ such that $\tau(\beta_{k})\neq \beta_{k}$. Applying $\tau$ to every entry of the solution, we obtain $(\tau(\beta_{1}),\tau(\beta_{2}),\cdots,\tau(\beta_{n+1}))$. Note that this is also a solution to the system of equations^[Left multiplication by $\tau$ is a bijection $H\to H$], so the difference $$ (\beta_{1}-\tau(\beta_{1}),\cdots,\beta_{n+1}-\tau(\beta_{n+1})) $$is also a solution. Its first entry is $1-\tau(1)=0$, so it must have strictly fewer nonnzero entries than the original solution $\beta_{1},\cdots,\beta_{r},0\cdots,0$, contradicting the minimality of $r$. Therefore, we have $[K:F]\leq n$.
+> Now, it remains to show that $[K:F]\geq n$. We still proceed by contradiction, assuming that $[K:F]<n$. Then $\newcommand{\End}{\operatorname{End}}\dim \End_{F}(K)< n^{2}$, in particular, any $n$ operators in $\End_{F}(K)$ must be $K$-linearly dependent. Note that each $\sigma_{i}$ restricts to an $F$-linear map $K\to K$, so there would exist $\lambda_{1},\cdots,\lambda_{n}\in K$ that are not all zeros such that $$ \lambda_{1}\sigma_{1}+\cdots+\lambda_{n}\sigma_{n}=0 \in \End_{F}(K). $$By [[Mathematics/Representation Theory/Definitions of Group Representations#^concept-cf09ef9929ba|Dedekind's theorem]], this is impossible because $\sigma_{1},\cdots,\sigma_{n}$ restrict to distinct [[Definitions of Group Representations#^a38dbc|linear characters]] of $K^{\times}$.
+> Therefore, $|H|=[K:F]$. Moreover, every $\sigma\in H$ is an $F$-automorphism of $K$, so $H\subset \Gal(K/F)$. Since $|H|=[K:F]$, we must have $|\Gal(K/F)|\leq[K:F]$ by [[Fixed Fields and Galois Extensions#^e93146|the lemma]], and thus $H=\Gal(K/F)$.
+
+<u><b>e.g.</b></u>  
+
+> [!corollary] 
+> Let $K\supset F$ be a finite extension and let $G$ be its Galois group. The followings are equivalent:
+> - $K\supset F$ is a Galois extension;
+> - The fixed field $K^{G}$ is equal to $F$.
+> - $K$ is a splitting field of some separable polynomial $f(x) \in F[x]$.
+> 
+
+> [!theorem] Lüroth's theorem
+> Let $F$ be a subfield of the field $\C(t)$ of rational functions that contains $\C$ and is not $\C$ itself. Then $F$ is isomorphic to a field $\C(u)$ of rational functions.
+
 ## The Main Theorem
+
+> [!definition] Intermediate Field
+> If $K$ is a field extension of $F$, an *intermediate field* $L$ is a field such that $F\subset L\subset K$. $L/F$ is called a *subextension* of $K/F$.
+> An intermediate field is *proper* if $L\neq F$ and $L\neq K$.
 
 > [!theorem] Fundamental Theorem of Galois Theory
 > Let $K\supset F$ be a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]]. Let $G$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-cd54e458972f|Galois group]]. Then the map $H\mapsto K^{H}$, where $K^{H}$ is the fixed field of $H\leq G$ is a monotone isomorphism between the [[Preorder, Partial Order and Posets#^concept-38ae7b176a80|opposite]] [[Mathematics/Set Theory/Preorder, Partial Order and Posets#^concept-f1d9848b4b94|lattice]] of subgroups of $G$ and the lattice of intermediate fields of $F\subset K$. Its inverse is given by $L\mapsto \Gal(K/L)$. Moreover, 

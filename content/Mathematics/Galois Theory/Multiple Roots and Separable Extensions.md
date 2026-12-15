@@ -11,25 +11,32 @@
 > Let $f$ be a polynomial with coefficients in a field $F$, and $K/F$ be a field extension. $\alpha\in K$ is a multiple root if and only if it is a root of $f$ and also a root of $f'$.
 > In other words, $f$ has no multiple roots if and only if $f$ and its (formal) derivative $f'$ are coprime in $F[x]$.
 
-*Proof*  Suppose that $\alpha$ is a root of $f$, say $f(x)=(x-\alpha)g(x)$. Then by the product rule of differentiation, we have $$f'(x)=(x-\alpha)g'(x)+g(x),$$hence $f'(\alpha)=0$ if and only if $g(\alpha)=0$, if and only if $(x-\alpha)^2$ divides $f(x)$. $\square$
+> [!proof]
+> Suppose that $\alpha$ is a root of $f$, say $f(x)=(x-\alpha)g(x)$. Then by the product rule of differentiation, we have $$f'(x)=(x-\alpha)g'(x)+g(x),$$hence $f'(\alpha)=0$ if and only if $g(\alpha)=0$, if and only if $(x-\alpha)^2$ divides $f(x)$. 
+> 
 
 <u><b>e.g.</b></u>  Consider the field $\mathbb{F}_p(t)$ of rational functions over the finite field $\mathbb{F}_p$. Define $f(x)=x^{p}-t\in \mathbb{F}_p(t)[x]$, then $f'(x)=0$, so $f$ and $f'$ are not coprime.
 
 > [!corollary]
 > Let $f(x)$ be a polynomial with coefficients in $F$. There exists a field extension $K$ of $F$ in which $f$ has a multiple root if and only if $f$ and $f'$ are not relatively prime.
 
-*Proof*  If $f$ has a multiple root in $K$, then $f$ and $f'$ have a common root in $K$, so they are not relatively prime in $K$ or $F$. Conversely, if $f$ and $f'$ are not relatively prime, then they have a common root in some field extension $K$, hence $f$ has a multiple root there. $\square$
+> [!proof]
+> If $f$ has a multiple root in $K$, then $f$ and $f'$ have a common root in $K$, so they are not relatively prime in $K$ or $F$. Conversely, if $f$ and $f'$ are not relatively prime, then they have a common root in some field extension $K$, hence $f$ has a multiple root there.
+> 
 
 > [!proposition] 
 > Let $f$ be an irreducible polynomial in $F[x]$, where $F$ is a field. Then $f$ has no multiple root in any field extension of $F$ unless the derivative $f'$ is the zero polynomial.
 
-*Proof*  We shall show that $f$ and $f'$ are relatively prime unless $f'$ is the zero polynomial. Since $f$ is irreducible, $f$ and $f'$ are not relatively prime if and only if $f\mid f'$. And unless $f'=0$, $f'$ should have degree no less than $\deg(f)$, however, $\deg(f')\leq \deg(f)$. Thus, $f'$ must be the zero polynomial. $\square$
+> [!proof]
+> We shall show that $f$ and $f'$ are relatively prime unless $f'$ is the zero polynomial. Since $f$ is irreducible, $f$ and $f'$ are not relatively prime if and only if $f\mid f'$. And unless $f'=0$, $f'$ should have degree no less than $\deg(f)$, however, $\deg(f')\leq \deg(f)$. Thus, $f'$ must be the zero polynomial.
 
 > [!corollary]
 > Let $f$ be an irreducible polynomial in $F[x]$, where $F$ is a field of characteristic zero, then $f$ has no multiple root in any field extension of $F$.
 > 
 
-*Proof*  In a field of characteristic zero, the derivative of a polynomial is never the zero polynomial. $\square$
+> [!proof]
+> In a field of characteristic zero, the derivative of a polynomial is never the zero polynomial.
+> 
 
 ## Separable Extensions
 
@@ -45,8 +52,26 @@
 
 <u><b>e.g.</b></u>  We will see that most extensions in real life is separable ([[Multiple Roots and Separable Extensions#^2ab654|see the following proposition]]), but here is one that is not: Consider the field $\mathbb{F}_p(t)$ of rational functions over the finite field $\mathbb{F}_p$. The polynomial $f(x)=x^{p}-t\in \mathbb{F}_p(t)[x]$ is irreducible, but $x^{p}-t=(x-t^{1/p})^{p}$ in the splitting field $\mathbb{F}_p(t^{1/p})$, because it is of characteristic $p$. Thus the extension $\mathbb{F}_p(t^{1/p})/\mathbb{F}_p(t)$ is not separable.
 
+The following proposition follows immediately from the definition:
+
 > [!proposition]
-> Every algebraic extension of a field of characteristic zero is separable, and every algebraic extension of a finite field is separable. ^2ab654
+> Every subextension of a separable extension is separable.
+> 
+
+^a6e860
+
+> [!definition] Perfect Field
+> A *perfect field* is a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $F$ for which every algebraic extension of $F$ is [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^971fa1|separable]].
+> 
+
+It turns out that perfect fields are fully classified and most number fields that we encounter in practice are perfect:
+
+> [!proposition]
+> A field $F$ is perfect if and only if it satisfies either of the following conditions:
+> 1. $F$ has characteristic zero;
+> 2. $F$ has characteristic $p>0$ and every element of $F$ is a $p$th power in $F$, i.e., for every $a\in F$, there exists $b\in F$ such that $b^{p}=a$.
+>
+> In particular, every finite field is perfect. ^2ab654
 
 > [!definition] Separable Degree
 > Suppose $K/F$ is a finite extension. The *separable degree* of $K/F$, denoted by $[K:F]_{\text{s}}$, is the number of $F$-morphisms $\tilde{\varphi}\colon K \hookrightarrow \overline{F}$, where $\overline{F}/F$ is an algebraic closure of $F$.

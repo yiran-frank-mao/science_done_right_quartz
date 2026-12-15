@@ -48,4 +48,6 @@ In particular, we have a natural isomorphism $\newcommand{\End}{\operatorname{En
 > Let $V$ be a finite-dimensional vector space, then the *trace* $\newcommand{\tr}{\operatorname{tr}}\tr$ of an operator in $\End(V)$ is defined as the composition 
 > $$ \tr\colon \End(V) \xrightarrow{\Phi} V^{*}\otimes V \xrightarrow{\ev} \K.$$
 
+^concept-aba4235d8faf
+
 <u><b>e.g.</b></u>  We see that it aligns with the usual definition of the trace of a matrix.
