@@ -18,7 +18,9 @@
 > If a pairing $\beta\colon V\otimes W \to \K$ is non-degenerate, then the two corresponding copairings uniquely agree.
 > 
 
-*Proof*  We denote the left copairing by $\gamma_{V}$, and the right copairing by $\gamma_{W}$. Then we have $$\newcommand{\id}{\operatorname{id}}\begin{aligned} \gamma_{V}&=(\id_{W} \otimes \id_{V}) \circ \gamma_{V} \\ &= (((\id_{W}\otimes \beta)\circ(\gamma_{W}\otimes \id_{W}))\otimes (\id_{V}\circ \id_{V}))\circ \gamma_{V} \\ &= (\id_{W}\otimes \beta \otimes \id_{V}) \circ (\gamma_{W}\otimes \id_{W}\otimes \id_{V}) \circ \gamma_{V}\\ &= (\id_{W}\otimes \beta \otimes \id_{V}) \circ (\gamma_{W}\otimes \id_{W}\otimes \id_{V}) \circ (\id_{\K}\otimes \gamma_{V}) \\ &= (\id_{W}\otimes \beta \otimes \id_{V}) \circ (\gamma_{W}\otimes \gamma_{V}).   \end{aligned}$$Similarly, we have $\gamma_{W}=(\id_{W}\otimes \beta \otimes \id_{V}) \circ (\gamma_{W}\otimes \gamma_{V})$. Therefore, $\gamma_{V}$ and $\gamma_{W}$ uniquely determine each other. $\square$
+> [!proof]
+> We denote the left copairing by $\gamma_{V}$, and the right copairing by $\gamma_{W}$. Then we have $$\newcommand{\id}{\operatorname{id}}\begin{aligned} \gamma_{V}&=(\id_{W} \otimes \id_{V}) \circ \gamma_{V} \\ &= (((\id_{W}\otimes \beta)\circ(\gamma_{W}\otimes \id_{W}))\otimes (\id_{V}\circ \id_{V}))\circ \gamma_{V} \\ &= (\id_{W}\otimes \beta \otimes \id_{V}) \circ (\gamma_{W}\otimes \id_{W}\otimes \id_{V}) \circ \gamma_{V}\\ &= (\id_{W}\otimes \beta \otimes \id_{V}) \circ (\gamma_{W}\otimes \id_{W}\otimes \id_{V}) \circ (\id_{\K}\otimes \gamma_{V}) \\ &= (\id_{W}\otimes \beta \otimes \id_{V}) \circ (\gamma_{W}\otimes \gamma_{V}).   \end{aligned}$$Similarly, we have $\gamma_{W}=(\id_{W}\otimes \beta \otimes \id_{V}) \circ (\gamma_{W}\otimes \gamma_{V})$. Therefore, $\gamma_{V}$ and $\gamma_{W}$ uniquely determine each other.
+> 
 
 > [!remark]+
 > This does not mean that left or right non-degeneracy implies the other. For example, let $\newcommand{\R}{\mathbb{R}}\beta\colon \R \otimes \R^{2} \to \R$ that maps $z \otimes (x,y) \mapsto zx$, and define a copairing $\gamma\colon \R \to \R^{2} \otimes \R$ by $1 \mapsto (1,0)\otimes 1$. Then $\beta$ is left non-degenerate:
@@ -28,8 +30,22 @@
 > 
 
 > [!corollary]
-> The obvious evaluation map $$V \otimes V^{*} \to \K, \qquad v \otimes \varphi \mapsto \varphi(v)$$ is nondegenerate if and only if $V$ is of finite dimension.
+> The obvious evaluation map $$\newcommand{\ev}{\operatorname{ev}}\ev\colon V \otimes V^{*} \to \K, \qquad v \otimes \varphi \mapsto \varphi(v)$$ is nondegenerate if and only if $V$ is of finite dimension.
  
 > [!proposition]
 > 
 > 
+
+## Intrinsic Trace
+
+Recall that 
+
+![[Tensors and Tensor Products#^7bda13]]
+
+In particular, we have a natural isomorphism $\newcommand{\End}{\operatorname{End}}\Phi\colon V^{*}\otimes V \to \End(V)$. Then for any finite-dimensional vector space we can define the trace of an operator intrinsically:
+
+> [!definition] Trace
+> Let $V$ be a finite-dimensional vector space, then the *trace* $\newcommand{\tr}{\operatorname{tr}}\tr$ of an operator in $\End(V)$ is defined as the composition 
+> $$ \tr\colon \End(V) \xrightarrow{\Phi} V^{*}\otimes V \xrightarrow{\ev} \K.$$
+
+<u><b>e.g.</b></u>  We see that it aligns with the usual definition of the trace of a matrix.

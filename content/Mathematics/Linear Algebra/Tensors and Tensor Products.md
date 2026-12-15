@@ -49,7 +49,7 @@ Tensors and tensor products are multilinear generalizations of vectors and matri
 ## Tensors as Multilinear Maps
 
 > [!theorem]
-> Suppose $U$ and $V$ are finite dimensional vector spaces. The tensor product space $U^{*}\otimes V$ of  [[Mathematics/Linear Algebra/Duality#^6c7627|dual space]] of $U$ and $V$ can be naturally identified with the space of linear maps $U\to V$. That is $$\Hom(U,V) \cong U^{*} \otimes V.$$ ^7bda13
+> Suppose $U$ and $V$ are finite dimensional vector spaces. The tensor product space $U^{*}\otimes V$ of  [[Mathematics/Linear Algebra/Duality#^6c7627|dual space]] of $U$ and $V$ can be naturally identified with the space of linear maps $U\to V$. That is $$\newcommand{\Hom}{\operatorname{Hom}}\Hom(U,V) \cong U^{*} \otimes V.$$ ^7bda13
 
 *Proof*  For any $\alpha\otimes v\in U^{*} \otimes V$, we can identify it with the linear map $\phi_{\alpha\otimes v} \colon U \to V$ given by $$\phi_{\alpha\otimes v}(u) = \alpha(u)v.$$ This extends to a linear map $\phi \colon U^{*} \otimes V \to \Hom(U,V)$. Note that if $\phi_{\sum_{i=1}^{n} \alpha_{i}\otimes v_{i}}$
 

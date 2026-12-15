@@ -8,7 +8,7 @@ We have seen that field extensions can be characterized by the polynomial ring m
 
 > [!definition] Galois Group
 > Suppose $K\supset F$ is a finite field extension. Then the *Galois group* $\newcommand{\Gal}{\operatorname{Gal}}\Gal(K/F)$ is the group of all [[Fields and Field Extensions#^72b6c5|$F$-automorphisms]] of $K$ (an $F$-automorphism is a [[Fields and Field Extensions#^72b6c5|field extension isomorphism]] $K\to K$).
-> Let $f\in F[x]$, then we write $\Gal(f)$ as the Galois group of the splitting field of $f$ over $F$.
+> Let $f\in F[x]$, then we write $\Gal(f)$ as the Galois group of the splitting field of $f$ over $F$. ^concept-cd54e458972f
 
 > [!definition] Galois Extension
 > A [[Fields and Field Extensions#^5dc4c8|finite]] [[Fields and Field Extensions#^498da8|extension]] $K\supset F$ is a *Galois extension* if the order of its Galois group $\Gal(K/F)$ is equal to the degree of the extension $[K:F]$. ^0e5831
@@ -38,11 +38,17 @@ So $\Gal(f)$ can be viewed as a [[Mathematics/Group Theory/Groups, Order and Sub
 > Suppose $F$ is a field and $\newcommand{\Aut}{\operatorname{Aut}}G\leq \Aut(F)$ is a subgroup of the group of automorphisms of $F$. Then the *fixed field* of $G$, denoted $F^{G}$, is the set of elements in $F$ that are fixed by all automorphisms in $G$.
 > 
 
-It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the prime subfield of $F$.
+It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the [[Mathematics/Ring Theory/Finite Fields#^concept-59c450b80dde|prime subfield]] of $F$.
+
+> [!lemma]
+> 
+
 
 > [!theorem] Fixed Field Theorem
-> Let $H$ be a finite group of automorphisms of a field $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its fixed field. Then $K$ is a finite extension of $F$, and its degree $[K:F]=|H|$, which is the [[Groups, Order and Subgroups#^3bce31|order]] of $H$.
+> Let $H$ be a finite group of automorphisms of a field $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its fixed field. Then $K/F$ is a Galois extension, and $H=\Gal(K/F)$
 > 
+
+It is clear that $K/F$ is a field extension. 
 
 <u><b>e.g.</b></u>  
 
@@ -61,8 +67,10 @@ Now we want to characterize Galois extensions. We will show that Galois extensio
 > $$ |\Gal(K/F)| \leq [K:F]_{\text{s}}\leq [K:F], $$
 > with the first equality holding iff $K/F$ is normal, the second equality holding iff $K/F$ is separable.
 
-*Proof*  Note that there is a canonical inclusion $\Phi\colon \Gal(K/F) \hookrightarrow \operatorname{Hom}(K/F,\overline{F}/F)$ given by composing an automorphism with the inclusion $\iota\colon K\hookrightarrow \overline{F}$. That is, $\Phi(\varphi)=\iota\circ \varphi$. $\Phi$ is clearly injective, so $|\Gal(K/F)| \leq [K:F]_{\text{s}}$. As both sets are finite, equality holds if and only if this $\Phi$ is surjective, if and only if every $F$-morphism $\sigma \colon K \hookrightarrow \overline{F}$ restricts to an $F$-automorphism of $K$, if and only if every $\sigma \colon K \hookrightarrow \overline{F}$ fixes $K$, if and only if $K/F$ is normal by [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^40da55|the corollary]]. 
-The second inequality is a direct consequence of [[Multiple Roots and Separable Extensions#^af041b|the isomorphism lifting lemma for separable extensions]]. $\square$
+> [!proof]
+> Note that there is a canonical inclusion $\Phi\colon \Gal(K/F) \hookrightarrow \operatorname{Hom}(K/F,\overline{F}/F)$ given by composing an automorphism with the inclusion $\iota\colon K\hookrightarrow \overline{F}$. That is, $\Phi(\varphi)=\iota\circ \varphi$. $\Phi$ is clearly injective, so $|\Gal(K/F)| \leq [K:F]_{\text{s}}$. As both sets are finite, equality holds if and only if this $\Phi$ is surjective, if and only if every $F$-morphism $\sigma \colon K \hookrightarrow \overline{F}$ restricts to an $F$-automorphism of $K$, if and only if every $\sigma \colon K \hookrightarrow \overline{F}$ fixes $K$, if and only if $K/F$ is normal by [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^40da55|the corollary]]. 
+> The second inequality is a direct consequence of [[Multiple Roots and Separable Extensions#^af041b|the isomorphism lifting lemma for separable extensions]]. 
+> 
 
 Then the characterization of Galois extensions follows immediately:
 
@@ -92,9 +100,8 @@ Then the characterization of Galois extensions follows immediately:
 ## The Main Theorem
 
 > [!theorem] Fundamental Theorem of Galois Theory
-> Let $K\supset F$ be a Galois extension. Let $G$ be its Galois group. There is a one-to-one correspondence between the subgroups of $G$ and the intermediate fields $L$ such that $F\subset L\subset K$. The correspondence is given by $H\mapsto K^{H}$, where $K^{H}$ is the fixed field of $H$, or conversely $L\mapsto \Gal(K/L)$, sending an intermediate field $L$ to its Galois group.
-
-> [!theorem] 
-> Let $K\supset F$ be a Galois extension with Galois group $G$, and let $L$ be the fixed field of a subgroup $H\leq G$. The extension $L\supset F$ is a Galois extension if and only if $H$ is a [[Homomorphisms, Normal Subgroup & Conjugation#^normal|normal subgroup]] of $G$. In this case, the Galois group $\Gal(L/F)$ is isomorphic to the quotient group $G/H$.
+> Let $K\supset F$ be a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]]. Let $G$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-cd54e458972f|Galois group]]. Then the map $H\mapsto K^{H}$, where $K^{H}$ is the fixed field of $H\leq G$ is a monotone isomorphism between the [[Preorder, Partial Order and Posets#^concept-38ae7b176a80|opposite]] [[Mathematics/Set Theory/Preorder, Partial Order and Posets#^concept-f1d9848b4b94|lattice]] of subgroups of $G$ and the lattice of intermediate fields of $F\subset K$. Its inverse is given by $L\mapsto \Gal(K/L)$. Moreover, 
+> - for any intermediate field $L$ and $H=\Gal(K/L)$, we have $[L:F]=[G:H]$;
+> - The extension $L\supset F$ is a Galois extension if and only if $H$ is a [[Homomorphisms, Normal Subgroup & Conjugation#^normal|normal subgroup]] of $G$. In this case, the Galois group $\Gal(L/F)$ is isomorphic to the quotient group $G/H$.
+> 
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/normal_subgroup_of_galois_group.svg" alt="normal_subgroup_of_galois_group" style="width:32%;"/> ^632791
-

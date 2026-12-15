@@ -24,7 +24,7 @@ updated: 2025-09-03
 **Proof**  We identify any $\varphi \in V^{*}$ by identifying its values on the basis vectors. Suppose $v_{1},v_{2}, \dots v_{n}$ form a basis for $V$. Then we have 
 
 > [!proposition]
-> There is a [[Naturality#^b8c1fd|natural isomorphism]] between $V$ and $(V^{*})^{*}$. That is, the double dual functor is naturally isomorphic to the identity functor on the category of vector spaces.
+> Suppose $V$ is finite dimensional. Then there is a [[Naturality#^b8c1fd|natural isomorphism]] between $V$ and $(V^{*})^{*}$. That is, the double dual functor is naturally isomorphic to the identity functor on the category of vector spaces.
 > 
 
 *Proof*  Define the [[Naturality#^d73db0|natural transformation]] $\newcommand{\id}{\mathrm{id}}\newcommand{\Vect}{\mathbf{Vect}}\eta\colon \id \Rightarrow (-)^{**}$ by $$\eta_{V}(v)(\alpha):=\alpha(v),\quad\text{for all }\alpha\in V^{*}, v\in V, V\in \Vect_{0}$$We shall check the following diagram commutes for any $V,W\in \Vect_{0}$:

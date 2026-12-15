@@ -12,8 +12,19 @@ updated: 2024-09-17
 > 
 > A *poset* is a set $A$ equipped with a partial order. ^concept-aae629aa5d29
 
-> [!definition] Total Order
-> A *total order* or *linear order* is a partial order that is also [[Relations and Functions#^f0a2cd|connected]]. ^a8688d
+> [!definition] Hasse Diagram
+> A *Hasse diagram* is a graphical representation of a finite [[Mathematics/Set Theory/Preorder, Partial Order and Posets#^concept-aae629aa5d29|poset]] $(X,\leq)$, in which the elements of $X$ are represented as vertices and the order relation is represented as edges. In a Hasse diagram, an edge is drawn from $x$ to $y$ if $x < y$ and there is no element $z$ such that $x < z < y$. The vertices are arranged so that if $x < y$, then $y$ is placed above $x$.
+> 
+
+<u><b>e.g.</b></u>  The following is the Hasse diagram of the poset $(\mathcal{P}(\{1,2,3,4\}),\subset)$:
+<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/Hasse_diagram_of_four_element_set.svg" style="width:32%;"/>
+
+> [!definition] Opposite Poset
+> The *opposite (or dual) poset* of a [[Mathematics/Set Theory/Preorder, Partial Order and Posets#^concept-aae629aa5d29|poset]] $(X,\leq)$ is the poset $(X,\leq_{\text{op}})$, where $x\leq_{\text{op}} y$ if and only if $y\leq x$. ^concept-38ae7b176a80
+
+> [!definition] Total Order & Chain
+> A *total order* or *linear order* is a partial order that is also [[Relations and Functions#^f0a2cd|connected]].
+> A *chain* is a subset of a poset that is a totally ordered set. ^a8688d
 
 <u><b>e.g.</b></u> The [[Number Systems#^5fea5c|real numbers]] $\R$ with their usual ordering $x ≤ y$ form a partially ordered set that is also linearly ordered: either $x ≤ y$ or $y ≤ x$ for any $x, y$.
 
@@ -21,6 +32,11 @@ updated: 2024-09-17
 > A function $m\colon A\to B$ between posets $(A,\leq_{A})$ and $(B,\leq_{B})$ is *monotone* if $$a\leq_Ab\implies m(a)\leq_{B}m(b).$$
 > This is the morphism between posets. An isomorphism between posets is a bijective monotone function such that its inverse is also monotonic. 
 > If there exists a monotonic isomorphism between two two posets, we say that they are *order isomorphic* or have the same *order type*. More formally, an *order type*, is an equivalence class of posets up to order isomorphism. ^893616
+
+> [!remark]
+> Note that a bijective monotone function can have a non-monotone inverse. For example, consider the following function that sends any $x$ to $x'$:
+> <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/monotone_function_has_no_monotone_inverse.svg" style="width:40%;"/>
+> We have $c'\leq b'$ but $c\nleq b$.
 
 > [!definition] Well Order & Ordinal
 > A total order is called a *well order* if every nonemty subset has a least element in this ordering. 
@@ -32,12 +48,6 @@ updated: 2024-09-17
 - The order type of $(\Z,\leq)$ and $(\Q,\leq)$ are usually denoted as $\pi$ and $\eta$ respectively, and $\pi\neq \eta$, though both sets are countably infinite;
 - The order type of $\newcommand{\N}{\mathbb{N}}(\N,\leq)$ is denoted as $\omega$. Note that $(\N,\leq)$ is well ordered, so $\omega$ is an ordinal.
 
-> [!definition] Hasse Diagram
-> A *Hasse diagram* is a graphical representation of a finite [[Mathematics/Set Theory/Preorder, Partial Order and Posets#^concept-aae629aa5d29|poset]] $(X,\leq)$, in which the elements of $X$ are represented as vertices and the order relation is represented as edges. In a Hasse diagram, an edge is drawn from $x$ to $y$ if $x < y$ and there is no element $z$ such that $x < z < y$. The vertices are arranged so that if $x < y$, then $y$ is placed above $x$.
-> 
-
-<u><b>e.g.</b></u>  The following is the Hasse diagram of the poset $(\mathcal{P}(\{1,2,3,4\}),\subset)$:
-<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/Hasse_diagram_of_four_element_set.svg" style="width:32%;"/>
 
 > [!definition] Upper Bound, Join and Lower Bound, Meet
 > Let $X$ be a nonempty partially ordered set and $A \subset X$ is a subset. An *upper bound* for $A\subset X$ is an element $z \in X$ such that $x \leq z$ for all $x \in A$. A *join (or supremum)* of $A$ is an upper bound $z$ of $A$ such that for any other upper bound $z'$ of $A$, we have $z \leq z'$. The join of $A$ is denoted as $\bigvee A$.
@@ -57,6 +67,8 @@ updated: 2024-09-17
 > [!definition] Lattice
 > A *lattice* is a poset $(X,\leq)$ such that every pair of elements has a join and a meet. Equivalently, a lattice is a poset in which every finite subset has both a join and a meet.
 > 
+
+^concept-f1d9848b4b94
 
 <u><b>e.g.</b></u>  
 - If $S$ is a set, then the power set $\mathcal{P}(S)$ with the partial order of inclusion is a lattice. The join of two subsets $A,B\subset S$ is their union $A\cup B$, and the meet is their intersection $A\cap B$;

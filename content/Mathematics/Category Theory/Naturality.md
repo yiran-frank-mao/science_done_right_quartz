@@ -33,7 +33,10 @@ updated: 2026-12-06
 >[!proposition] 
 > A [[Naturality#^d73db0|natural transformation]] is a [[Naturality#^b8c1fd|natural isomorphism]] if and only if it forms an [[Morphisms#^8927b3|isomorphism]] in the functor category.
 
-*Proof*  If $\alpha\colon F\Rightarrow G$ is a natural isomorphism, then each $\alpha_{X}$ has an inverse $\alpha_{X}^{-1}$. Define $\alpha^{-1}\colon G\Rightarrow F$ by $(\alpha^{-1})_{X}=\alpha_{X}^{-1}$. It is clear that $\alpha^{-1}$ is a natural transformation, and $\alpha\circ \alpha^{-1}=1_{G}$ and $\alpha^{-1}\circ \alpha=1_{F}$. Conversely, if $\alpha$ is an isomorphism in the functor category, then there is a natural transformation $\beta\colon G\Rightarrow F$ such that $\alpha\circ \beta=1_{G}$ and $\beta\circ \alpha=1_{F}$. Hence each component $\alpha_{X}$ has an inverse $\beta_{X}$, so $\alpha$ is a natural isomorphism. $\square$
+> [!proof]
+> If $\alpha\colon F\Rightarrow G$ is a natural isomorphism, then each $\alpha_{X}$ has an inverse $\alpha_{X}^{-1}$. Define $\alpha^{-1}\colon G\Rightarrow F$ by $(\alpha^{-1})_{X}=\alpha_{X}^{-1}$. It is clear that $\alpha^{-1}$ is a natural transformation, and $\alpha\circ \alpha^{-1}=1_{G}$ and $\alpha^{-1}\circ \alpha=1_{F}$. Conversely, if $\alpha$ is an isomorphism in the functor category, then there is a natural transformation $\beta\colon G\Rightarrow F$ such that $\alpha\circ \beta=1_{G}$ and $\beta\circ \alpha=1_{F}$. Hence each component $\alpha_{X}$ has an inverse $\beta_{X}$, so $\alpha$ is a natural isomorphism.
+> 
+
 
 >[!lemma] 
 > Given locally small categories $\mathsf{A}$, $\mathsf{B}$, and $\mathsf{C}$, a map of arrows and objects, $$F_{0}\colon \obj \mathsf{A} \times \obj \mathsf{B} \to \obj \mathsf{C},\quad F_{1}\colon \mor \mathsf{A}\times \mor \mathsf{B} \to \mor\mathsf{C}$$forms a functor $F \colon \mathsf{A} \times \mathsf{B} \to \mathsf{C}$ iff 
