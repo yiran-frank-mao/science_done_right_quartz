@@ -32,6 +32,13 @@ updated: 2024-09-17
 - The order type of $(\Z,\leq)$ and $(\Q,\leq)$ are usually denoted as $\pi$ and $\eta$ respectively, and $\pi\neq \eta$, though both sets are countably infinite;
 - The order type of $\newcommand{\N}{\mathbb{N}}(\N,\leq)$ is denoted as $\omega$. Note that $(\N,\leq)$ is well ordered, so $\omega$ is an ordinal.
 
+> [!definition] Hasse Diagram
+> A *Hasse diagram* is a graphical representation of a finite [[Mathematics/Set Theory/Preorder, Partial Order and Posets#^concept-aae629aa5d29|poset]] $(X,\leq)$, in which the elements of $X$ are represented as vertices and the order relation is represented as edges. In a Hasse diagram, an edge is drawn from $x$ to $y$ if $x < y$ and there is no element $z$ such that $x < z < y$. The vertices are arranged so that if $x < y$, then $y$ is placed above $x$.
+> 
+
+<u><b>e.g.</b></u>  The following is the Hasse diagram of the poset $(\mathcal{P}(\{1,2,3,4\}),\subset)$:
+<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/Hasse_diagram_of_four_element_set.svg" style="width:32%;"/>
+
 > [!definition] Upper Bound, Join and Lower Bound, Meet
 > Let $X$ be a nonempty partially ordered set and $A \subset X$ is a subset. An *upper bound* for $A\subset X$ is an element $z \in X$ such that $x \leq z$ for all $x \in A$. A *join (or supremum)* of $A$ is an upper bound $z$ of $A$ such that for any other upper bound $z'$ of $A$, we have $z \leq z'$. The join of $A$ is denoted as $\bigvee A$.
 > Dually, a *lower bound* for $A\subset X$ is an element $z \in X$ such that $z \leq x$ for all $x \in A$. A *meet (or infimum)* of $A$ is a lower bound $z$ of $A$ such that for any other lower bound $z'$ of $A$, we have $z' \leq z$. The meet of $A$ is denoted as $\bigwedge A$.

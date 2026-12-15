@@ -1,7 +1,7 @@
 ## Permutations
 
 > [!definition] Permutation
-> A *permutation* is a bijective map $\alpha\colon \{1,…,n\} \rightarrow \{1,…,n\}$, denoted by:
+> A *permutation* is a [[Mathematics/Set Theory/Relations and Functions#^042daf|bijective]] map $\alpha\colon \{1,…,n\} \rightarrow \{1,…,n\}$, denoted by:
 > $$ 
 > \alpha=\left(\begin{array}{ccccc}1 & 2 & 3 & \cdots & n \\\alpha(1) & \alpha(2) & \alpha(3) & \cdots & \alpha(n)\end{array}\right) 
 > $$
