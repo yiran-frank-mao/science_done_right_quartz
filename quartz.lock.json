@@ -22,20 +22,20 @@
     "bases-page": {
       "source": "github:quartz-community/bases-page",
       "resolved": "https://github.com/quartz-community/bases-page.git",
-      "commit": "de8dacda0ba2e59c105ebc76b9f707b4b6d6bf54",
-      "installedAt": "2026-11-28T23:12:52.007Z"
+      "commit": "94de95756603eb035802ad09eb927a1aa44a5c7f",
+      "installedAt": "2026-12-16T05:14:31.233Z"
     },
     "breadcrumbs": {
       "source": "github:quartz-community/breadcrumbs",
       "resolved": "https://github.com/quartz-community/breadcrumbs.git",
-      "commit": "9c0ff05453777b6b6d75500abd016c9866ef49ca",
-      "installedAt": "2026-11-28T23:12:52.155Z"
+      "commit": "8ac084cf1a0449b2a85e892c87477dc2bdc87220",
+      "installedAt": "2026-12-16T05:14:31.371Z"
     },
     "canvas-page": {
       "source": "github:quartz-community/canvas-page",
       "resolved": "https://github.com/quartz-community/canvas-page.git",
-      "commit": "11c86f218a7cb860a9f691403e80bf6e01e494ff",
-      "installedAt": "2026-12-07T16:38:55.563Z"
+      "commit": "67cd0b05221474d4e356c1a4b97fbe862cee3868",
+      "installedAt": "2026-12-16T05:14:31.452Z"
     },
     "citations": {
       "source": "github:quartz-community/citations",
@@ -100,8 +100,8 @@
     "explorer": {
       "source": "github:quartz-community/explorer",
       "resolved": "https://github.com/quartz-community/explorer.git",
-      "commit": "418e141597ca8eca898b9c9959654f40b4796183",
-      "installedAt": "2026-12-07T16:38:56.853Z"
+      "commit": "6ebbd247ed027df3fb49f10179b34d0c726a8d99",
+      "installedAt": "2026-12-16T05:14:32.774Z"
     },
     "favicon": {
       "source": "github:quartz-community/favicon",
@@ -112,8 +112,8 @@
     "folder-page": {
       "source": "github:quartz-community/folder-page",
       "resolved": "https://github.com/quartz-community/folder-page.git",
-      "commit": "7018100d5324e0c3e9484a1511a4f9ee35f0e02e",
-      "installedAt": "2026-12-07T16:38:57.084Z"
+      "commit": "af473f0417995671ef1c0d0f1b3d0d2ae1f62360",
+      "installedAt": "2026-12-16T05:14:33.020Z"
     },
     "footer": {
       "source": "github:quartz-community/footer",
@@ -142,20 +142,20 @@
     "note-properties": {
       "source": "github:quartz-community/note-properties",
       "resolved": "https://github.com/quartz-community/note-properties.git",
-      "commit": "15b33b1c3362ac0a49fb80d364ab02d0a047b6e0",
-      "installedAt": "2026-12-07T16:38:57.752Z"
+      "commit": "360645a50560aa39d0f21438aca5e88cf378a273",
+      "installedAt": "2026-12-16T05:14:33.533Z"
     },
     "obsidian-plugin-excalidraw": {
       "source": "github:quartz-community/obsidian-plugin-excalidraw",
       "resolved": "https://github.com/quartz-community/obsidian-plugin-excalidraw.git",
-      "commit": "02d4839a04020032f75cb6aa64a1eb8d7726cc90",
-      "installedAt": "2026-12-07T16:38:57.805Z"
+      "commit": "7b7896ff28fe72f65b34ba5c39a35e015e1edd0c",
+      "installedAt": "2026-12-16T05:14:33.811Z"
     },
     "og-image": {
       "source": "github:quartz-community/og-image",
       "resolved": "https://github.com/quartz-community/og-image.git",
-      "commit": "465bdd64ee60e68fd7fe6cd5844fd2c93152b145",
-      "installedAt": "2026-12-07T16:38:57.992Z"
+      "commit": "276549ef579986cb11dc10daf3a3f6475445594f",
+      "installedAt": "2026-12-16T05:14:33.834Z"
     },
     "ox-hugo": {
       "source": "github:quartz-community/ox-hugo",
@@ -172,8 +172,8 @@
     "quartz-latex": {
       "source": "github:yiran-frank-mao/quartz-latex",
       "resolved": "https://github.com/yiran-frank-mao/quartz-latex.git",
-      "commit": "ad7fa0b7187756de89f65d19c10792152a3d0538",
-      "installedAt": "2026-12-03T23:43:29.375Z"
+      "commit": "e0238f570ef14031d779ebc212f70c62ffd2246b",
+      "installedAt": "2026-12-16T05:14:34.575Z"
     },
     "quartz-obsidian-flavored-markdown": {
       "source": "github:yiran-frank-mao/quartz-obsidian-flavored-markdown",

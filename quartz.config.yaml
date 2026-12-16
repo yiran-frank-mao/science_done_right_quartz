@@ -96,6 +96,12 @@ plugins:
     enabled: true
     options:
       renderEngine: "mathjax"
+      mathJaxOptions:
+        loader:
+          load: ["[tex]/dsfont"]
+        tex:
+          packages:
+            "[+]": ["dsfont"]
       customMacros:
         {
           id: '\operatorname{id}',
