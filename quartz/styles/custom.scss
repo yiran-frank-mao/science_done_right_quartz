@@ -56,3 +56,16 @@ article a.internal {
   text-decoration: underline;
   text-underline-offset: 2px; // adds slight breathing room below text
 }
+
+// Reduce vertical spacing around display math in callouts
+article .callout .math-block {
+  margin-block: 0;
+}
+
+article .callout mjx-container[display="true"] {
+  margin-block: 0;
+}
+
+article .callout mjx-container.MathJax[display="true"] > svg {
+  margin-block: 0.25rem;
+}
