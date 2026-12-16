@@ -38,7 +38,9 @@ Now we want to characterize Galois extensions. We will show that Galois extensio
 
 > [!lemma]
 > Suppose $K/F$ is a finite extension. Then 
-> $$ |\Gal(K/F)| \leq [K:F]_{\text{s}}\leq [K:F], $$
+> $$ 
+> |\Gal(K/F)| \leq [K:F]_{\text{s}}\leq [K:F], 
+> $$
 > with the first equality holding iff $K/F$ is normal, the second equality holding iff $K/F$ is separable. ^e93146
 
 > [!proof]
