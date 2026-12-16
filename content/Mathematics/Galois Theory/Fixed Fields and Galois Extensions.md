@@ -68,10 +68,10 @@ Then the characterization of Galois extensions follows immediately:
 It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the [[Mathematics/Ring Theory/Finite Fields#^concept-59c450b80dde|prime subfield]] of $F$.
 
 > [!proposition]
-> If $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]] with Galois group $G$, and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $H$ of $K$ over $L$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $G$. ^44f330
+> If $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]], and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $\Gal(K/L)$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $\Gal(K/F)$. ^44f330
 
 > [!proof]
-> If $K\supset F$ is a Galois extension with Galois group $G$, then $K$ is a splitting field over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field over $L$, thus $K\supset L$ is also Galois. Let its Galois group be $H$, then $L=K^{H}$. So $K^{G}\subset K^{H}$, which means every automorphism in $H$ must fix every element in $K^{G}$, thus $H\subset G$, and furthermore, $H\leq G$.
+> If $K\supset F$ is a Galois extension with Galois group $\Gal(K/F)$, then $K$ is a splitting field of some separable polynomial over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field of the same polynomial over $L$, thus $K\supset L$ is also Galois. Let its Galois group be $H$, then $L=K^{H}$. So $K^{G}\subset K^{H}$, which means every automorphism in $H$ must fix every element in $K^{G}$, thus $H\leq \Gal(K/F)$.
 > 
 
 > [!theorem] Fixed Field Theorem
@@ -104,6 +104,5 @@ It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy
 > 
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/normal_subgroup_of_galois_group.svg" alt="normal_subgroup_of_galois_group" style="width:32%;"/> ^632791
 
-Let $\newcommand{\L}{\mathcal{L}}\L(G)$, $\L(K/F)$ be the lattices of subgroups of $G$ and intermediate fields of $K/F$ respectively. Let $\Phi\colon \L(G)\to \L(K/F)$ send $H\mapsto K^{H}$. By the [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-f7d42e495052|fixed field theorem]], we know that $\Phi(H)=K^{H}$ is an intermediate field and $\Gal(K/K^{H})=H$. So $\Phi$ is well-defined and injective. Surjectivity follows from [[Fixed Fields and Galois Extensions#^44f330|the proposition]]
-
-Note that $K/F$ is Galois means $K$ is a splitting field of a separable polynomial in $F[x]$. If $L$ is an intermediate field, then $K$ is also a splitting field of the same polynomial over $L$, so $K/L$ is also Galois. Note that $L\subset K^{\Gal(K/L)}$, and also $[K:L]=|\Gal(K/L)|$, so 
+Let $\newcommand{\L}{\mathcal{L}}\L(G)$, $\L(K/F)$ be the opposite lattices of subgroups of $G$ and intermediate fields of $K/F$ respectively. Let $\Phi\colon \L(G)\to \L(K/F)$ send $H\mapsto K^{H}$. By the [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-f7d42e495052|fixed field theorem]], we know that $\Phi(H)=K^{H}$ is an intermediate field and $\Gal(K/K^{H})=H$. So $\Phi$ is well-defined and injective. Surjectivity follows from [[Fixed Fields and Galois Extensions#^44f330|the proposition]].
+Monotonicity of $\Phi$ is clear, if we have $H_{1}\leq H_{2}$, then clearly $K^{H_{2}}\subset K^{H_{1}}$. Denote the inverse map as $\Psi\colon \L(K/F)\to \L(G)$ sends $L\mapsto \Gal(K/L)$. If we have $L_{1}\subset L_{2}$, then clearly $\Gal(K/L_{2})\subset \Gal(K/L_{1})$ (i.e., every automorphism that fixes $L_{2}$ also fixes $L_{1}$). Thus $\Phi$ and $\Psi$ are monotone isomorphisms between the lattices of subgroups of $G$ and intermediate fields of $K/F$.

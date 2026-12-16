@@ -55,10 +55,7 @@
 The following proposition follows immediately from the definition:
 
 > [!proposition]
-> Every subextension of a separable extension is separable.
-> 
-
-^a6e860
+> Every subextension of a separable extension is separable. ^a6e860
 
 > [!definition] Perfect Field
 > A *perfect field* is a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $F$ for which every algebraic extension of $F$ is [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^971fa1|separable]].
