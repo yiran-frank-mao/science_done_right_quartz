@@ -67,13 +67,6 @@ Then the characterization of Galois extensions follows immediately:
 
 It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the [[Mathematics/Ring Theory/Finite Fields#^concept-59c450b80dde|prime subfield]] of $F$.
 
-> [!proposition]
-> If $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]], and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $\Gal(K/L)$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $\Gal(K/F)$. ^44f330
-
-> [!proof]
-> If $K\supset F$ is a Galois extension with Galois group $\Gal(K/F)$, then $K$ is a splitting field of some separable polynomial over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field of the same polynomial over $L$, thus $K\supset L$ is also Galois. Let its Galois group be $H$, then $L=K^{H}$. So $K^{G}\subset K^{H}$, which means every automorphism in $H$ must fix every element in $K^{G}$, thus $H\leq \Gal(K/F)$.
-> 
-
 > [!theorem] Fixed Field Theorem
 > Let $H$ be a finite group of automorphisms of a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-adc8799361e0|fixed field]]. Then $K/F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]], and $H=\Gal(K/F)$. ^concept-f7d42e495052
 
@@ -87,9 +80,18 @@ It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy
 
 > [!corollary] 
 > Let $K\supset F$ be a finite extension and let $G$ be its Galois group. The followings are equivalent:
-> - $K\supset F$ is a Galois extension;
-> - The fixed field $K^{G}$ is equal to $F$.
-> - $K$ is a splitting field of some separable polynomial $f(x) \in F[x]$.
+> 1. $K\supset F$ is a Galois extension;
+> 2. The fixed field $K^{G}$ is equal to $F$;
+> 3. $K$ is a splitting field of some separable polynomial $f(x) \in F[x]$.
+> 
+
+(1 $\Rightarrow$ 2) Suppose $K/F$ is Galois, then 
+
+> [!proposition]
+> If $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]], and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $\Gal(K/L)$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $\Gal(K/F)$. ^44f330
+
+> [!proof]
+> If $K\supset F$ is a Galois extension with Galois group $\Gal(K/F)$, then $K$ is a splitting field of some separable polynomial over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field of the same polynomial over $L$, thus $K\supset L$ is also Galois. Note that $\Gal(K/L)=\{\sigma\in \Aut(K)\mid \sigma|_{L}=\id\}\subset\{\sigma\in \Aut(K)\mid \sigma|_{F}=\id\}=\Gal(K/F)$, and both of them are subgroups of $\Aut(K)$, so $\Gal(K/L)$ is a subgroup of $\Gal(K/F)$.
 > 
 
 > [!theorem] Lüroth's theorem
