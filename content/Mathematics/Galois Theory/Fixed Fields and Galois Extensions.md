@@ -68,19 +68,14 @@ Then the characterization of Galois extensions follows immediately:
 It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the [[Mathematics/Ring Theory/Finite Fields#^concept-59c450b80dde|prime subfield]] of $F$.
 
 > [!proposition]
-> The following statements hold:
-> - 
-> - If $K\supset F$ is a Galois extension with Galois group $G$, and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $H$ of $K$ over $L$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $G$.
-> 
+> If $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]] with Galois group $G$, and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $H$ of $K$ over $L$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $G$. ^44f330
 
 > [!proof]
-> For the second statement, if $K\supset F$ is a Galois extension with Galois group $G$, then $K$ is a splitting field over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field over $L$, thus $K\supset L$ is also Galois. Let its Galois group be $H$, then $L=K^{H}$. So $K^{G}\subset K^{H}$, which means every automorphism in $H$ must fix every element in $K^{G}$, thus $H\subset G$, and furthermore, $H\leq G$.
+> If $K\supset F$ is a Galois extension with Galois group $G$, then $K$ is a splitting field over $F$ and $F=K^{G}$. Suppose $L$ is an intermediate field, then $K$ must also be a splitting field over $L$, thus $K\supset L$ is also Galois. Let its Galois group be $H$, then $L=K^{H}$. So $K^{G}\subset K^{H}$, which means every automorphism in $H$ must fix every element in $K^{G}$, thus $H\subset G$, and furthermore, $H\leq G$.
 > 
-
 
 > [!theorem] Fixed Field Theorem
-> Let $H$ be a finite group of automorphisms of a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-adc8799361e0|fixed field]]. Then $K/F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]], and $H=\Gal(K/F)$.
-> 
+> Let $H$ be a finite group of automorphisms of a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $\newcommand{\Gal}{\operatorname{Gal}}K$, and let $F=K^{H}$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-adc8799361e0|fixed field]]. Then $K/F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]], and $H=\Gal(K/F)$. ^concept-f7d42e495052
 
 > [!proof]
 > It is clear that $K/F$ is a field extension. We denote $|H|=n$, and $H=\{\sigma_{1},\sigma_{2},\cdots,\sigma_{n}\}$ such that $\sigma_{o}=\id$ for some $1\leq o\leq n$.
@@ -102,13 +97,13 @@ It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy
 
 ## The Main Theorem
 
-> [!definition] Intermediate Field
-> If $K$ is a field extension of $F$, an *intermediate field* $L$ is a field such that $F\subset L\subset K$. $L/F$ is called a *subextension* of $K/F$.
-> An intermediate field is *proper* if $L\neq F$ and $L\neq K$.
-
 > [!theorem] Fundamental Theorem of Galois Theory
 > Let $K\supset F$ be a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]]. Let $G$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-cd54e458972f|Galois group]]. Then the map $H\mapsto K^{H}$, where $K^{H}$ is the fixed field of $H\leq G$ is a monotone isomorphism between the [[Preorder, Partial Order and Posets#^concept-38ae7b176a80|opposite]] [[Mathematics/Set Theory/Preorder, Partial Order and Posets#^concept-f1d9848b4b94|lattice]] of subgroups of $G$ and the lattice of intermediate fields of $F\subset K$. Its inverse is given by $L\mapsto \Gal(K/L)$. Moreover, 
 > - for any intermediate field $L$ and $H=\Gal(K/L)$, we have $[L:F]=[G:H]$;
 > - The extension $L\supset F$ is a Galois extension if and only if $H$ is a [[Homomorphisms, Normal Subgroup & Conjugation#^normal|normal subgroup]] of $G$. In this case, the Galois group $\Gal(L/F)$ is isomorphic to the quotient group $G/H$.
 > 
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/normal_subgroup_of_galois_group.svg" alt="normal_subgroup_of_galois_group" style="width:32%;"/> ^632791
+
+Let $\newcommand{\L}{\mathcal{L}}\L(G)$, $\L(K/F)$ be the lattices of subgroups of $G$ and intermediate fields of $K/F$ respectively. Let $\Phi\colon \L(G)\to \L(K/F)$ send $H\mapsto K^{H}$. By the [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-f7d42e495052|fixed field theorem]], we know that $\Phi(H)=K^{H}$ is an intermediate field and $\Gal(K/K^{H})=H$. So $\Phi$ is well-defined and injective. Surjectivity follows from [[Fixed Fields and Galois Extensions#^44f330|the proposition]]
+
+Note that $K/F$ is Galois means $K$ is a splitting field of a separable polynomial in $F[x]$. If $L$ is an intermediate field, then $K$ is also a splitting field of the same polynomial over $L$, so $K/L$ is also Galois. Note that $L\subset K^{\Gal(K/L)}$, and also $[K:L]=|\Gal(K/L)|$, so 

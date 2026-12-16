@@ -120,7 +120,6 @@ Though normal extensions can be infinite, we are more interested in the finite e
 > Suppose $K/F$ is normal, then it is a splitting field of some polynomial $f\in F[x]$. Suppose $\alpha_{1},\cdots, \alpha_{m}$ are the roots of $f$, then we can write $K=F(\alpha_{1},\cdots, \alpha_{m})$. Note that $\sigma$ sends roots of $f$ to roots of $f$, and $\sigma$ fixes $F$, so $\sigma$ has image $K$. Conversely, if every $F$-morphism $\sigma\colon K\to \overline{F}$ has image $K$, then for any irreducible polynomial $g\in F[x]$ that has a root $\alpha\in K$, we can extend the identity map on $F$ to an $F$-morphism $\sigma\colon K\to \overline{F}$ such that $\sigma(\alpha)$ is any root of $g$. Since $\sigma$ has image $K$, we have $\sigma(\alpha)\in K$, so $g$ splits completely in $K$. Therefore, $K/F$ is normal.
 > 
 
-
 ## References
 [Leo Goldmakher, Galois Theory: Splitting Fields and Normal Extensions](https://web.williams.edu/Mathematics/lg5/394/NormalExt.pdf)
 [Chapter 16, Artin, Algebra](https://www.cse.iitb.ac.in/~sohoni/CS782/ArtinAlgebra.pdf)

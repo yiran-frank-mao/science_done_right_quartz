@@ -21,6 +21,12 @@ Here are the three most important classes of fields:
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/morphism_of_field_extensions.svg" style="width:25%;"/>
 > If there exists an $F$-isomorphism $\varphi\colon K \to K'$, $K$ and $K'$ are called *isomorphic extension fields*. ^72b6c5
 
+> [!definition] Intermediate Field
+> If $K$ is a field extension of $F$, an *intermediate field* $L$ is a field such that $F\subset L\subset K$. $L/F$ is called a *subextension* of $K/F$.
+> An intermediate field is *proper* if $L\neq F$ and $L\neq K$. ^concept-aa0b1cb286ba
+
+<u><b>e.g.</b></u>  $\R/\Q$ is a subextension of $\C/\Q$, and $\Q(\sqrt{2})$ is a proper intermediate field of $\R/\Q$.
+
 ## Algebraic and Transcendental Elements
 
 > [!definition] Algebraic & Transcendental
