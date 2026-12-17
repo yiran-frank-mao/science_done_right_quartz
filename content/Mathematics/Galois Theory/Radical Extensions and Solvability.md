@@ -14,8 +14,6 @@
 - Consider $f(x)=x^{3}-2$ over $\Q$. Then the splitting field of $f$ is a radical extension of $\Q$: $$\Q \subset \Q(\sqrt{-3})\subset \Q(\sqrt{-3},\sqrt[3]{2}).$$
 
 
-
-
 ## Quintic Equations
 
 The most famous result in Galois theory is the Abel-Ruffini theorem, which states that there is no general solution in radicals to polynomial equations of degree five or higher. We will prove it here using radical extensions.
