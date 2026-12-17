@@ -61,10 +61,6 @@ Maybe the proof is not very clear, but the following example shows all the steps
 
 <u><b>e.g.</b></u>  $f(x)=x^{p}-1\in F[x]$, 
 
-
-
-
-
 ### The Isomorphism Lifting Lemma
 
 Given a field isomorphism $\varphi\colon F\to F'$, we can naturally lift it to an isomorphism $\varphi_{*}\colon F[x] \to F'[x]$ by $$\varphi_{*}(a_{k}x^{k}+a_{k-1}x^{k-1}+\cdots+a_{0}):=\varphi(a_{k})x^{k}+\varphi(a_{k-1})x^{k-1}+\cdots+ \varphi(a_{0}).$$Armed with this new notation, we can now state the result:
@@ -75,7 +71,6 @@ Given a field isomorphism $\varphi\colon F\to F'$, we can naturally lift it to a
 > 2. there exists one, but at most $n$, isomorphisms $\tilde{\varphi}\colon K\to K'$ such that $\tilde{\varphi}|_{F}=\varphi$.
 
 *Proof*  We prove by induction on $[K:F]$. The base case $[K:F]=1$ is equivalent to $K=F$, and the result is trivial. Now suppose that $[K:F]=n>1$. 
-
 
 > [!corollary]
 > Splitting fields are unique up to isomorphism.

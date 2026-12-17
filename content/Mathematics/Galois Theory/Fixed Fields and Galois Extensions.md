@@ -33,7 +33,6 @@ So $\Gal(f)$ can be viewed as a [[Mathematics/Group Theory/Groups, Order and Sub
 > Suppose $K/F$ is a normal extension and $f\in F[x]$ is irreducible with a root in $K$. Then $\operatorname{Gal}(K/F)$ acts transitively on the set of roots of $f$.
 > In particular, a [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^concept-cc8eb36f3f88|separable polynomial]] $f\in F[x]$ is irreducible iff $\Gal(f)$ acts [[Group Actions#^065d30|transitively]] on its roots. ^f7c62b
 
-
 ## Characterization of Galois Extensions
 
 Now we want to characterize Galois extensions. We will show that Galois extensions are precisely field extensions that are both [[Symmetric Polynomial, Splitting Fields and Normal Extensions#^edfe0b|normal]] and [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^971fa1|separable]], and finally we will prove the main theorem of Galois theory, which gives a one-to-one correspondence between the intermediate fields and the subgroups of the Galois group.
