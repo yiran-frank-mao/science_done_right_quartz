@@ -29,8 +29,10 @@ So $\Gal(f)$ can be viewed as a [[Mathematics/Group Theory/Groups, Order and Sub
 - Consider $\newcommand{\Q}{\mathbb{Q}}f(x)=x^{3}-1\in \Q[x]$. Note that $f(x)=(x-1)(x^{2}+x+1)$, and $x^{2}+x+1$ is irreducible with two different roots $\omega=e^{2\pi i/3}$ and $\omega^{2}=\overline{\omega}=e^{4\pi i/3}$. The splitting field of $f$ is $\Q(\omega)$, and the Galois group $\Gal(f)\hookrightarrow S_{2}\cong \Z/2$ is either trivial or $\Z/2$. Since the complex conjugation is an automorphism of $\Q(\omega)$ that fixes $\Q$ and sends $\omega$ to $\omega^{2}$, we have $\Gal(f)\cong \Z/2$, and $\Q(\omega)/\Q$ is a Galois extension;
 - 
 
-> [!lemma]
-> Let $K\supset F$ be a finite field extension. If a polynomial $f\in F[x]$ is irreducible, then $\Gal(K/F)$ acts [[Group Actions#^065d30|transitively]] on its roots. 
+> [!proposition]
+> Suppose $K/F$ is a normal extension and $f\in F[x]$ is irreducible with a root in $K$. Then $\operatorname{Gal}(K/F)$ acts transitively on the set of roots of $f$.
+> In particular, a [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^concept-cc8eb36f3f88|separable polynomial]] $f\in F[x]$ is irreducible iff $\Gal(f)$ acts [[Group Actions#^065d30|transitively]] on its roots. ^f7c62b
+
 
 ## Characterization of Galois Extensions
 
@@ -68,7 +70,6 @@ Then the characterization of Galois extensions follows immediately:
 > 2. $K$ is a [[Mathematics/Galois Theory/Symmetric Polynomial, Splitting Fields and Normal Extensions#^concept-12eecb935785|splitting field]] of some [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^concept-cc8eb36f3f88|separable polynomial]] $f(x) \in F[x]$.
 > 
 
-
 ## Intermediate and Fixed Fields
 
 > [!definition] Fixed Field
@@ -81,7 +82,7 @@ It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy
 
 > [!proof]
 > It is clear that $K/F$ is a field extension. We denote $|H|=n$, and $H=\{\sigma_{1},\sigma_{2},\cdots,\sigma_{n}\}$ such that $\sigma_{o}=\id$ for some $1\leq o\leq n$.
-> We first prove $[K:F]\leq n$ by contradiction. If $[K:F]>n$, then there exists a linearly independent set $\{\alpha_{1},\cdots,\alpha_{n+1}\}\subset K$ over $F$. Consider the following homogeneous system of equations of $n+1$ variables $x_{1},\cdots, x_{n+1}$: $$ \begin{cases} \sigma_{1}(\alpha_{1})x_{1}+ &\cdots + \sigma_{1}(\alpha_{n+1}) x_{n+1}=0, \\ \sigma_{2}(\alpha_{1})x_{1}+ &\cdots + \sigma_{2}(\alpha_{n+1}) x_{n+1}=0, \\ &\vdots \\ \sigma_{n}(\alpha_{1})x_{1}+ &\cdots + \sigma_{n}(\alpha_{n+1}) x_{n+1}=0.  \end{cases}  $$These are $n$ equations in $n+1$ unknowns, so there exists a nontrivial solution. We choose a nontrivial solution $\beta_{1},\cdots,\beta_{r},0\cdots,0$ with the smallest number $r$ of nonzero components. Without loss of generality, we may assume that $\beta_{1}=1$^[otherwise, we can always multiply them by $\beta_{1}^{-1}$]. Observe that if every $\beta_{i}$'s are in $F$, then the $o$th relation $$ \alpha_{1} \beta_{1} + \cdots +\alpha_{n+1} \beta_{n+1}=0 $$would contradict the linear independence of $\{\alpha_{1},\cdots,\alpha_{n+1}\}$ over $F$. So there is at least one $\beta_{k}\in K\setminus F$. Now, pick some $\tau\in H$ such that $\tau(\beta_{k})\neq \beta_{k}$. Applying $\tau$ to every entry of the solution, we obtain $(\tau(\beta_{1}),\tau(\beta_{2}),\cdots,\tau(\beta_{n+1}))$. Note that this is also a solution to the system of equations^[Left multiplication by $\tau$ is a bijection $H\to H$], so the difference $$ (\beta_{1}-\tau(\beta_{1}),\cdots,\beta_{n+1}-\tau(\beta_{n+1})) $$is also a solution. Its first entry is $1-\tau(1)=0$, so it must have strictly fewer nonnzero entries than the original solution $\beta_{1},\cdots,\beta_{r},0\cdots,0$, contradicting the minimality of $r$. Therefore, we have $[K:F]\leq n$.
+> We first prove $[K:F]\leq n$ by contradiction. If $[K:F]>n$, then there exists a linearly independent set $\{\alpha_{1},\cdots,\alpha_{n+1}\}\subset K$ over $F$. Consider the following homogeneous system of equations of $n+1$ variables $x_{1},\cdots, x_{n+1}$: $$ \begin{cases} \sigma_{1}(\alpha_{1})x_{1}+ &\cdots + \sigma_{1}(\alpha_{n+1}) x_{n+1}=0, \\ \sigma_{2}(\alpha_{1})x_{1}+ &\cdots + \sigma_{2}(\alpha_{n+1}) x_{n+1}=0, \\ &\vdots \\ \sigma_{n}(\alpha_{1})x_{1}+ &\cdots + \sigma_{n}(\alpha_{n+1}) x_{n+1}=0.  \end{cases}  $$These are $n$ equations in $n+1$ unknowns, so there exists a nontrivial solution. We choose a nontrivial solution $\beta_{1},\cdots,\beta_{r},0\cdots,0$ with the smallest number $r$ of nonzero components. Without loss of generality, we may assume that $\beta_{1}=1$^[Otherwise, we can always multiply them by $\beta_{1}^{-1}$]. Observe that if every $\beta_{i}$'s are in $F$, then the $o$th relation $$ \alpha_{1} \beta_{1} + \cdots +\alpha_{n+1} \beta_{n+1}=0 $$would contradict the linear independence of $\{\alpha_{1},\cdots,\alpha_{n+1}\}$ over $F$. So there is at least one $\beta_{k}\in K\setminus F$. Now, pick some $\tau\in H$ such that $\tau(\beta_{k})\neq \beta_{k}$. Applying $\tau$ to every entry of the solution, we obtain $(\tau(\beta_{1}),\tau(\beta_{2}),\cdots,\tau(\beta_{n+1}))$. Note that this is also a solution to the system of equations^[Left multiplication by $\tau$ is a bijection $H\to H$], so the difference $$ (\beta_{1}-\tau(\beta_{1}),\cdots,\beta_{n+1}-\tau(\beta_{n+1})) $$is also a solution. Its first entry is $1-\tau(1)=0$, so it must have strictly fewer nonnzero entries than the original solution $\beta_{1},\cdots,\beta_{r},0\cdots,0$, contradicting the minimality of $r$. Therefore, we have $[K:F]\leq n$.
 > Now, it remains to show that $[K:F]\geq n$. We still proceed by contradiction, assuming that $[K:F]<n$. Then $\newcommand{\End}{\operatorname{End}}\dim \End_{F}(K)< n^{2}$, in particular, any $n$ operators in $\End_{F}(K)$ must be $K$-linearly dependent. Note that each $\sigma_{i}$ restricts to an $F$-linear map $K\to K$, so there would exist $\lambda_{1},\cdots,\lambda_{n}\in K$ that are not all zeros such that $$ \lambda_{1}\sigma_{1}+\cdots+\lambda_{n}\sigma_{n}=0 \in \End_{F}(K). $$By [[Mathematics/Representation Theory/Definitions of Group Representations#^concept-cf09ef9929ba|Dedekind's theorem]], this is impossible because $\sigma_{1},\cdots,\sigma_{n}$ restrict to distinct [[Definitions of Group Representations#^a38dbc|linear characters]] of $K^{\times}$.
 > Therefore, $|H|=[K:F]$. Moreover, every $\sigma\in H$ is an $F$-automorphism of $K$, so $H\subset \Gal(K/F)$. Since $|H|=[K:F]$, we must have $|\Gal(K/F)|\leq[K:F]$ by [[Fixed Fields and Galois Extensions#^e93146|the lemma]], and thus $H=\Gal(K/F)$.
 
@@ -108,12 +109,43 @@ It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy
 
 ## The Main Theorem
 
+> [!lemma]
+> Suppose $K/F$ is a [[Mathematics/Galois Theory/Symmetric Polynomial, Splitting Fields and Normal Extensions#^edfe0b|normal extension]]. Then an intermediate field $L/F$ is normal if and only if $L$ has no conjugates other than $L$ itself. Here, by *conjugates* of $L$, we mean the fields $\sigma(L)$ for $\sigma\in \Gal(K/F)$.
+> Moreover, if $F\subset L\subset K$ are consecutive normal extensions, then 
+>  $$
+> \Gal(L/F)\cong \Gal(K/F)/\Gal(K/L).
+> $$ 
+> ^59b620
+
+> [!proof]
+> Since $K/F$ is separable, every intermediate extension $L/F$ is automatically separable. Thus, it suffices to show that $L/F$ is normal if and only if it has no conjugates other than itself. If $L/F$ is normal, let $\sigma\in\Gal(K/F)$ and $\alpha\in L$. Denote by $f(x)\in F[x]$ the minimal polynomial of $\alpha$ over $F$. Then $\sigma(\alpha)$ is also a root of $f$. Since $L/F$ is normal, $f$ splits completely in $L$, so $\sigma(\alpha)\in L$. Thus $\sigma(L)\subset L$. Note that we can apply the same arguments to $\sigma^{-1}$ and conclude that $\sigma^{-1}(L)\subset L$. Therefore, $\sigma(L)=L$ for all $\sigma\in \Gal(K/F)$.
+> Conversely, suppose $\sigma(L)=L$ for all $\sigma\in \Gal(K/F)$. Let $f\in F[x]$ be an irreducible polynomial that has a root $\alpha\in L\subset K$. Since $K/F$ is Galois, $f$ splits completely in $K$, so all the roots of $f$ are in $K$. Let $\beta$ be any root of $f$, then there exists $\sigma\in \Gal(K/F)$ such that $\sigma(\alpha)=\beta$ since $\Gal(K/F)$ acts transitively on roots of $f$ (ref. [[Fixed Fields and Galois Extensions#^f7c62b|the proposition]]). Since $\sigma(L)=L$, we have $\beta=\sigma(\alpha)\in L$. Thus $f$ splits completely in $L$, and $L/F$ is normal.
+> Moreover, if $L/F$ is normal, define $\varphi\colon\Gal(K/F)\to \Gal(L/F)$ by $\varphi(\sigma)=\sigma|_{L}$. It is easy to see that $\varphi$ is a surjective homomorphism with kernel $\Gal(K/L)$, so by the [[Isomorphism Theorems#^320c79|first isomorphism theorem]], we have $\Gal(K/F)/\Gal(K/L)\cong \Gal(L/F)$.
+> 
+
+> [!remark]
+> Note that $\sigma(L)=L$ does not mean that $\sigma$ fixes $L$ (pointwise). It only means that $\sigma$ sends $L$ to itself.
+> 
+
+> [!corollary]
+> Suppose $K/F$ is a Galois extension. Then an intermediate field $L/F$ is Galois if and only if $L$ has no conjugates other than $L$ itself.
+
+> [!proof]
+> Since $K/F$ is separable, every intermediate extension $L/F$ is automatically separable.
+> 
+
+We have established many properties of Galois extensions and their Galois groups. Now we are ready to put them together and obtain the main theorem of Galois theory:
+
 > [!theorem] Fundamental Theorem of Galois Theory
 > Let $K\supset F$ be a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]]. Let $G$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-cd54e458972f|Galois group]]. Then the map $H\mapsto K^{H}$, where $K^{H}$ is the fixed field of $H\leq G$ is a monotone isomorphism between the [[Preorder, Partial Order and Posets#^concept-38ae7b176a80|opposite]] [[Mathematics/Set Theory/Preorder, Partial Order and Posets#^concept-f1d9848b4b94|lattice]] of subgroups of $G$ and the lattice of intermediate fields of $F\subset K$. Its inverse is given by $L\mapsto \Gal(K/L)$. Moreover, 
 > - for any intermediate field $L$ and $H=\Gal(K/L)$, we have $[L:F]=[G:H]$;
-> - The extension $L\supset F$ is a Galois extension if and only if $H$ is a [[Homomorphisms, Normal Subgroup & Conjugation#^normal|normal subgroup]] of $G$. In this case, the Galois group $\Gal(L/F)$ is isomorphic to the quotient group $G/H$.
+> - The intermediate extension $L\supset F$ is a Galois extension if and only if $H$ is a [[Homomorphisms, Normal Subgroup & Conjugation#^normal|normal subgroup]] of $G$. In this case, the Galois group $\Gal(L/F)$ is isomorphic to the quotient group $G/H$.
 > 
 > <img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/normal_subgroup_of_galois_group.svg" alt="normal_subgroup_of_galois_group" style="width:32%;"/> ^632791
 
-Let $\newcommand{\L}{\mathcal{L}}\L(G)$, $\L(K/F)$ be the opposite lattices of subgroups of $G$ and intermediate fields of $K/F$ respectively. Let $\Phi\colon \L(G)\to \L(K/F)$ send $H\mapsto K^{H}$. By the [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-f7d42e495052|fixed field theorem]], we know that $\Phi(H)=K^{H}$ is an intermediate field and $\Gal(K/K^{H})=H$. So $\Phi$ is well-defined and injective. Surjectivity follows from [[Fixed Fields and Galois Extensions#^44f330|the proposition]].
-Monotonicity of $\Phi$ is clear, if we have $H_{1}\leq H_{2}$, then clearly $K^{H_{2}}\subset K^{H_{1}}$. Denote the inverse map as $\Psi\colon \L(K/F)\to \L(G)$ sends $L\mapsto \Gal(K/L)$. If we have $L_{1}\subset L_{2}$, then clearly $\Gal(K/L_{2})\subset \Gal(K/L_{1})$ (i.e., every automorphism that fixes $L_{2}$ also fixes $L_{1}$). Thus $\Phi$ and $\Psi$ are monotone isomorphisms between the lattices of subgroups of $G$ and intermediate fields of $K/F$.
+> [!proof]
+> Let $\newcommand{\L}{\mathcal{L}}\L(G)$, $\L(K/F)$ be the opposite lattices of subgroups of $G$ and intermediate fields of $K/F$ respectively. Let $\Phi\colon \L(G)\to \L(K/F)$ send $H\mapsto K^{H}$. By the [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-f7d42e495052|fixed field theorem]], we know that $\Phi(H)=K^{H}$ is an intermediate field and $\Gal(K/K^{H})=H$. So $\Phi$ is well-defined and injective. Surjectivity follows from [[Fixed Fields and Galois Extensions#^44f330|the proposition]]. 
+> If $L$ is an intermediate field, then $L=K^{\Gal(K/L)}$, so $[L:F]=[K:F]/[K:L]=|\Gal(K/F)|/|\Gal(K/L)|$.
+> Monotonicity of $\Phi$ is clear, if we have $H_{1}\leq H_{2}$, then clearly $K^{H_{2}}\subset K^{H_{1}}$. Denote the inverse map as $\Psi\colon \L(K/F)\to \L(G)$ sends $L\mapsto \Gal(K/L)$. If we have $L_{1}\subset L_{2}$, then clearly $\Gal(K/L_{2})\subset \Gal(K/L_{1})$ (i.e., every automorphism that fixes $L_{2}$ also fixes $L_{1}$). Thus $\Phi$ and $\Psi$ are monotone isomorphisms between the lattices of subgroups of $G$ and intermediate fields of $K/F$.
+> Now, if an intermediate field $L/F$ is Galois, then $\sigma(L)=L$ for all $\sigma\in G$ (ref. [[Fixed Fields and Galois Extensions#^59b620|the above lemma]]), so for all $\sigma\in G$ and $\tau\in \Gal(K/L)$, $\sigma\circ \tau\circ \sigma^{-1}(\alpha)=\sigma\circ\sigma^{-1}(\alpha)=\alpha$ for all $\alpha\in L$, hence $\Gal(K/L) \triangleleft G$. Conversely, suppose $\Gal(K/L)\triangleleft G$. For any $\sigma\in G$ and $\tau\in \Gal(K/L)$, we have $\sigma\circ \tau\circ \sigma^{-1}\in \Gal(K/L)$, so $\sigma\circ \tau\circ \sigma^{-1}(\sigma(\alpha))=\sigma(\alpha)$ for all $\sigma\circ \tau\circ \sigma^{-1}\in\sigma \Gal(K/L) \sigma^{-1}=\Gal(K/L)$, hence $\sigma(\alpha)\in L$ as $L$ is the fixed field of $\Gal(K/L)$. Therefore, $L/F$ is Galois, and by [[Fixed Fields and Galois Extensions#^59b620|the lemma]] again, we have $\Gal(L/F)\cong G/\Gal(K/L)$.
+> 
