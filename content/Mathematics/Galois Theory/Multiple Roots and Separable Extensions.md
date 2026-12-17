@@ -44,6 +44,8 @@
 > An irreducible polynomial $f\in F[x]$ is *separable* if it has no multiple roots in the splitting field of $f$. An arbitrary polynomial $f(x)$ is *separable* if each of its irreducible factors has no multiple roots in $K$.
 > 
 
+^concept-cc8eb36f3f88
+
 <u><b>e.g.</b></u>  It does not necessarily mean that the polynomial itself has no multiple roots. For example, $(x^{2}-2)^{2}$ in $\Q[x]$ is separable because its irreducible factor $x^{2}-2$ has no multiple roots in $\Q(\sqrt{2})$, but $(x^{2}-2)^{2}$ has a multiple root in $\Q(\sqrt{2})$.
 
 > [!definition] Separable Extension

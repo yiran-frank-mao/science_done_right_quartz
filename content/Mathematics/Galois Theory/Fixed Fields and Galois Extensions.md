@@ -62,10 +62,17 @@ Then the characterization of Galois extensions follows immediately:
 > Conversely, every finite field extension is contained in a splitting field, so if $K/F$ is separable, then it is contained in a splitting field that is also separable, hence a Galois extension.
 > 
 
+> [!corollary] 
+> Let $K\supset F$ be a finite extension and let $G$ be its Galois group. The followings are equivalent:
+> 1. $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]];
+> 2. $K$ is a [[Mathematics/Galois Theory/Symmetric Polynomial, Splitting Fields and Normal Extensions#^concept-12eecb935785|splitting field]] of some [[Mathematics/Galois Theory/Multiple Roots and Separable Extensions#^concept-cc8eb36f3f88|separable polynomial]] $f(x) \in F[x]$.
+> 
+
+
 ## Intermediate and Fixed Fields
 
 > [!definition] Fixed Field
-> Suppose $F$ is a field and $\newcommand{\Aut}{\operatorname{Aut}}G\leq \Aut(F)$ is a subgroup of the group of automorphisms of $F$. Then the *fixed field* of $G$, denoted $F^{G}$, is the set of elements in $F$ that are fixed by all automorphisms in $G$. ^concept-adc8799361e0
+> Suppose $F$ is a field and $\newcommand{\Aut}{\operatorname{Aut}}G\leq \Aut(F)$ is a [[Mathematics/Group Theory/Groups, Order and Subgroups#^1ccb07|subgroup]] of the group of automorphisms of $F$. Then the *fixed field* of $G$, denoted $F^{G}$, is the set of elements in $F$ that are fixed by all automorphisms in $G$. ^concept-adc8799361e0
 
 It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy$ and similarly for addition and inverses. Note that if $G$ is the trivial group, then $F^{G}=F$, and if $G=\Aut(F)$, then $F^{G}$ is the [[Mathematics/Ring Theory/Finite Fields#^concept-59c450b80dde|prime subfield]] of $F$.
 
@@ -81,13 +88,13 @@ It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy
 <u><b>e.g.</b></u>  
 
 > [!corollary] 
-> Let $K\supset F$ be a finite extension and let $G$ be its Galois group. The followings are equivalent:
-> 1. $K\supset F$ is a Galois extension;
-> 2. The fixed field $K^{G}$ is equal to $F$;
-> 3. $K$ is a splitting field of some separable polynomial $f(x) \in F[x]$.
+> Let $K\supset F$ be a finite extension and let $G$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-cd54e458972f|Galois group]]. The followings are equivalent:
+> 1. $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]];
+> 2. The [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-adc8799361e0|fixed field]] $K^{G}$ is equal to $F$.
 > 
 
-(1 $\Rightarrow$ 2) Suppose $K/F$ is Galois, then 
+> [!proof]
+> It is obvious that $F\subset K^{G}$, even if $K/F$ is not Galois. Note that from the [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-f7d42e495052|fixed field theorem]], $[K:K^{G}]=|G|$, and $[K:F]=|G|$ if and only if $K/F$ is Galois. Thus $K^{G}=F$ if and only if $K/F$ is Galois.
 
 > [!proposition]
 > If $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]], and if $L$ is an intermediate field, then $K$ is also a Galois extension of $L$, and the Galois group $\Gal(K/L)$ is a [[Groups, Order and Subgroups#^1ccb07|subgroup]] of $\Gal(K/F)$. ^44f330
