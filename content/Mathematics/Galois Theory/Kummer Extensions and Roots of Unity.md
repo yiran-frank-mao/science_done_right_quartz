@@ -1,7 +1,14 @@
 ## Cyclotomic Field
 
 > [!definition] Cyclotomic Field
-> Let $n$ be a positive integer. The subfield of $\C$ generated over $\Q$ by an $n$-th root of unity $\zeta_{n}=\exp(2\pi i/n)$ is called the $n$-th cyclotomic field, denoted by $\Q(\zeta_{n})$.
+> Let $n$ be a positive integer. The subfield of $\C$ generated over $\Q$ by an $n$-th root of unity $\zeta_{n}=\exp(2\pi i/n)$ is called the *$n$-th cyclotomic field*, denoted by $\Q(\zeta_{n})$.
+
+> [!proposition]
+> Suppose a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $F$ contains a primitive $m$-th root of unity $\zeta_{m}$, and $\beta^{m} \in F$. Then $F(\beta)/F$ is [[Fixed Fields and Galois Extensions#^0e5831|Galois]] and $\Gal(F(\beta)/F)$ is cyclic.
+> 
+
+
+
 
 > [!proposition]
 > Let $p$ be a [[Division and Prime#^47f235|prime]], and let $\zeta_{p}=\exp(2\pi i/p)$. The Galois group of $\Q(\zeta_{p})$ over $\Q$ is a cyclic group of order $p-1$. It is isomorphic to the multiplicative group $\newcommand{\F}{\mathbb{F}}\F_{p}^{\times}$. Futhermore, for any subfield $F$ of $\C$, the Galois group of $F(\zeta_{p})$ over $F$ is a cyclic group.

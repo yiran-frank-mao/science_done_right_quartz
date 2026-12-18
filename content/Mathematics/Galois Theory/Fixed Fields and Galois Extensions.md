@@ -85,8 +85,6 @@ It is clear that $F^{G}$ is a subfield because $\sigma(xy)=\sigma(x)\sigma(y)=xy
 > Now, it remains to show that $[K:F]\geq n$. We still proceed by contradiction, assuming that $[K:F]<n$. Then $\newcommand{\End}{\operatorname{End}}\dim \End_{F}(K)< n^{2}$, in particular, any $n$ operators in $\End_{F}(K)$ must be $K$-linearly dependent. Note that each $\sigma_{i}$ restricts to an $F$-linear map $K\to K$, so there would exist $\lambda_{1},\cdots,\lambda_{n}\in K$ that are not all zeros such that $$ \lambda_{1}\sigma_{1}+\cdots+\lambda_{n}\sigma_{n}=0 \in \End_{F}(K). $$By [[Mathematics/Representation Theory/Definitions of Group Representations#^concept-cf09ef9929ba|Dedekind's theorem]], this is impossible because $\sigma_{1},\cdots,\sigma_{n}$ restrict to distinct [[Definitions of Group Representations#^a38dbc|linear characters]] of $K^{\times}$.
 > Therefore, $|H|=[K:F]$. Moreover, every $\sigma\in H$ is an $F$-automorphism of $K$, so $H\subset \Gal(K/F)$. Since $|H|=[K:F]$, we must have $|\Gal(K/F)|\leq[K:F]$ by [[Fixed Fields and Galois Extensions#^e93146|the lemma]], and thus $H=\Gal(K/F)$.
 
-<u><b>e.g.</b></u>  
-
 > [!corollary] 
 > Let $K\supset F$ be a finite extension and let $G$ be its [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^concept-cd54e458972f|Galois group]]. The followings are equivalent:
 > 1. $K\supset F$ is a [[Mathematics/Galois Theory/Fixed Fields and Galois Extensions#^0e5831|Galois extension]];
