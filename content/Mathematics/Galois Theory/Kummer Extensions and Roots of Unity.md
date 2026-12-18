@@ -7,14 +7,13 @@
 > Suppose a [[Mathematics/Ring Theory/Ring, Field and Integral Domain#^575174|field]] $F$ contains a primitive $m$-th root of unity $\zeta_{m}$, and $\beta^{m} \in F$. Then $F(\beta)/F$ is [[Fixed Fields and Galois Extensions#^0e5831|Galois]] and $\Gal(F(\beta)/F)$ is cyclic.
 > 
 
-
-
-
 > [!proposition]
 > Let $p$ be a [[Division and Prime#^47f235|prime]], and let $\zeta_{p}=\exp(2\pi i/p)$. The Galois group of $\Q(\zeta_{p})$ over $\Q$ is a cyclic group of order $p-1$. It is isomorphic to the multiplicative group $\newcommand{\F}{\mathbb{F}}\F_{p}^{\times}$. Futhermore, for any subfield $F$ of $\C$, the Galois group of $F(\zeta_{p})$ over $F$ is a cyclic group.
 > 
 
-*Proof*  Let $G$ be the Galois group of $\Q(\zeta_{p})$ over $\Q$. Clearly, $\Q(\zeta_{p})$ is the splitting field of the irreducible cyclotomic polynomial $f(x)=\frac{x^p-1}{x-1}$, so $\Q(\zeta_{p})$ is a Galois extension, and $|G|=[\Q(\zeta_{p}),\Q]=p-1$. Note that $\Q(\zeta_{p})\cong \Q[x]/(f)$, the elements in $G$ are precisely $\Q$-isomorphisms $\Q[x]/(f)\to \Q(\zeta_{p})$, which are maps $\sigma_{i}$ that maps $[x]$ to $\zeta_{p}^{i}$. In $G$, $\sigma_{i}$ will act as an automorphism and send $\zeta_{p}$ to $\zeta_{p}^{i}$. They satisfy $$(\sigma_{i}\circ \sigma_{j})(\zeta_{p})=\zeta_{p}^{ij}=\sigma_{ij},$$thus can be naturally identified with elements in $\F_{p}^{\times}$. Similarly, the element in the Galois group of $F(\zeta_{p})$ over $F$ are of the form, so this Galois group must be a subgroup of $G$, which has to be cyclic. $\square$
+> [!proof]
+> Let $G$ be the Galois group of $\Q(\zeta_{p})$ over $\Q$. Clearly, $\Q(\zeta_{p})$ is the splitting field of the irreducible cyclotomic polynomial $f(x)=\frac{x^p-1}{x-1}$, so $\Q(\zeta_{p})$ is a Galois extension, and $|G|=[\Q(\zeta_{p}),\Q]=p-1$. Note that $\Q(\zeta_{p})\cong \Q[x]/(f)$, the elements in $G$ are precisely $\Q$-isomorphisms $\Q[x]/(f)\to \Q(\zeta_{p})$, which are maps $\sigma_{i}$ that maps $[x]$ to $\zeta_{p}^{i}$. In $G$, $\sigma_{i}$ will act as an automorphism and send $\zeta_{p}$ to $\zeta_{p}^{i}$. They satisfy $$(\sigma_{i}\circ \sigma_{j})(\zeta_{p})=\zeta_{p}^{ij}=\sigma_{ij},$$thus can be naturally identified with elements in $\F_{p}^{\times}$. Similarly, the element in the Galois group of $F(\zeta_{p})$ over $F$ are of the form, so this Galois group must be a subgroup of $G$, which has to be cyclic.
+> 
 
 <u><b>e.g.</b></u>  Let $p=17$, we have the following diagram of Galois extensions hold:
 

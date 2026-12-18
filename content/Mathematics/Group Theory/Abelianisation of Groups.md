@@ -71,6 +71,8 @@ updated: 2026-12-06
 > [!proposition]
 > If $G$ is solvable, any quotient of $G$ is solvable, and so do any subgroup of $G$.
 
+^25874a
+
 > [!proof]
 > Suppose $N\triangleleft G$. If $G$ is solvable, it has a finite derived series $G^{(0)}\triangleright G^{(1)}\triangleright\cdots\triangleright G^{(n)}=\{e\}$. Suppose $(G/N)^{(k)}=G^{(k)}/N$, then $G^{(k+1)}/N=[G^{(k)},G^{(k)}]/N=[G^{(k)}/N,G^{(k)}/N]=[(G/N)^{(k)},(G/N)^{(k)}]=(G/N)^{(k+1)}$, so by induction, $(G/N)^{(k)}=G^{(k)}/N$ holds for all $k$. Thus the derived series of $G/N$ must be trivial after $n$ steps, so $G/N$ is solvable. 
 > If $H\leq G$, we claim that $H^{(k)}\leq G^{(k)}$ for all $k$. The base case is clear. Suppose $H^{(k)}\leq G^{(k)}$, then $H^{(k+1)}=[H^{(k)},H^{(k)}]\leq [G^{(k)},G^{(k)}]=G^{(k+1)}$. Thus $H$ is solvable.

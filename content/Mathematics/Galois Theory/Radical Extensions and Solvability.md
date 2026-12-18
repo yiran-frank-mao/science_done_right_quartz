@@ -34,8 +34,8 @@ Write $R = F(\alpha_1, \dots, \alpha_n)$ with $\alpha_i^{m_i} \in F(\alpha_1,\do
 > 
 
 Let $m_{1},\cdots,m_{n}$ be types of the pure extensions occurring in the radical extension arising from $f$ being solvable by radicals. Let $K/F$ be the splitting field of $f$. Define $m:=m_{1}\cdots m_{n}$, $K'$ to be the splitting field of $x^{m}-1$ over $K$, and $F'$ to be the splitting field of $x^{m}-1$ over $F$. By  , we know that $\Gal(K'/F')$ is solvable. 
-
-Note that every field extension here is normal, so [[Fixed Fields and Galois Extensions#^59b620|the lemma]] implies that $\Gal(K'/F')\triangleleft \Gal(K'/F)$, and $\Gal(K'/F)/\Gal(K'/F')\cong \Gal(F'/F)$. Now $\Gal(K'/F')$ is solvable, and $\Gal(F'/F)$ is abelian (thus solvable), so $\Gal(K'/F)$ is solvable. Similarly, we have $\Gal(K'/K)\triangleleft \Gal(K'/F)$ and $\Gal(K/F)\cong \Gal(K'/F)/\Gal(K'/K)$, which is solvable as a quotient of a solvable group .
+<img src="https://raw.githubusercontent.com/yiran-frank-mao/image_repo/master/Obsidian/solvable_polynomial_has_solvable_Galois_group.svg" style="width:14%;"/>
+Note that every field extension here is normal, so [[Fixed Fields and Galois Extensions#^59b620|the lemma]] implies that $\Gal(K'/F')\triangleleft \Gal(K'/F)$, and $\Gal(K'/F)/\Gal(K'/F')\cong \Gal(F'/F)$. Now $\Gal(K'/F')$ is solvable, and $\Gal(F'/F)$ is abelian (thus solvable), so $\Gal(K'/F)$ is solvable. Similarly, we have $\Gal(K'/K)\triangleleft \Gal(K'/F)$ and $\Gal(K/F)\cong \Gal(K'/F)/\Gal(K'/K)$, which is [[Abelianisation of Groups#^25874a|solvable as a quotient of a solvable group]].
 
 
 ## Quintic Equations

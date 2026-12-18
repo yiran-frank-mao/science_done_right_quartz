@@ -170,8 +170,10 @@ Let us make it formal:
 > Moreover, if $R$ is a UFD, monicity can be weakened: it suffices that $f$ is primitive and that $\deg \overline{f}=\deg f$.
 > 
 
-*Proof*  Suppose $R$ is an integral domain, and $I\triangleleft R$ is an ideal. We prove the contrapositive, and without loss of generality assume that $f(x)$ is not a constant. Suppose $f(x)=g(x)h(x)$ in $R[x]$ for nonunits $g$ and $h$. Then $\overline{f}(x)=\overline{g}(x)\cdot \overline{h}(x)$ in $(R/I)[x]$. Since $f$ is monic, both $g$ and $h$ are monic. Therefore, $\overline{g}$ and $\overline{h}$ are monic, and they are nonunits in $(R/I)[x]$, so $\overline{f}$ is reducible in $(R/I)[x]$.
-Now if $R$ is a UFD, and $f$ is primitive, then neither $g$ nor $h$ can be a nonunit constant polynomial. Therefore, $\deg g\geq 1$, $\deg h\geq 1$. Suppose the leading coefficient of $g$ and $h$ are $a$ and $b$ respectively. Then the leading coefficient of $f$ is $ab$. Since $\deg \overline{f}=\deg f$, $ab \notin I$, so both of $a$ and $b$ are not in $I$. Consequently, $\deg \overline{g}=\deg g$ and $\deg \overline{h}=\deg h$. In $(R/I)[x]$, we have $\overline{f}=\overline{g}\cdot\overline{h}$. Since $I$ is prime, $R/I$ is an integral domain, so every units in $(R/I)[x]$ are constants (ref. [[Polynomial Rings#^fc05c5|proposition]]). Therefore, $\overline{g}$ and $\overline{h}$ are nonunits in $(R/I)[x]$, and $\overline{f}$ is reducible in $(R/I)[x]$. $\square$
+> [!proof]
+> Suppose $R$ is an integral domain, and $I\triangleleft R$ is an ideal. We prove the contrapositive, and without loss of generality assume that $f(x)$ is not a constant. Suppose $f(x)=g(x)h(x)$ in $R[x]$ for nonunits $g$ and $h$. Then $\overline{f}(x)=\overline{g}(x)\cdot \overline{h}(x)$ in $(R/I)[x]$. Since $f$ is monic, both $g$ and $h$ are monic. Therefore, $\overline{g}$ and $\overline{h}$ are monic, and they are nonunits in $(R/I)[x]$, so $\overline{f}$ is reducible in $(R/I)[x]$.
+> Now if $R$ is a UFD, and $f$ is primitive, then neither $g$ nor $h$ can be a nonunit constant polynomial. Therefore, $\deg g\geq 1$, $\deg h\geq 1$. Suppose the leading coefficient of $g$ and $h$ are $a$ and $b$ respectively. Then the leading coefficient of $f$ is $ab$. Since $\deg \overline{f}=\deg f$, $ab \notin I$, so both of $a$ and $b$ are not in $I$. Consequently, $\deg \overline{g}=\deg g$ and $\deg \overline{h}=\deg h$. In $(R/I)[x]$, we have $\overline{f}=\overline{g}\cdot\overline{h}$. Since $I$ is prime, $R/I$ is an integral domain, so every units in $(R/I)[x]$ are constants (ref. [[Polynomial Rings#^fc05c5|proposition]]). Therefore, $\overline{g}$ and $\overline{h}$ are nonunits in $(R/I)[x]$, and $\overline{f}$ is reducible in $(R/I)[x]$.
+> 
 
 > [!proposition] Eisenstein's Criterion
 > Let $f(x)=a_{n}x^{n}+\cdots+a_{0}\in\Z[x]$. Suppose there is a prime $p$ such that:
@@ -194,13 +196,19 @@ In fact, the Eisenstein's criterion holds for any unique factorization domain, n
 > [!lemma]
 > Let $f\in R[x]$, where $R$ is an integral domain. Then $f(x)$ is irreducible if and only if $f(x+n)$ is irreducible for all $n\in\Z$.
 
-*Proof*  If $f(x)=g(x)\cdot h(x)$, then $f(x+1)=g(x+1)\cdot h(x+1)$. Conversely, if $f(x+1)=g(x+1)\cdot h(x+1)$, then $f(x)=g(x)\cdot h(x)$, if we let $x:=x-1$. $\square$
-
-> [!theorem]
-> The cyclotomic polynomial $$\Phi_{p}(x)=x^{p-1}+x^{p-2}+\cdots+x+1$$ is irreducible in $\Q[x]$ for any prime $p$.
+> [!proof]
+> If $f(x)=g(x)\cdot h(x)$, then $f(x+1)=g(x+1)\cdot h(x+1)$. Conversely, if $f(x+1)=g(x+1)\cdot h(x+1)$, then $f(x)=g(x)\cdot h(x)$, if we let $x:=x-1$.
 > 
 
-*Proof*  We know that $(x-1)\Phi_{p}(x)=x^{p}-1$, substituting $x:=y+1$ and we obtain, $$y\Phi_{p}(y+1)=(y+1)^{p}-1=y^{p}+\binom{p}{1}y^{p-1}+\cdots+\binom{p}{p-1}y+1-1,$$we cancel $y$, and get $$\Phi_{p}(y+1)=y^{p-1}+\binom{p}{1}y^{p-2}+\cdots+\binom{p}{p-1},$$for which the Eisenstein's criterion applies with $p$ as the prime. Hence, $\Phi_{p}(x)$ is irreducible in $\Q[x]$. $\square$
+> [!theorem]
+> The $p$th-cyclotomic polynomial $$\Phi_{p}(x)=x^{p-1}+x^{p-2}+\cdots+x+1$$ is irreducible in $\Q[x]$ for any prime $p$.
+> 
+
+^d6759c
+
+> [!proof]
+> We know that $(x-1)\Phi_{p}(x)=x^{p}-1$, substituting $x:=y+1$ and we obtain, $$y\Phi_{p}(y+1)=(y+1)^{p}-1=y^{p}+\binom{p}{1}y^{p-1}+\cdots+\binom{p}{p-1}y+1-1,$$we cancel $y$, and get $$\Phi_{p}(y+1)=y^{p-1}+\binom{p}{1}y^{p-2}+\cdots+\binom{p}{p-1},$$for which the Eisenstein's criterion applies with $p$ as the prime. Hence, $\Phi_{p}(x)$ is irreducible in $\Q[x]$.
+> 
 
 ## Gauss Primes
 

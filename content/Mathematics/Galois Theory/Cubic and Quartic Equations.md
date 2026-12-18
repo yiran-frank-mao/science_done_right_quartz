@@ -43,7 +43,7 @@ Lagrange found another useful expression in the roots, one that is special to qu
 > 
 
 > [!proposition]
-> Let $f(x)$ be an irreducible quartic polynomial over $F$. Then the discriminant of $f$ equals to the discriminant of its solvent polynomial $g$
+> Let $f(x)$ be an irreducible quartic polynomial over $F$. Then the discriminant of $f$ equals to the discriminant of its resolvent polynomial $g$
 > 
 
 > [!proof]
@@ -72,3 +72,7 @@ To summarize, we can use the following table to classify the Galois group of a q
 | $g$ is reducible   | $G=D_{2}$, $m=1$   | $G=D_{4}$ or $C_{4}$, $m=2$ |     |
 | $g$ is irreducible | $G=A_4$, $m=3$     | $G=S_{4}$, $m=6$            |     |
 ^ab1d81
+
+<u><b>e.g.</b></u>
+- Let $f(x)=x^{4}-4x+2\in\Q[x]$, which is irreducible by Eisenstein's criterion. Its resolvent cubic is $g(x)=x^{3}-8x+16$, which is irreducible by testing roots in $\F_{5}[x]$. The discriminant of $g$ is $-4864$, which is not a square in $\Q$. Thus the Galois group of $f$ is $S_{4}$;
+- Let $f(x)=x^{4}+x^{2}+x+1$ be the 5th cyclotomic polynomial. It is irreducible by [[Factorization#^d6759c|the theorem]]. Its resolvent cubic is $g(x)=x^{3}+2x^{2}-3x-1$, which is irreducible, because it reduces to $x^{3}+x+1$ over $\F_{2}$. The discriminant of $g$ is $257$, which is not square in $\Q$. Thus the Galois group of $f$ is $S_{4}$.
