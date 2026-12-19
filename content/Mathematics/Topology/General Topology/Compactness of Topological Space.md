@@ -17,7 +17,7 @@ updated: 2026-12-09
 - In any topological space $X$, a convergent sequence together with its limit is always compact.
 
 > [!lemma]
-> If $X$ is a topological space and $S \subset X$, then $S$ is compact in the [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace topology]] on $S$ if and only if every open cover of $S$ by open sets of $X$ has a finite subcover.
+> If $X$ is a topological space and $S \subset X$, then $S$ is compact in the [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|subspace topology]] on $S$ if and only if every open cover of $S$ by open sets of $X$ has a finite subcover.
 
 > [!theorem] Continuous Image of a Compact Set is Compact
 > Let $X$ and $Y$ be topological spaces. If $K\subseteq X$ is compact and $f \colon X → Y$ is [[Continuous Maps on Topological Spaces#^33ee5a|continuous]], then $f (K )$ is compact. ^1075ec
@@ -32,7 +32,7 @@ updated: 2026-12-09
 *Proof*  
 
 >[!theorem] 
-> Let $X$ be a compact topological space and $K$ a closed [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace]] of $X$. Then $K$ is compact. ^f5bb06
+> Let $X$ be a compact topological space and $K$ a closed [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|subspace]] of $X$. Then $K$ is compact. ^f5bb06
 
 > [!proof]
 > Let $K \subset X$ be closed and let $\{U_{α}\}_{α∈\Lambda}$ be an open covering of $K$. Then $\{K^{c}\cup U_{α}\}_{α∈\Lambda}$ is an open covering of $X$. Since $X$ is compact, there exist $α_{1},\dots,α_{n} ∈ \Lambda$ such that $$X=K^{c}\bigcup\left(\bigcup_{i=1}^{n}U_{\alpha_i}\right)$$It follows that $K \subset \bigcup_{i=1}^{n}U_{\alpha_{i}}$, therefore $K$ is compact.
@@ -43,7 +43,7 @@ updated: 2026-12-09
 > Any intersection of a compact set with a closed set is compact. ^20b0cb
 
 > [!proof]
-> Suppose $C$ is closed and $K$ is compact. Then $C\cap K$ is closed in $K$ (w.r.t [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace topology]]), and hence compact by the previous theorem and lemma.
+> Suppose $C$ is closed and $K$ is compact. Then $C\cap K$ is closed in $K$ (w.r.t [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|subspace topology]]), and hence compact by the previous theorem and lemma.
 > 
 
 > [!lemma] Tube Lemma
@@ -184,7 +184,7 @@ So every locally compact Hausdorff space has a basis of precompact open sets. It
 > 
 
 > [!proof]
-> Note that $\Rightarrow$ is straightforward by definition of the [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace topology]]. For each of the cases, we only need to show the converse. Suppose $X$ is first countable, and $A\cap K$ is closed in $K$ for every compact $K$. As $X$ is first countable, to show $A$ is closed in $X$, we show that any convergent sequence in $A$ has its limit in $A$. Note that any convergent sequence in $A$ together its limit $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is a compact set in $X$, so its intersection with $A$ is closed in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$. But the only nonempty closed subset in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is the whole $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$, it follows that $x\in A$, so $A$ is closed.
+> Note that $\Rightarrow$ is straightforward by definition of the [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|subspace topology]]. For each of the cases, we only need to show the converse. Suppose $X$ is first countable, and $A\cap K$ is closed in $K$ for every compact $K$. As $X$ is first countable, to show $A$ is closed in $X$, we show that any convergent sequence in $A$ has its limit in $A$. Note that any convergent sequence in $A$ together its limit $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is a compact set in $X$, so its intersection with $A$ is closed in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$. But the only nonempty closed subset in $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$ is the whole $\{x_{n}\}_{n=1}^{\infty}\cup\{x\}$, it follows that $x\in A$, so $A$ is closed.
 > Now suppose $X$ is locally compact, and $A\cap K$ is closed in $K$ for every compact $K$. For the sake of contradiction, assume $A$ is not closed in $X$ and $x$ is a limit point of $A$ that is not in $A$. Consider a compact neighbourhood $K$ of $x$, then $K\cap A$ is closed in $K$, say $K\cap A=C\cap K$ for some closed set $C\subset X$. Then $K^{\circ}\setminus C=K^{\circ} \setminus (K\cap A)$ is some open neighborhood containing $x$, but not any point in $a$, contradicting the fact that $x$ is a limit point. ^4e7720
 
 > [!lemma] Proper Closed Map Lemma
