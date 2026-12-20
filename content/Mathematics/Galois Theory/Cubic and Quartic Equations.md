@@ -6,8 +6,8 @@ updated: 2026-12-06
 
 > [!theorem] Galois Theory of Cubic Equations
 > Let $K$ be a splitting field of an irreducible cubic polynomial $\newcommand{\Q}{\mathbb{Q}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\Gal}{\operatorname{Gal}}\newcommand{\C}{\mathbb{C}}f$ over a field $F$, let $\Delta$ be the discriminant of $f$, and $G$ be the Galois group of $K\supset F$. Then the following statements hold:
-> - If $\Delta$ is a square in $F$, then $[K:F]=3$ and $G$ is the alternating group $A_{3}$.
-> - If $\Delta$ is not a square in $F$, then $[K:F]=6$ and $G$ is the symmetric group $S_{3}$.
+> - If $\Delta$ is a square in $F$, then $[K:F]=3$ and $G$ is the [[Mathematics/Group Theory/Permutations and Symmetric Groups#^a33b58|alternating group]] $A_{3}$.
+> - If $\Delta$ is not a square in $F$, then $[K:F]=6$ and $G$ is the [[Mathematics/Group Theory/Permutations and Symmetric Groups#^5b562f|symmetric group]] $S_{3}$.
 > 
 
 > [!proof]
