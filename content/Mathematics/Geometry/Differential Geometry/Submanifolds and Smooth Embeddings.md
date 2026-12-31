@@ -17,7 +17,7 @@ updated: 2026-12-09
 There are two notions of submanifolds that we will encounter consistently in our lives. One is called an *embedded submanifold*, and the other is called an *immersed submanifold*. We will see that the first one is more restrictive.
 
 > [!definition] Embedded Submanifold
-> Suppose $M$ is a [[Mathematics/Geometry/Differential Geometry/Manifolds, Atlases and Smooth Structures#^6ef2ef|smooth manifold with or without boundary]]. An *embedded (or regular) submanifold* of $M$ is a subset $S \subset M$ that is a [[Manifolds, Atlases and Smooth Structures#^3407e4|manifold (without boundary)]] in the [[Mathematics/Topology/Algebraic Topology/Operations on Spaces#^a942da|subspace topology]], endowed with a smooth structure with respect to which the inclusion map $S\hookrightarrow M$ is a [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^9d6e60|smooth embedding]]. ^632f7d
+> Suppose $M$ is a [[Mathematics/Geometry/Differential Geometry/Manifolds, Atlases and Smooth Structures#^6ef2ef|smooth manifold with or without boundary]]. An *embedded (or regular) submanifold* of $M$ is a subset $S \subset M$ that is a [[Manifolds, Atlases and Smooth Structures#^3407e4|manifold (without boundary)]] in the [[Mathematics/Topology/General Topology/Constructions on Topological Spaces#^a942da|subspace topology]], endowed with a smooth structure with respect to which the inclusion map $S\hookrightarrow M$ is a [[Mathematics/Geometry/Differential Geometry/Smooth Maps#^9d6e60|smooth embedding]]. ^632f7d
 
 So to be an embedded submanifold, it has to be a subset first. This is actually too restrictive. But fortunately, they are the same as an arbitrary smooth embedding through the following proposition:
 

@@ -42,5 +42,3 @@ In fact, $\zeta_{17}+\zeta_{17}^4+\zeta_{17}^{13}+\zeta_{17}^{16}$ has minimal p
 > [!proposition]
 > Suppose $f\in F[x]$ is solvable by radicals, then the Galois group of $f$ is a solvable group.
 > 
-
-
